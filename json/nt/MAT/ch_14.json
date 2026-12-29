@@ -1,0 +1,394 @@
+{
+  "book_code": "MAT",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MAT-14-P1",
+      "title": "The Execution of John the Baptist",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "MAT-14-P2",
+      "title": "The Feeding of the Five Thousand",
+      "start_verse": 13,
+      "end_verse": 21
+    },
+    {
+      "id": "MAT-14-P3",
+      "title": "Jesus Walks on the Sea and Rescues Peter",
+      "start_verse": 22,
+      "end_verse": 33
+    },
+    {
+      "id": "MAT-14-P4",
+      "title": "Healings in the Plain of Gennesaret",
+      "start_verse": 34,
+      "end_verse": 36
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In that appointed-time, Herod the tetrarch heard the report of Jesus,",
+      "literary": "At that time Herod the tetrarch heard the reports about Jesus,",
+      "dynamic": "Around that time, Herod the regional ruler of Galilee heard news spreading about Jesus,",
+      "exegetical_note": "Herod Antipas, son of Herod the Great, ruled Galilee and Perea (4 BCE–39 CE) under Rome with the accurate constitutional title τετράρχης (‘tetrarch / ruler of a fourth part’, though popularly called ‘king’ in v. 9). Objective genitive τὴν ἀκοὴν Ἰησοῦ denotes the fame/reports circulating about Jesus."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he said to his servants, ‘This [one] is John the Baptist; he himself was-raised from the dead, and because-of this the powers [mighty-works] are-at-work in him.’",
+      "literary": "and he said to his attendants, ‘This is John the Baptist; he has been raised from the dead, and that is why these mighty powers are at work in him.’",
+      "dynamic": "and he told his court officials, ‘This man is John the Baptist! He has been raised back from the dead, and that is why these miraculous powers are operating through him.’",
+      "exegetical_note": "Locked lemmas παῖς (here denoting Herod’s household courtiers/attendants rather than a child), ἐγείρω (aorist passive ἠγέρθη, ‘was raised’, honoring the divine passive), and δύναμις (‘powers / mighty works’). Herod’s haunted superstition foreshadows Jesus’s own death and resurrection."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For Herod, having-seized John, bound him and put [him] away in prison on-account-of Herodias, the wife of Philip his brother.",
+      "literary": "For Herod had arrested John, bound him, and placed him in prison because of Herodias, the wife of his brother Philip,",
+      "dynamic": "Earlier, Herod had ordered John arrested, chained up, and locked away in prison because of Herodias, his brother Philip’s wife.",
+      "exegetical_note": "Flashback explaining John’s fate (anticipated in 4:12; 11:2). Locked lemma ἀδελφός (biological ‘brother’—Herod Philip, half-brother of Antipas, whose wife Herodias Antipas married after divorcing his Nabataean wife, Josephus, Ant. 18.109–110). Textual note: SR-GNT reads compound ἐν φυλακῇ ἀπέθετο (‘stowed away / confined in prison’, ℵ B) vs. Byzantine ἔθετο ἐν φυλακῇ (C D L W Θ 𝔐)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For John was-saying to him, ‘It is not lawful for you to have her.’",
+      "literary": "because John had been telling him, ‘It is not lawful for you to have her.’",
+      "dynamic": "For John had repeatedly confronted him: ‘The Law forbids you to take her as your wife.’",
+      "exegetical_note": "Imperfect Ἔλεγεν (‘kept telling him’) conveys John’s persistent prophetic courage in denouncing Antipas’s violation of Lev 18:16 and 20:21, which prohibited marrying a living brother’s wife."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And wishing to kill him, he feared the crowd, because as [a] prophet they were-holding him.",
+      "literary": "Though Herod wanted to put him to death, he feared the crowd, because they regarded him as a prophet.",
+      "dynamic": "Herod wanted to have John executed, yet he was afraid of the people because they considered him a true prophet.",
+      "exegetical_note": "Locked lemma προφήτης (‘prophet’). Imperfect εἶχον (‘held / regarded’) highlights widespread popular reverence for John as God’s prophetic spokesman (cf. 11:9; 21:26; Josephus, Ant. 18.118)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when Herod’s birthday-celebration came-about, the daughter of Herodias danced in the midst and pleased Herod,",
+      "literary": "But when Herod’s birthday came, the daughter of Herodias danced before the company and pleased Herod,",
+      "dynamic": "Then, during Herod’s birthday banquet, Herodias’s daughter danced in the center of the hall and delighted Herod so much",
+      "exegetical_note": "Josephus identifies Herodias’s daughter by her first marriage as Salome (Ant. 18.136). Birthday banquets (γενέσια) were Hellenistic/Roman royal customs viewed skeptically in devout Jewish circles (cf. Gen 40:20). Textual note: SR-GNT reads temporal dative Γενεσίοις δὲ γενομένοις τοῦ Ἡρῴδου (ℵ B D L) vs. Byzantine genitive absolute Γενεσίων δὲ ἀγομένων τοῦ Ἡρῴδου (C W Θ 𝔐)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "from-which with [an] oath he promised to give her whatever she might-ask-for.",
+      "literary": "so that he promised with an oath to give her whatever she might ask.",
+      "dynamic": "that he swore an oath to give her anything she asked for.",
+      "exegetical_note": "Verb ὡμολόγησεν (‘pledged / agreed solemnly’) combined with μεθʼ ὅρκου (‘with an oath’) binds Herod in public pride—echoing King Ahasuerus’s lavish banquet vow in Esth 5:3, 6."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And she, having-been-prompted by her mother, ‘Give to me,’ she says, ‘here on [a] platter the head of John the Baptist.’",
+      "literary": "Prompted by her mother, she said, ‘Give me here on a platter the head of John the Baptist.’",
+      "dynamic": "Coached beforehand by her mother, she replied, ‘Give me the head of John the Baptist right here on a platter.’",
+      "exegetical_note": "Narrative historical present φησίν (‘she says’) is retained in OAV and shifted to natural past tense (‘said / replied’) in OLV/ODV per Charter Rule 1. Participle προβιβασθεῖσα (‘urged forward / coached’) shows Herodias pulling the strings behind the macabre demand for a serving platter (πίναξ) in the middle of a feast."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the king was-grieved; yet because-of the oaths and the [ones] reclining-with [him], he commanded [it] to be-given,",
+      "literary": "The king was distressed, yet because of his oaths and his dinner guests, he ordered it to be granted,",
+      "dynamic": "The king felt deeply troubled, yet because of the oaths he had sworn in front of all his banquet guests, he ordered her request to be carried out",
+      "exegetical_note": "Though Matthew calls Antipas ‘the king’ (ὁ βασιλεύς, matching popular Galilean usage) and notes his distress (ἐλυπήθη), peer shame before his reclining table guests (τοὺς συνανακειμένους) triumphs over conscience."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-sent, he beheaded John in the prison.",
+      "literary": "and he sent and had John beheaded in the prison.",
+      "dynamic": "and sent an executioner to behead John inside the prison.",
+      "exegetical_note": "Causative aorist ἀπεκεφάλισεν (‘had him beheaded’) summarizes the brutal execution without lingering spectacle, casting John’s martyrdom as a direct foreshadowing of Jesus’s passion (cf. 17:12). Textual note: SR-GNT reads anarthrous Ἰωάννην (ℵ B D) vs. Byzantine articular τὸν Ἰωάννην."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And his head was-brought on [a] platter and was-given to the young-girl, and she brought [it] to her mother.",
+      "literary": "His head was brought on a platter and given to the girl, and she carried it to her mother.",
+      "dynamic": "John’s head was brought in on a platter and handed to the young girl, who took it straight to her mother.",
+      "exegetical_note": "Diminutive κοράσιον (‘young girl / maiden’, cf. 9:24) sharpens the chilling contrast between the girl’s youth and the grotesque trophy delivered to Herodias."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-approached, his disciples took-up the corpse and buried him; and having-come, they reported to Jesus.",
+      "literary": "Then his disciples came, took the corpse, and buried him; and they went and told Jesus.",
+      "dynamic": "John’s disciples came, claimed his corpse, and gave him a proper burial. Afterward, they went and broke the news to Jesus.",
+      "exegetical_note": "Locked lemma μαθητής (‘disciple’). Notice the tender, dignified shift from neuter τὸ πτῶμα (‘the corpse’) to personal masculine αὐτόν (‘buried him’). Substantive textual note: SR-GNT reads stark τὸ πτῶμα ... αὐτόν (ℵ B C D L), whereas the Byzantine text softens to τὸ σῶμα (‘the body’) ... neuter αὐτό (‘buried it’, W Θ 𝔐)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-heard [this], Jesus withdrew from-there in [a] boat to [a] desolate place privately. And having-heard [of it], the crowds followed him on-foot from the cities.",
+      "literary": "When Jesus heard this, he withdrew from there by boat to a solitary place by himself. Yet when the crowds heard of it, they followed him on foot from the towns.",
+      "dynamic": "As soon as Jesus heard the news, he slipped away from there by boat to a quiet, deserted place to be alone. But the crowds found out where he was headed and followed him on foot from all the surrounding towns.",
+      "exegetical_note": "Locked lemma ἀκολουθέω (‘follow’). Hearing of John’s execution, Jesus withdraws (ἀνεχώρησεν, echoing 2:14; 4:12; 12:15) across the northern waters of Galilee into a desolate area (ἔρημον τόπον, evoking Israel’s wilderness manna setting). Textual note: SR-GNT opens Ἀκούσας δέ (ℵ B D L) vs. Byzantine Καὶ ἀκούσας (C W Θ 𝔐)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-stepped-out, he saw [a] great crowd, and was-moved-with-compassion over them and healed their sick.",
+      "literary": "When he went ashore, he saw a great crowd, and he was moved with compassion for them and healed their sick.",
+      "dynamic": "When Jesus stepped ashore and saw the massive crowd waiting there, he felt deep compassion for them and healed everyone among them who was sick.",
+      "exegetical_note": "Strictly enforces locked lemmas σπλαγχνίζομαι (‘was moved with compassion / felt deep compassion’—visceral mercy from σπλάγχνα, Heb. rāḥam, never weakened to ‘felt sorry’) and θεραπεύω (‘heal’). Textual note: SR-GNT omits explicit subject ὁ Ἰησοῦς (ℵ B D), whereas the Byzantine text inserts ὁ Ἰησοῦς after ἐξελθών (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now evening having-come, the disciples approached him, saying, ‘Desolate is the place and the hour has-already-passed; dismiss the crowds, so-that having-gone-off into the villages, they may-buy for themselves food.’",
+      "literary": "When evening came, the disciples approached him and said, ‘This place is deserted, and the hour has already passed; dismiss the crowds so they may go to the villages and buy provisions for themselves.’",
+      "dynamic": "As evening drew near, the disciples came up to him and urged, ‘We are out in the middle of nowhere, and it is already getting late. Send the crowds away so they can walk into the nearby villages and buy themselves something to eat.’",
+      "exegetical_note": "Locked lemma μαθητής (‘disciple’). First-century Jewish reckoning spoke of two ‘evenings’ (ὀψία): late afternoon (here, v. 15) and dusk/nightfall (v. 23). Textual note: SR-GNT reads οἱ μαθηταί without possessive pronoun (ℵ B Z), whereas the Byzantine text adds αὐτοῦ (‘his disciples’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Jesus said to them, ‘They do not have need to go-away; give to them, you [yourselves], to eat.’",
+      "literary": "Yet Jesus said to them, ‘They have no need to go away; you yourselves give them something to eat.’",
+      "dynamic": "‘They don’t need to leave,’ Jesus told them. ‘You give them something to eat yourselves.’",
+      "exegetical_note": "Emphatic nominative pronoun ὑμεῖς (‘you yourselves!’) draws the disciples directly into Jesus’s compassion and tests their faith in the Provider standing beside them (echoing Elisha’s command in 2 Kgs 4:42–43)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they say to him, ‘We do not have [anything] here except five loaves and two fish.’",
+      "literary": "They answered him, ‘We have nothing here except five loaves and two fish.’",
+      "dynamic": "They replied, ‘All we have here are five loaves of bread and two fish.’",
+      "exegetical_note": "Narrative historical present λέγουσιν (‘they say’) is preserved in OAV and shifted to past tense (‘answered / replied’) in OLV/ODV per Charter Rule 1. Flat barley or wheat loaves and small dried or salted Galilean fish made up a poor traveler’s everyday fare."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, ‘Bring to me here them.’",
+      "literary": "He said, ‘Bring them here to me.’",
+      "dynamic": "‘Bring them over here to me,’ Jesus said.",
+      "exegetical_note": "Concise command shifting the disciples’ gaze from meager human supply to Jesus’s sufficiency. Textual note: SR-GNT orders ὧδε αὐτούς (ℵ B D) vs. Byzantine αὐτοὺς ὧδε."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-commanded the crowds to recline upon the grass, and having-taken the five loaves and the two fish, having-looked-up into heaven, he blessed [God] and having-broken [them], he gave to the disciples the loaves, and the disciples [gave] to the crowds.",
+      "literary": "Then he directed the crowds to recline on the grass. Taking the five loaves and the two fish, he looked up to heaven, spoke the blessing, broke the loaves, and gave them to the disciples, and the disciples gave them to the crowds.",
+      "dynamic": "Then he had the crowds sit down together on the grass. Taking the five loaves and two fish, he lifted his eyes toward heaven and spoke the blessing over the meal. Then he broke the loaves apart and handed them to the disciples, and the disciples distributed them throughout the crowds.",
+      "exegetical_note": "Reclining on lush green grass (ἀνακλιθῆναι ἐπὶ τοῦ χόρτου) evokes the banquet posture of the messianic shepherd (Ps 23:2; Isa 25:6). The fourfold liturgical sequence—took (λαβών), blessed (εὐλόγησεν, the Jewish table blessing praising God), broke (κλάσας), and gave (ἔδωκεν)—directly anticipates the Last Supper (26:26). Locked lemma μαθητής (‘disciple’, occurring twice). Textual note: SR-GNT reads singular τοῦ χόρτου and includes καί before λαβών (ℵ B C*), whereas the Byzantine text reads plural τοὺς χόρτους and omits καί."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they all ate and were-satisfied; and they took-up what was-left-over of the broken-pieces—twelve wicker-baskets full.",
+      "literary": "All of them ate and were satisfied; and they gathered up twelve full baskets of the leftover broken pieces.",
+      "dynamic": "Everyone ate until they were completely full, and afterward the disciples collected twelve whole baskets overflowing with leftover pieces.",
+      "exegetical_note": "Verb ἐχορτάσθησαν (‘were filled to satisfaction’) fulfills the fourth Beatitude (5:6) and recalls Elisha’s miraculous surplus (2 Kgs 4:44). Twelve full Jewish wicker hand-baskets (κόφινοι) symbolize overflowing messianic provision for the twelve tribes of renewed Israel."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MAT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the [ones] eating were men about five-thousand, apart-from women and little-children.",
+      "literary": "Those who ate numbered about five thousand men, besides women and children.",
+      "dynamic": "About five thousand men had been fed, not even counting the women and children!",
+      "exegetical_note": "Only Matthew explicitly adds χωρὶς γυναικῶν καὶ παιδίων (‘besides women and children’, cf. 15:38), highlighting both the vast scale of the miracle and the inclusive presence of whole families at Jesus’s wilderness table."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately he compelled the disciples to step into the boat and to go-ahead-of him to the other-side, until he should-dismiss the crowds.",
+      "literary": "Immediately he made the disciples get into the boat and go ahead of him to the other side, while he dismissed the crowds.",
+      "dynamic": "Right away Jesus insisted that his disciples get back into the boat and head across to the other side ahead of him while he sent the crowds home.",
+      "exegetical_note": "Locked lemmas εὐθέως (‘immediately’) and μαθητής (‘disciple’). Strong verb ἠνάγκασεν (‘compelled / insisted urgently’) reflects Jesus’s determination to disperse the excited crowd quickly (compare John 6:15, where the crowd wanted to make him king by force). Textual note: SR-GNT omits explicit subject ὁ Ἰησοῦς (ℵ B C* D), whereas the Byzantine text inserts ὁ Ἰησοῦς (C² L W Θ 𝔐)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-dismissed the crowds, he went-up into the mountain privately to pray. Now evening having-come, alone he was there.",
+      "literary": "After he had dismissed the crowds, he went up on the mountain by himself to pray. When evening came, he was there alone.",
+      "dynamic": "Once he had sent the crowds away, he climbed up into the hills by himself to pray. When night fell, he was still up there alone.",
+      "exegetical_note": "Jesus withdraws to solitary prayer on ‘the mountain’ (τὸ ὄρος, a recurring site of communion with God in Matthew: 5:1; 15:29; 17:1; 28:16) while dusk deepens into nightfall (the second ‘evening’, ὀψία, following v. 15)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the boat was already [in the] middle of the sea, being-battered [tormented] by the waves, for the wind was against [them].",
+      "literary": "Meanwhile, the boat was already far out on the sea, battered by the waves, because the wind was against them.",
+      "dynamic": "By that time the boat was already far out in the middle of the lake, getting pounded by heavy waves because a fierce headwind was blowing right against them.",
+      "exegetical_note": "Sudden downdrafts funneling through the Golan ravines regularly whip the Sea of Galilee into violent night squalls. Vivid participle βασανιζόμενον (‘tormented / severely battered’) personifies the struggling vessel."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in [the] fourth watch of the night, he came toward them, walking upon the sea.",
+      "literary": "During the fourth watch of the night, he came toward them, walking on the sea.",
+      "dynamic": "Just before dawn, between three and six in the morning, Jesus came out to them, walking across the surface of the lake.",
+      "exegetical_note": "Following the Roman four-watch night division, the fourth watch ran from roughly 3:00 to 6:00 a.m. Walking across chaotic waters is a quintessential divine prerogative in Israel’s Scriptures—above all Job 9:8 LXX (‘who alone stretches out the heavens and walks upon the sea as upon dry ground’; cf. Ps 77:19; Isa 43:16). Textual note: SR-GNT reads ἦλθεν πρὸς αὐτοὺς ... ἐπὶ τὴν θάλασσαν (omitting ὁ Ἰησοῦς, ℵ B C*), whereas the Byzantine text reads ἀπῆλθεν πρὸς αὐτοὺς ὁ Ἰησοῦς ... ἐπὶ τῆς θαλάσσης (C² D L W Θ 𝔐)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the disciples, having-seen him walking upon the sea, were-terrified, saying, ‘It is [a] ghost!’ and from fear they cried-out.",
+      "literary": "When the disciples saw him walking on the sea, they were terrified and cried out in fear, saying, ‘It is a ghost!’",
+      "dynamic": "When the disciples spotted him walking across the water, terror gripped them. ‘It’s a ghost!’ they shouted, screaming out in fear.",
+      "exegetical_note": "Locked lemma μαθητής (‘disciple’). Noun φάντασμα denotes an apparition or spirit of the dead; seasoned Galilean fishermen knew no ordinary mortal walks atop storm-tossed waves. Textual note: SR-GNT orders Οἱ δὲ μαθηταὶ ἰδόντες αὐτὸν ἐπὶ τῆς θαλάσσης περιπατοῦντα (ℵ B D) vs. Byzantine Καὶ ἰδόντες αὐτὸν οἱ μαθηταὶ ἐπὶ τὴν θάλασσαν περιπατοῦντα (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet immediately Jesus spoke to them, saying, ‘Take-courage; I am [it is I]; do not fear.’",
+      "literary": "At once Jesus spoke to them, saying, ‘Take courage—it is I; have no fear.’",
+      "dynamic": "Immediately Jesus called out to them, ‘Take courage! It is I—stop being afraid!’",
+      "exegetical_note": "Locked lemma εὐθύς (‘immediately / at once’). Jesus’s triad—Θαρσεῖτε (‘Take courage’), ἐγώ εἰμι (‘It is I / I am’), and μὴ φοβεῖσθε (‘Do not be afraid’)—operates on two levels simultaneously: reassuring self-identification for terrified friends AND a reverberating divine theophany formula echoing YHWH’s covenant self-revelation in Exod 3:14 and Isa 41:4; 43:10–11; 51:12 LXX. Textual note: SR-GNT reads Εὐθὺς δὲ ἐλάλησεν ὁ Ἰησοῦς αὐτοῖς (ℵ B D) vs. Byzantine Εὐθέως δὲ ἐλάλησεν αὐτοῖς ὁ Ἰησοῦς."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-answered him, Peter said, ‘Lord, if you it is, command me to come toward you upon the waters.’",
+      "literary": "Peter answered him, ‘Lord, if it is really you, bid me come to you over the waters.’",
+      "dynamic": "Peter called back to him, ‘Lord, if that is really you, tell me to walk out to you across the water!’",
+      "exegetical_note": "Unique to Matthew (vv. 28–31), spotlighting Peter’s characteristic blend of daring faith and human frailty. Locked lemma Κύριος (‘Lord’). First-class conditional εἰ σὺ εἶ assumes reality for the sake of trust (‘Since it is you...’). Textual note: SR-GNT orders ἐλθεῖν πρὸς σέ (ℵ B C D) vs. Byzantine πρός σε ἐλθεῖν."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, ‘Come.’ And having-stepped-down from the boat, Peter walked upon the waters and came toward Jesus.",
+      "literary": "He said, ‘Come.’ So Peter climbed out of the boat, walked on the water, and came toward Jesus.",
+      "dynamic": "‘Come,’ Jesus said. Stepping over the side of the boat, Peter actually walked across the water toward Jesus.",
+      "exegetical_note": "Substantive text-critical difference: SR-GNT follows B C² in reading finite aorist καὶ ἦλθεν πρὸς τὸν Ἰησοῦν (‘and came toward Jesus’, emphasizing that Peter genuinely walked on the sea toward Jesus before his nerve broke), whereas the Byzantine text (with ℵ C* D W 𝔐) reads infinitive of purpose ἐλθεῖν (‘to come to Jesus’, and adds the article ὁ before Πέτρος)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet seeing the strong wind, he became-afraid; and having-begun to sink, he cried-out, saying, ‘Lord, save me!’",
+      "literary": "Yet when he noticed the strong wind, he grew afraid; and beginning to sink, he cried out, ‘Lord, save me!’",
+      "dynamic": "Yet the moment he saw how fierce the wind was, panic seized him. Starting to sink beneath the waves, he shouted, ‘Lord, save me!’",
+      "exegetical_note": "Locked lemmas Κύριος (‘Lord’) and σῴζω (‘save’, encompassing both immediate physical rescue and deeper covenant deliverance, echoing Ps 69:1–2). Textual note: SR-GNT retains adjective ἰσχυρόν (‘the strong wind’, matching B² C D L W Θ 𝔐 and the Byzantine text), whereas early Alexandrian witnesses ℵ B* 073 omit ἰσχυρόν to read simply ‘seeing the wind’."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately Jesus, having-stretched-out the hand, took-hold of him and says to him, ‘[You] of-little-faith, for what did you doubt?’",
+      "literary": "Immediately Jesus stretched out his hand, took hold of him, and said to him, ‘Why did you doubt, you of little faith?’",
+      "dynamic": "At once Jesus reached out his hand, grabbed hold of him, and asked, ‘You of little faith, why did you waver?’",
+      "exegetical_note": "Locked lemma εὐθέως (‘immediately / at once’). Narrative historical present λέγει (‘says’) is preserved in OAV and shifted to past tense (‘said / asked’) in OLV/ODV per Charter Rule 1. Signature Matthean vocative Ὀλιγόπιστε (‘of little faith’, cf. 6:30; 8:26; 16:8) paired with rare verb διστάζω (from δίς, ‘be of two minds / hesitate’, occurring in the NT only here and 28:17) gently rebukes divided trust rather than complete unbelief."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when they went-up into the boat, the wind ceased.",
+      "literary": "When they climbed into the boat, the wind died down.",
+      "dynamic": "The moment they climbed back into the boat, the wind dropped completely calm.",
+      "exegetical_note": "Verb ἐκόπασεν (‘grew weary / ceased’, cf. Jonah 1:11–12; Ps 107:29) underscores effortless sovereign authority over nature. Textual note: SR-GNT reads ἀναβάντων (‘having climbed up into’, ℵ B D) vs. Byzantine ἐμβάντων (‘having stepped into’, C L W Θ 𝔐)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MAT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [ones] in the boat worshiped him, saying, ‘Truly Son of God you are!’",
+      "literary": "And those in the boat worshiped him, saying, ‘Truly you are the Son of God!’",
+      "dynamic": "Then everyone in the boat bowed down in worship before him, declaring, ‘Truly you are the Son of God!’",
+      "exegetical_note": "Landmark Christological climax—the first time in Matthew’s Gospel that the disciples themselves worship Jesus (προσεκύνησαν) and confess him with locked title υἱὸς τοῦ Θεοῦ (‘Son of God’, here anarthrous qualitative Θεοῦ Υἱός, emphasizing divine essence and royal status, contrast Mark 6:52’s hardened hearts!). Textual note: SR-GNT omits participle ἐλθόντες (‘having come’, ℵ B C* D), whereas the Byzantine text adds ἐλθόντες before προσεκύνησαν (C² L W Θ 𝔐)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MAT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-crossed-over, they came upon the land unto Gennesaret.",
+      "literary": "When they had crossed over, they came to land at Gennesaret.",
+      "dynamic": "After crossing the lake, they came ashore at Gennesaret.",
+      "exegetical_note": "Gennesaret was a lush, densely populated plain on the northwestern shore of the Sea of Galilee, south of Capernaum (praised by Josephus, War 3.516–521). Textual note: SR-GNT reads ἐπὶ τὴν γῆν εἰς Γεννησαρέτ (‘to land at Gennesaret’, ℵ B D) vs. Byzantine εἰς τὴν γῆν Γεννησαρέτ (‘to the land of Gennesaret’, C L W Θ 𝔐)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MAT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-recognized him, the men of that place sent-out into all that surrounding-region and brought to him all the [ones] being ill,",
+      "literary": "When the people of that place recognized him, they sent word throughout the whole surrounding region and brought to him all who were sick,",
+      "dynamic": "As soon as the local people recognized Jesus, they sent messengers across the entire surrounding countryside and brought everyone who was sick to him.",
+      "exegetical_note": "Compound ἐπιγνόντες (‘having clearly recognized’) emphasizes how widely Jesus’s reputation preceded him across northwestern Galilee (περίχωρος, ‘surrounding district’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MAT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they were-appealing-to him that only they might-touch the fringe of his garment; and as-many-as touched were-brought-safely-through [completely-healed].",
+      "literary": "and they begged him that they might only touch the fringe of his cloak; and all who touched it were completely healed.",
+      "dynamic": "They pleaded with him just to let the sick touch the tassel of his cloak—and every single person who touched it was made completely well.",
+      "exegetical_note": "Locked lemma παρακαλέω (imperfect παρεκάλουν, ‘kept appealing / begging’). Noun κράσπεδον denotes the woven corner tassel (Heb. ṣîṣît) worn by observant Jewish men in obedience to Num 15:38–39 and Deut 22:12 (cf. 9:20). Intensive compound διεσώθησαν (cognate of locked σῴζω) testifies to thorough, total restoration."
+    }
+  ]
+}

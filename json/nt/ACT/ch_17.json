@@ -1,0 +1,380 @@
+{
+  "book_code": "ACT",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-17-P1",
+      "title": "Proclamation and Uproar in Thessalonica",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "ACT-17-P2",
+      "title": "The Berean Synagogue Examines the Scriptures",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "ACT-17-P3",
+      "title": "Paul in Athens Among Epicurean and Stoic Philosophers",
+      "start_verse": 16,
+      "end_verse": 21
+    },
+    {
+      "id": "ACT-17-P4",
+      "title": "Paul’s Address Before the Areopagus",
+      "start_verse": 22,
+      "end_verse": 31
+    },
+    {
+      "id": "ACT-17-P5",
+      "title": "Mixed Response and Believers in Athens",
+      "start_verse": 32,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-traveled-through Amphipolis and Apollonia, they came into Thessalonica, where there-was a synagogue of the Jews.",
+      "literary": "After traveling through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews.",
+      "dynamic": "Paul and Silas traveled west along the highway through Amphipolis and Apollonia until they reached Thessalonica, where there was a Jewish synagogue.",
+      "exegetical_note": "Amphipolis and Apollonia were day-long stages along the Roman Via Egnatia leading to Thessalonica, the populous capital of the province of Macedonia. Enforces locked συναγωγή (‘synagogue’). SR-GNT includes τήν before Ἀπολλωνίαν and leaves συναγωγή anarthrous (𝔓⁷⁴ ℵ A B D 𝔓¹²⁷; note 𝔓⁴⁵ is lacunose in 17:1–8 and C in 16:37–20:10), whereas Byzantine 𝔐 omits τήν and reads articular ἡ συναγωγή."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And according-to the [thing] having-become-customary for Paul, he went-in to them, and for three Sabbaths he reasoned with them from the Scriptures,",
+      "literary": "According to his custom, Paul went in to them, and on three Sabbath days he reasoned with them from the Scriptures,",
+      "dynamic": "Following his usual practice, Paul joined them at the synagogue, and for three consecutive Sabbaths he engaged them in discussion from the Scriptures,",
+      "exegetical_note": "Substantive perfect participle τὸ εἰωθός (‘what had become habitual’, echoing Jesus’s Sabbath habit in Luke 4:16) underscores Paul’s consistent synagogue-first strategy. Verb διελέξατο (middle of διαλέγομαι) denotes reasoned, interactive exposition and debate rather than a passive monologue."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "opening-up and setting-forth that it-was-necessary [for] the Christ to suffer and to rise-up from [the] dead, and that ‘This [one] is Christ, Jesus, whom I am-proclaiming to you.’",
+      "literary": "explaining and demonstrating that it was necessary for the Messiah to suffer and to rise from the dead, and declaring, ‘This Jesus, whom I proclaim to you, is the Messiah.’",
+      "dynamic": "opening the texts and proving from them that the Messiah had to suffer and rise from the dead. ‘This Jesus I am announcing to you,’ he declared, ‘is the Messiah!’",
+      "exegetical_note": "Pairs διανοίγων (‘opening up’ the Scriptures, identical to the risen Jesus on the Emmaus road in Luke 24:32, 45) with locked impersonal ἔδει (δεῖ, divine salvation-history necessity) and titular Χριστός (‘the Christ / Messiah’). Notice the vivid shift from indirect discourse (ὅτι ... ἔδει) into sudden direct speech (‘This Jesus ... is the Messiah’). SR-GNT reads anarthrous Χριστὸς Ἰησοῦς (ℵ A B) vs. Byzantine 𝔐 articular ὁ χριστὸς Ἰησοῦς."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And some from them were-persuaded and were-allotted-to Paul and to Silas, and of the worshiping Greeks a great multitude, and of the leading women not a few.",
+      "literary": "Some of them were persuaded and joined Paul and Silas, as did a great multitude of the devout Greeks and not a few of the leading women.",
+      "dynamic": "Some of the Jews were convinced and threw in their lot with Paul and Silas, along with a large crowd of God-fearing Greeks and quite a few prominent women.",
+      "exegetical_note": "Rare passive verb προσεκληρώθησαν (NT hapax, literally ‘were assigned by lot to’) conveys wholehearted allegiance and perhaps a hint of divine election. Litotes οὐκ ὀλίγαι (‘not a few’) highlights the notable social influence of women in Macedonian cities. SR-GNT reads πλῆθος πολύ (𝔓⁷⁴ ℵ A B D) vs. Byzantine 𝔐 inverted πολὺ πλῆθος; Codex Bezae (D) adds καί between σεβομένων and Ἑλλήνων, distinguishing devout worshipers from Greeks."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the Jews, having-become-jealous, and having-taken-along some wicked men of the marketplace-idlers, and having-formed-a-mob, were-throwing the city into-uproar; and having-come-upon the house of Jason, they were-seeking to bring them out to the citizen-assembly [populace].",
+      "literary": "But the Jews grew jealous, and recruiting some wicked loafers from the marketplace, they formed a mob and threw the city into an uproar. Attacking the house of Jason, they sought to bring Paul and Silas out before the public assembly.",
+      "dynamic": "The opposing Jews, however, became filled with jealousy. Rounding up some unscrupulous troublemakers loitering in the marketplace, they whipped up a mob and threw the whole city into chaos. They stormed Jason’s house, trying to drag Paul and Silas out before the populace.",
+      "exegetical_note": "Term ἀγοραῖοι denotes idle ruffians hanging about the agora, while ὁ δῆμος designates the free Greek citizen-populace (Thessalonica enjoyed status as a free civitas libera). Major text-critical difference: SR-GNT opens Ζηλώσαντες δὲ οἱ Ἰουδαῖοι ... προαγαγεῖν (𝔓⁷⁴ ℵ A B E 𝔓¹²⁷), whereas Byzantine 𝔐 omits Ζηλώσαντες and expands to Προσλαβόμενοι δὲ οἱ Ἰουδαῖοι οἱ ἀπειθοῦντες (‘the unbelieving/disobedient Jews’) alongside simple ἀγαγεῖν."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And not having-found them, they were-dragging Jason and some brothers before the politarchs [city-rulers], shouting, ‘These [ones] who turned the inhabited-world upside-down have-arrived here also,",
+      "literary": "When they could not find them, they dragged Jason and several of the brothers and sisters before the city officials, shouting, ‘These men who have thrown the inhabited world into upheaval have come here as well,",
+      "dynamic": "When they didn’t find them there, they dragged Jason and a few other brothers and sisters before the city magistrates, yelling, ‘These men who have stirred up unrest across the whole empire have shown up here too!",
+      "exegetical_note": "Enforces locked congregational plural ἀδελφοί (‘brothers’ OAV / ‘brothers and sisters’ OLV and ODV). Title πολιτάρχαι (‘politarchs’, occurring only in 17:6, 8 in the NT) is a remarkable point of historical precision, independently verified by dozens of Macedonian inscriptions—many from Thessalonica itself—as the exact local title of the city’s board of magistrates. Verb ἀναστατώσαντες (‘upset / subverted / turned upside down’) frames the gospel as political sedition. SR-GNT leaves Ἰάσονα anarthrous (𝔓⁷⁴ ℵ A B D) vs. Byzantine τὸν Ἰάσονα."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "whom Jason has-welcomed; and these all are-acting contrary-to the decrees of Caesar, saying another king to be, Jesus.’",
+      "literary": "and Jason has welcomed them! Every one of them acts contrary to the decrees of Caesar, claiming that there is another king—Jesus.’",
+      "dynamic": "And Jason has been harboring them in his home! Every last one of them is defying Caesar’s decrees, insisting that there is another king named Jesus.’",
+      "exegetical_note": "Closes the direct speech begun in v. 6. Perfect middle ὑποδέδεκται (‘has received as guests / harbored’) implicates Jason as an accomplice. The charge twists Paul’s proclamation of Jesus as Messiah-King (cf. 1 Thess 2:12; 4:16) into treason against imperial decrees (τῶν δογμάτων Καίσαρος—possibly oaths of loyalty to the emperor and bans on messianic pretenders). SR-GNT word order βασιλέα ἕτερον λέγοντες (𝔓⁷⁴ ℵ A B D) contrasts with Byzantine βασιλέα λέγοντες ἕτερον."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they disturbed the crowd and the politarchs [city-rulers] hearing these [things].",
+      "literary": "When the crowd and the city officials heard these things, they were deeply disturbed.",
+      "dynamic": "Hearing these accusations alarmed both the crowd and the city magistrates.",
+      "exegetical_note": "As a free city (civitas libera), Thessalonica risked losing its cherished autonomy if Roman authorities suspected disloyalty or riotous messianic agitation; hence the politarchs’ immediate agitation (Ἐτάραξαν)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-17-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-taken the sufficient [security] from Jason and the rest, they released them.",
+      "literary": "After taking security from Jason and the others, they let them go.",
+      "dynamic": "So they required Jason and the other believers to post bond, and then they released them.",
+      "exegetical_note": "Phrase λαβόντες τὸ ἱκανόν is a Greek legal calque of Latin satis accipere (‘take sufficient security / bail’). Jason’s surety bond likely guaranteed public peace and Paul’s prompt departure—which may underlie Paul’s lament in 1 Thess 2:18 that Satan repeatedly hindered his return to Thessalonica."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the brothers immediately through [the] night sent-out both Paul and Silas into Berea, who, having-arrived, went-away into the synagogue of the Jews.",
+      "literary": "Immediately during the night the brothers and sisters sent Paul and Silas away to Berea. Upon arriving there, they went into the synagogue of the Jews.",
+      "dynamic": "That very night, the brothers and sisters immediately sent Paul and Silas away to Berea. As soon as they arrived, they made their way to the Jewish synagogue.",
+      "exegetical_note": "Enforces locked ἀδελφοί, εὐθέως (‘immediately’), and συναγωγή (‘synagogue’). Berea lay some fifty miles southwest of Thessalonica, off the main Via Egnatia. SR-GNT reads anarthrous διὰ νυκτός and places τῶν Ἰουδαίων immediately after συναγωγήν (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B D), whereas Byzantine 𝔐 adds τῆς before νυκτός and places ἀπῄεσαν before τῶν Ἰουδαίων."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now these were more-noble-minded than the [ones] in Thessalonica, who received the word with all eagerness, day by day examining the Scriptures, whether these [things] might-be thus.",
+      "literary": "Now these Jews were more noble-minded than those in Thessalonica; they welcomed the word with all eagerness, studying the Scriptures day by day to see whether these things stood true.",
+      "dynamic": "The Berean Jews were much more open-minded than those in Thessalonica. They received the message with genuine eagerness, searching the Scriptures every day to verify whether what Paul said was true.",
+      "exegetical_note": "Comparative adjective εὐγενέστεροι (literally ‘better born’, extended ethically to ‘generous / fair-minded / noble in character’) defines true nobility as combining eager receptivity (μετὰ πάσης προθυμίας) with rigorous daily testing against Scripture (ἀνακρίνοντες, a judicial scrutiny term). Rare classical optative εἰ ἔχοι preserves indirect inquiry (‘whether these things might indeed stand thus’). Byzantine 𝔐 adds the article τό before καθ’ ἡμέραν."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Many indeed therefore from them believed, and of the prominent Greek women, and of men not a few.",
+      "literary": "Therefore many of them believed, along with not a few prominent Greek women and men.",
+      "dynamic": "As a result, many of the Jews came to believe, along with quite a number of influential Greek women and men.",
+      "exegetical_note": "Enforces locked πιστεύω (‘believed’). Adjective εὐσχήμων (‘well-formed, reputable, of high social standing’) again highlights the prominent Macedonian women drawn to the synagogue and the gospel (cf. v. 4; 16:14)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But when the Jews from Thessalonica knew that the word of God was-proclaimed by Paul in Berea also, they came there-too, agitating and troubling the crowds.",
+      "literary": "When the Jews from Thessalonica learned that the word of God had been proclaimed by Paul in Berea as well, they came there too, agitating and stirring up the crowds.",
+      "dynamic": "But when the Jews in Thessalonica got word that Paul was proclaiming God’s message in Berea too, they traveled down there as well to agitate and incite the crowds.",
+      "exegetical_note": "Participle σαλεύοντες (literally ‘shaking like storm-tossed waves or an earthquake’, cf. 16:26) pairs dramatically with ταράσσοντες (‘throwing into turmoil’). SR-GNT includes both participles (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B D E), whereas Byzantine 𝔐 omits καὶ ταράσσοντες."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately then the brothers sent-forth Paul to journey as-far-as to the sea; and both Silas and Timothy remained there.",
+      "literary": "At once the brothers and sisters sent Paul off to make his way to the coast, while both Silas and Timothy stayed behind there.",
+      "dynamic": "Immediately the brothers and sisters hurried Paul off toward the coast, while Silas and Timothy remained behind in Berea.",
+      "exegetical_note": "Enforces locked εὐθέως and ἀδελφοί. Important geographical variant: SR-GNT reads ἕως ἐπὶ τὴν θάλασσαν (‘all the way to the sea’, 𝔓⁷⁴ ℵ A B E) with aorist ὑπέμεινάν τε, whereas Byzantine 𝔐 reads ὡς ἐπὶ τὴν θάλασσαν (‘as if toward the sea’, sometimes taken as a decoy maneuver) with imperfect ὑπέμενον δέ."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-17-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [ones] escorting Paul brought [him] as-far-as Athens; and having-received a commandment to Silas and Timothy, that as quickly-as-possible they might-come to him, they departed.",
+      "literary": "Those who escorted Paul brought him all the way to Athens; and after receiving a command for Silas and Timothy to join him as quickly as possible, they departed.",
+      "dynamic": "The believers escorting Paul accompanied him all the way to Athens. There he sent them back with instructions for Silas and Timothy to rejoin him as soon as they could.",
+      "exegetical_note": "Contains the sole occurrence of locked ἐντολή (‘commandment / command / instruction’) in Acts. Superlative adverbial phrase ὡς τάχιστα (‘with utmost speed’) reflects Paul’s anxious pastoral concern for the persecuted Macedonian churches (cf. 1 Thess 3:1–2). SR-GNT reads καθιστάνοντες and omits αὐτόν after ἤγαγον (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B E), while Byzantine 𝔐 reads καθιστῶντες and supplies αὐτόν; Codex Bezae (D) adds that Paul bypassed Thessaly because he was prevented from preaching there."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now while Paul was-waiting-for them in Athens, his spirit was-being-sharply-provoked within him as [he] was-observing the city being full-of-idols.",
+      "literary": "While Paul was waiting for them in Athens, his spirit was deeply provoked within him as he observed that the city was overrun with idols.",
+      "dynamic": "While Paul waited for them in Athens, he felt deeply distressed in his spirit as he walked around and saw a city crowded with idols.",
+      "exegetical_note": "Imperfect passive παρωξύνετο (from παροξύνω, used in the LXX for God’s prophetic grief and jealous indignation over idolatry, e.g., Deut 9:18; Ps 106:29; Isa 65:3) pairs with NT hapax κατείδωλος (‘swamped / thick with idols’), echoing ancient writers like Pausanias and Petronius who remarked that Athens held more statues of gods than citizens. SR-GNT genitive participle θεωροῦντος aligns with genitive absolute τοῦ Παύλου (𝔓⁷⁴ ℵ A B E), whereas Byzantine 𝔐 shifts to dative θεωροῦντι agreeing with ἐν αὐτῷ."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "He was-reasoning indeed therefore in the synagogue with the Jews and the worshiping [ones], and in the marketplace day by day with the [ones] happening-to-be-there.",
+      "literary": "So he reasoned in the synagogue with the Jews and the devout worshipers, and every day in the marketplace with whoever happened to be there.",
+      "dynamic": "So he entered into discussions in the synagogue with the Jews and the God-fearing Gentiles, and day after day he spoke in the public square with anyone who happened to cross his path.",
+      "exegetical_note": "Imperfect Διελέγετο captures Paul’s dual engagement: Sabbath reasoning in the συναγωγή (‘synagogue’) and Socratic-style daily dialogue in the Athenian ἀγορά—the very civic square where Socrates had questioned passersby centuries earlier. Note that 𝔓⁴⁵ breaks off permanently at 17:17 and is absent from all remaining chapters of Acts."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And some also of the Epicurean and Stoic philosophers were-conversing with him; and some were-saying, ‘What might this seed-picker [babbler] wish to say?’ And others, ‘He seems to be a proclaimer of foreign deities’—because he was-proclaiming-good-news [about] Jesus and the resurrection.",
+      "literary": "Some of the Epicurean and Stoic philosophers also debated with him. Some asked, ‘What is this babbler trying to say?’ Others remarked, ‘He seems to be a herald of foreign divinities’—because he was proclaiming the good news of Jesus and the resurrection.",
+      "dynamic": "A group of Epicurean and Stoic philosophers began debating him too. Some sneered, ‘What is this intellectual scavenger trying to say?’ Others commented, ‘He sounds like someone promoting foreign gods’—because Paul was announcing the good news about Jesus and the resurrection.",
+      "exegetical_note": "Crucial lexical notes: (1) Locked δαιμόνιον here (its sole occurrence in Acts) carries the classical Greek neutral meaning ‘divinities / deities’—never ‘demons’—deliberately recalling the ancient Athenian charge against Socrates of introducing ‘foreign divinities’ (ξένα δαιμόνια, Xenophon Mem. 1.1.1); (2) Athenian slang σπερμολόγος (literally ‘seed-picker’ bird) mocked an intellectual dilettante picking up scraps of philosophical jargon; (3) locked εὐαγγελίζω and ἀνάστασις (‘resurrection’—perhaps misheard by Greek ears as a divine pair, Iēsous and Anastasis!). Epicureans taught distant, uninvolved gods and mortality of the soul, while Stoics taught an immanent cosmic Reason (Logos/Providence); Paul’s speech in vv. 22–31 engages both schools directly."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-taken-hold of him, they led [him] unto the Areopagus, saying, ‘Are-we-able to know what this new teaching [is], the [one] being-spoken by you?",
+      "literary": "So they took hold of him and brought him to the Areopagus, asking, ‘May we know what this new teaching is that you are presenting?",
+      "dynamic": "So they took him by the arm and brought him before the council of the Areopagus, saying, ‘Could you explain to us what this new teaching of yours is?",
+      "exegetical_note": "Enforces locked διδαχή (‘teaching’). Ἄρειος Πάγος (‘Hill of Ares’, northwest of the Acropolis) gave its name to Athens’s prestigious aristocratic council, which exercised oversight over public religion, education, and lecturing rights (often convening in the Stoa Basileios in the agora). Whether formal hearing or inquisitive inquiry, Ἐπιλαβόμενοι (‘taking hold of’) conveys firm civic escort rather than mob violence. SR-GNT reads δέ (ℵ A B) vs. Byzantine τε."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For you are-bringing some strange [things] into our ears; we wish therefore to know what these [things] mean to be.’",
+      "literary": "For you are bringing strange ideas to our ears, and we want to know what these things mean.’",
+      "dynamic": "Some of the things you are saying sound quite strange to our ears, and we want to find out what they actually mean.’",
+      "exegetical_note": "Closes the request begun in v. 19. Participle Ξενίζοντα (‘startling / foreign-sounding things’) echoes ξένων δαιμονίων (‘foreign deities’) in v. 18. SR-GNT reads indicative τίνα θέλει ταῦτα εἶναι (𝔓⁷⁴ ℵ A B E) vs. Byzantine 𝔐 potential optative τί ἂν θέλοι ταῦτα εἶναι."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-17-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "(Now all Athenians and the visiting foreigners were-spending-leisure in nothing else than to say something or to hear something newer.)",
+      "literary": "(Now all the Athenians and the foreigners living there spent their leisure time doing nothing else than telling or hearing something new.)",
+      "dynamic": "(All the citizens of Athens and the foreigners residing there loved nothing more than spending their time discussing and listening to the latest ideas.)",
+      "exegetical_note": "Parenthetical narrator’s comment dripping with gentle classical irony (echoing Thucydides 3.38.5 and Demosthenes’s famous complaint that Athenians wandered the agora asking ‘What is the latest news?’, τι καινότερον, comparative neuter). SR-GNT reads augmented ηὐκαίρουν and ἢ λέγειν τι ἢ ἀκούειν τι καινότερον (𝔓⁷⁴ ℵ A B D) vs. Byzantine εὐκαίρουν and ἢ λέγειν τι καὶ ἀκούειν καινότερον."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Paul, having-stood in [the] midst of the Areopagus, said, ‘Men, Athenians, in all [respects] I observe you as very-religious.",
+      "literary": "Then Paul stood in the midst of the Areopagus and said, ‘Athenians, I observe that in every way you are remarkably religious.",
+      "dynamic": "Paul stood up in the middle of the Areopagus and began: ‘People of Athens, I can see that in every respect you are deeply religious.",
+      "exegetical_note": "Opens Paul’s celebrated Areopagus address (vv. 22–31), structured as classic deliberative rhetoric with a courteous exordium (captatio benevolentiae). Formal vocative Ἄνδρες Ἀθηναῖοι echoes Demosthenes and Attic orators. Comparative adjective δεισιδαιμονεστέρους carries masterful diplomatic double-resonance: literally ‘more reverent toward divine powers’ (positive piety) yet capable of bordering on ‘excessively superstitious’. SR-GNT reads anarthrous Παῦλος (𝔓⁷⁴ ℵ A B D) vs. Byzantine ὁ Παῦλος."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For passing-through and observing-closely your objects-of-worship, I found also an altar on which had-been-inscribed, “To an Unknown God.” What therefore, not-knowing, you revere, this I proclaim to you.",
+      "literary": "For as I walked along and looked carefully at your objects of worship, I even found an altar with this inscription: “To an Unknown God.” So that which you revere without knowing, I now proclaim to you.",
+      "dynamic": "As I walked around your city and looked closely at your sacred monuments, I even came across an altar inscribed, “To an Unknown God.” So what you already revere without knowing, I am here to make known to you.",
+      "exegetical_note": "Ancient geographers Pausanias (1.1.4) and Philostratus (Vit. Apoll. 6.3) confirm altars to ‘unknown gods’ in Athens and Phalerum, erected so no neglected deity might send plague or wrath. Pluperfect passive ἐπεγέγραπτο (‘had been inscribed’) marks the standing inscription, while ἀγνώστῳ / ἀγνοοῦντες (‘unknown / not knowing’) launches a unifying wordplay climaxing in ‘times of ignorance’ (ἀγνοίας, v. 30). Important textual variant: SR-GNT preserves neuter Ὃ ... τοῦτο (‘What ... this’, 𝔓⁷⁴ ℵ* A* B D), honoring the impersonal mystery of an unknown deity, whereas Byzantine 𝔐 personalizes it to masculine Ὃν ... τοῦτον (‘Whom ... him’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The God who made the world and all the [things] in it—this [one], being Lord of heaven and earth, does not dwell in handmade sanctuaries [shrines],",
+      "literary": "The God who fashioned the world and all that fills it—being Lord of heaven and earth—does not inhabit handmade shrines,",
+      "dynamic": "The God who created the universe and everything in it is Lord of heaven and earth. He does not live in handmade shrines,",
+      "exegetical_note": "Enforces the strict locked distinction between ναός (‘sanctuary / shrine’, here plural ναοῖς echoing Athens’s marble Parthenon and temple cellae, cf. 19:24) and ἱερόν (‘temple precinct’, 19:27), while grounding Israel’s creation theology (Isa 42:5; 1 Kgs 8:27; Acts 7:48, χειροποίητος ‘made with hands’) in terms intelligible to Greek philosophy. Locked Κύριος (‘Lord’). Minor word-order shift: SR-GNT ὑπάρχων Κύριος (𝔓⁷⁴ ℵ A B E) vs. Byzantine κύριος ὑπάρχων."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "nor is-he-served by human hands as needing anything, [since] he himself is-giving to all life and breath and all things;",
+      "literary": "nor does he rely on human hands to serve him, as if he lacked anything, since he himself grants to all people life and breath and all things.",
+      "dynamic": "nor does he rely on human hands to attend to him as though he lacked anything; on the contrary, he is the one who gives life, breath, and everything else to all.",
+      "exegetical_note": "Enforces the locked glossary rule for θεραπεύω at Acts 17:25: here uniquely in the NT it carries its classical Greek cultic sense ‘be served / waited upon’ rather than medical ‘heal’. Resonant Greek assonance ζωὴν καὶ πνοήν (‘life and breath’, echoing Gen 2:7 and Isa 42:5) affirms God’s self-sufficiency against cultic offerings while challenging Epicurean detachment. SR-GNT reads ἀνθρωπίνων and καὶ τὰ πάντα (‘and all things’, 𝔓⁷⁴ ℵ A B D) vs. Byzantine 𝔐 ἀνθρώπων and κατὰ πάντα (‘in every respect’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he made out-of one [man] every nation of humans to dwell upon every face of the earth, having-determined appointed seasons and the boundaries of their dwelling,",
+      "literary": "From one ancestor he made every nation of humanity to inhabit the whole face of the earth, having determined their appointed times and the boundaries of their habitation,",
+      "dynamic": "From one single ancestor he brought forth every nation of humanity to live across the entire face of the earth, setting their appointed eras in history and fixing the boundaries of the lands where they live.",
+      "exegetical_note": "Affirms universal human solidarity from Adam (Gen 1–10; Deut 32:8), subtly undermining Athenian boasts of autochthony (having sprung uniquely from Attic soil). Major variant: SR-GNT reads terse ἐξ ἑνός (‘from one [man / ancestor]’, 𝔓⁷⁴ ℵ A B 33), whereas Byzantine 𝔐 (with D E) expands to the well-known gloss ἐξ ἑνὸς αἵματος (‘from one blood’), along with ἐπὶ πᾶν τὸ πρόσωπον vs. SR-GNT ἐπὶ παντὸς προσώπου. Perfect passive participle προστεταγμένους marks seasons fixed beforehand by divine providence."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "to seek God, if perhaps indeed they might-grope-for him and find [him]—and indeed [he is] not being far from each one of us.",
+      "literary": "so that they would seek God, hoping perhaps to grope their way toward him and find him—though indeed he is not far from each of us.",
+      "dynamic": "He did this so that people would seek God and perhaps feel their way toward him and find him—even though he is actually not far from any single one of us.",
+      "exegetical_note": "Rare aorist optatives ψηλαφήσειαν (‘might grope / feel their way toward’, vividly evoking someone reaching in the dark) and εὕροιεν (‘might find’) combine genuine human longing with the precariousness of unaided pagan search—counterbalanced by God’s real nearness (οὐ μακράν). Textual variant: SR-GNT reads τὸν Θεόν (‘God’, 𝔓⁷⁴ ℵ A B E) vs. Byzantine 𝔐 (and D) τὸν κύριον (‘the Lord’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For in him we live and move and are, as even some of the poets among you have-said, “For we are also his offspring.”",
+      "literary": "For in him we live and move and have our being; as even some of your own poets have said, “For we indeed are his offspring.”",
+      "dynamic": "For in him we live, move, and exist—just as some of your own poets have written: “We too are his offspring.”",
+      "exegetical_note": "Two celebrated classical Greek poetic echoes embedded in Paul’s speech: (1) ‘In him we live and move and have our being’ closely parallels a quatrain attributed by ancient Christian and Syriac tradition (Ishodad of Merv) to the Cretan poet Epimenides (Cretica, 6th c. BCE); (2) ‘For we indeed are his offspring’ (Τοῦ γὰρ καὶ γένος ἐσμέν) quotes verbatim the first half of line 5 of the Phaenomena by the Cilician Stoic poet Aratus of Soli (c. 315–240 BCE, Paul’s own native region), closely echoed in Cleanthes’s Hymn to Zeus (line 4). Paul redeploys Stoic pantheistic language within biblical creation theology to establish creaturely kinship with the personal Creator."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Being offspring therefore of God, we ought not to suppose the Divine to be like gold or silver or stone, an engraving of human craft and imagination.",
+      "literary": "Since we are God’s offspring, then, we ought not to imagine that the divine nature resembles gold or silver or stone—an image sculpted by human skill and invention.",
+      "dynamic": "Since we are living offspring of God, we should never think of the Divine as something made of gold, silver, or stone—a figure carved by human artistry and imagination.",
+      "exegetical_note": "Turns the Athenian poets’ premise sharply against Athenian idolatry (echoing Isa 40:18–20; 44:9–20): living, rational offspring cannot be born from lifeless metal or carved stone (χάραγμα, ‘engraved/sculpted work’). Neuter substantive τὸ θεῖον (‘the Divine / deity’) adopts educated Greek philosophical idiom without compromising biblical monotheism."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The times of ignorance indeed therefore God having-overlooked, now he declares to humans [that] all everywhere repent,",
+      "literary": "Therefore, having overlooked the times of ignorance, God now declares to humanity that all people everywhere should repent,",
+      "dynamic": "In the past God bore patiently with those ages of human ignorance, but now he summons everyone everywhere to repent and turn back to him,",
+      "exegetical_note": "Enforces locked μετανοέω (‘repent’), pivoting the address from shared natural theology to urgent eschatological summons. Participle ὑπεριδών (‘having overlooked / passed over in forbearance’, cf. Rom 3:25) means God did not immediately execute final judgment during the pre-gospel ages of Gentile ἀγνοίας (‘ignorance’, closing the inclusio with Ἀγνώστῳ in v. 23). Textual variant: SR-GNT reads ἀπαγγέλλει ... πάντας (‘declares ... all’, 𝔓⁷⁴ ℵ A B D* E) vs. Byzantine 𝔐 παραγγέλλει ... πᾶσιν (‘commands ... all’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "ACT-17-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "because he fixed a day in which he is-about to judge the inhabited-world in righteousness by a man whom he appointed, having-furnished assurance to all, having-raised him from [the] dead.’",
+      "literary": "because he has set a day when he is going to judge the inhabited world in righteousness through a man he has appointed—furnishing assurance to all by raising him from the dead.’",
+      "dynamic": "because he has set a day when he will judge the entire world with righteousness through a man he has appointed. He has given everyone decisive proof of this by raising that man from the dead.’",
+      "exegetical_note": "Closes Paul’s Areopagus speech (begun in v. 22). Enforces locked δικαιοσύνη (‘righteousness’) while capturing the idiomatic classical Greek forensic sense of πίστιν παρασχών (‘having furnished proof / pledge / assurance’, Abbott-Smith G4102 I.1; distinct from subjective ‘faith’). Notice how Paul introduces Jesus climactically—without even naming him yet—as the risen cosmic Judge (echoing Ps 9:8; 96:13; Dan 7:13–14), directly confronting both Epicurean denial of afterlife judgment and Stoic skepticism of bodily resurrection. SR-GNT reads καθότι (𝔓⁷⁴ ℵ A B D E) vs. Byzantine 𝔐 διότι."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "ACT-17-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-heard [of] a resurrection of [the] dead, some indeed were-mocking, while others said, ‘We will-hear you concerning this even again.’",
+      "literary": "When they heard of a resurrection of the dead, some began to mock, while others said, ‘We will hear you on this matter again.’",
+      "dynamic": "As soon as they heard him speak of raising the dead, some burst into ridicule, while others politely said, ‘We would like to hear more from you about this another time.’",
+      "exegetical_note": "Enforces locked ἀνάστασις (‘resurrection’). To classical Greek ears (cf. Aeschylus, Eumenides 647–648, delivered at the Areopagus itself: ‘once a man’s blood is spilled, there is no resurrection’), bodily resurrection sounded absurd; hence imperfect ἐχλεύαζον (‘kept scoffing / mocking’). SR-GNT reads εἶπαν and περὶ τούτου καὶ πάλιν (𝔓⁷⁴ ℵ A B) vs. Byzantine 𝔐 εἶπον and πάλιν περὶ τούτου."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "ACT-17-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Thus Paul went-out from their midst.",
+      "literary": "So Paul departed from their midst.",
+      "dynamic": "With that, Paul left the assembly.",
+      "exegetical_note": "Marks an orderly exit—neither condemned nor driven out—showing Paul’s gospel stood its ground even in the intellectual capital of the Greco-Roman world. SR-GNT begins asyndetically with Οὕτως (𝔓⁷⁴ ℵ A B D) vs. Byzantine 𝔐 Καὶ οὕτως."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "ACT-17-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But certain men, having-joined themselves to him, believed—among whom [were] also Dionysius the Areopagite, and a woman by name Damaris, and others with them.",
+      "literary": "Yet some people joined him and believed, among whom were Dionysius the Areopagite, a woman named Damaris, and others with them.",
+      "dynamic": "Still, a few people stayed close to him and came to believe, including Dionysius, a member of the Areopagus council, a woman named Damaris, and several others with them.",
+      "exegetical_note": "Enforces locked πιστεύω (‘believed’). Passive participle κολληθέντες (literally ‘glued / closely attached to’) denotes resolute discipleship. Dionysius’s title ὁ Ἀρεοπαγίτης identifies him as a sitting member of Athens’s elite high council (later church tradition named him Athens’s first bishop). Notably, Western witness Codex Bezae (D) omits ‘and a woman named Damaris’ (and adds εὐσχήμων ‘prominent’ in related Western streams), whereas earliest Alexandrian and Byzantine witnesses (𝔓⁷⁴ ℵ A B E 𝔐) preserve her name."
+    }
+  ]
+}

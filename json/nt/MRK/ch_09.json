@@ -1,0 +1,534 @@
+{
+  "book_code": "MRK",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MRK-09-P1",
+      "title": "The Transfiguration and the Coming of Elijah",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "MRK-09-P2",
+      "title": "Healing of the Boy with an Unclean Spirit",
+      "start_verse": 14,
+      "end_verse": 29
+    },
+    {
+      "id": "MRK-09-P3",
+      "title": "Second Passion Prediction and True Greatness",
+      "start_verse": 30,
+      "end_verse": 37
+    },
+    {
+      "id": "MRK-09-P4",
+      "title": "The Unfamiliar Exorcist, Stumbling Blocks, and Salt",
+      "start_verse": 38,
+      "end_verse": 50
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was saying to them, ‘Amen, I say to you that there are some of those standing here who will by-no-means taste of death until they see the kingdom [reign] of God having come in power.’",
+      "literary": "And he said to them, ‘Truly I tell you, some of those standing here will certainly not taste death before they see the kingdom of God having come with power.’",
+      "dynamic": "He went on to tell them, ‘I tell you the truth: some who are standing right here will not die before they see God’s kingdom arrive in full power.’",
+      "exegetical_note": "Imperfect ἔλεγεν (‘was saying’) links this climactic promise directly to 8:34–38 while serving as a hinge into the Transfiguration six days later. Emphatic double negation οὐ μὴ + aorist subjunctive γεύσωνται (‘will by no means taste’) joins the Semitic idiom ‘taste death’ (cf. Heb 2:9; John 8:52) with the perfect participle ἐληλυθυῖαν (‘having come and standing present in power’). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after six days, Jesus takes-along Peter and James and John, and leads them up onto a high mountain by themselves alone. And he was transfigured before them,",
+      "literary": "Six days later, Jesus took Peter, James, and John with him and led them up a high mountain off by themselves. And he was transfigured before their eyes,",
+      "dynamic": "Six days later, Jesus took Peter, James, and John and led them up a high mountain where they could be completely alone. There, right before their eyes, his appearance was dramatically transformed:",
+      "exegetical_note": "Notice ‘after six days’ (μετὰ ἡμέρας ἓξ, echoing Moses’s six-day wait on Mount Sinai before the seventh-day theophany in Exod 24:16), followed by two vivid historical presents (παραλαμβάνει ‘takes along’, ἀναφέρει ‘leads up’, rendered as past tense in OLV/ODV). Aorist passive μετεμορφώθη (‘was transfigured / transformed in outward form’, from μεταμορφόω, cf. Matt 17:2) describes a divine unveiling of glory rather than mere illusion. Byzantine 𝔐 elides μεθ’ and omits the article τόν before Ἰωάννην (minor orthographic/stylistic differences)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and his garments became glistening, exceedingly white, such-as a fuller on the earth is not able thus to whiten.",
+      "literary": "and his garments became radiant, intensely white, whiter than any launderer on earth could ever bleach them.",
+      "dynamic": "his clothes began to gleam with a dazzling whiteness far brighter than any cloth-bleacher on earth could produce.",
+      "exegetical_note": "Participle στίλβοντα (NT hapax legomenon, ‘flashing / glistening like burnished metal or lightning’, Abbott-Smith G4744) combines with γναφεύς (NT hapax, ‘fuller / cloth-dresser’ who scoured and bleached wool with alkali). Earliest witnesses (ℵ B C L W Δ Ψ) read singular verb ἐγένετο with neuter plural subject τὰ ἱμάτια and include οὕτως without ‘like snow’, whereas Byzantine 𝔐 (A D Θ f¹ f¹³) reads plural ἐγένοντο, inserts ὡς χιών (‘as snow’, assimilated to Matt 28:3 / Dan 7:9), and omits οὕτως."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Elijah appeared to them with Moses, and they were conversing with Jesus.",
+      "literary": "And Elijah appeared to them together with Moses, and they were speaking with Jesus.",
+      "dynamic": "Then Elijah and Moses appeared to the disciples and were engaged in conversation with Jesus.",
+      "exegetical_note": "Aorist passive ὤφθη (‘appeared / became visible’, the standard LXX verb for divine epiphanies) introduces Elijah (placed first by Mark, anticipating the Elijah inquiry in 9:11–13) together with Moses—the twin Sinai witnesses representing the Prophets and the Law—engaged in continuous dialogue (periphrastic imperfect ἦσαν συλλαλοῦντες) with Jesus. SR-GNT spells Μωϋσεῖ vs. Byzantine Μωσῇ."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Peter, having answered, says to Jesus, ‘Rabbi, it is good for us to be here; and let us make three tents [shelters]—one for you, and one for Moses, and one for Elijah.’",
+      "literary": "Peter spoke up and said to Jesus, ‘Rabbi, it is good that we are here. Let us build three shelters—one for you, one for Moses, and one for Elijah.’",
+      "dynamic": "Peter blurted out to Jesus, ‘Rabbi, it is wonderful for us to be here! Let us set up three shelters—one for you, one for Moses, and one for Elijah.’",
+      "exegetical_note": "Historical present λέγει (‘says’, past tense in OLV/ODV) introduces Peter’s Aramaic address Ῥαββί (‘Rabbi / my great one’) and hortatory aorist subjunctive ποιήσωμεν (‘let us make’) proposing τρεῖς σκηνάς (‘three tents / leafy booths’, evoking both the wilderness Tabernacle and the Feast of Booths, Lev 23:42–43). Byzantine 𝔐 reverses the word order to σκηνὰς τρεῖς and spells Μωσῇ."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For he did not know what he might answer, for terrified they became.",
+      "literary": "For he did not know what to say, since they had become terrified.",
+      "dynamic": "He really had no idea what to say, because all three of them were terrified.",
+      "exegetical_note": "Two explanatory γάρ clauses portray Peter’s bewildered awe: pluperfect ᾔδει (‘knew’) with deliberative aorist subjunctive ἀποκριθῇ (‘what he should answer’) and strengthened compound ἔκφοβοι (‘struck with terror’, cf. Heb 12:21). Earliest witnesses (ℵ B C* L Δ Ψ) read τί ἀποκριθῇ· ἔκφοβοι γὰρ ἐγένοντο, whereas Byzantine 𝔐 (A C³ D Θ) simplifies to τί λαλήσει· ἦσαν γὰρ ἔκφοβοι (‘what he should speak, for they were terrified’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And a cloud came-to-be overshadowing them, and a voice came-to-be out of the cloud: ‘This is my Son, the beloved; be listening to him.’",
+      "literary": "Then a cloud appeared, overshadowing them, and a voice came out of the cloud: ‘This is my beloved Son; listen to him.’",
+      "dynamic": "Then a cloud came over them and cast its shadow around them, and a voice spoke from within the cloud: ‘This is my dearly loved Son. Listen to him!’",
+      "exegetical_note": "Verb ἐπισκιάζουσα (‘overshadowing’) directly evokes the Shekinah glory-cloud covering the Tabernacle in Exod 40:35 LXX (ἐπεσκίαζεν ἐπʼ αὐτὴν ἡ νεφέλη). The heavenly voice weaves together Ps 2:7 (royal Son), Gen 22:2 / Isa 42:1 (ὁ ἀγαπητός ‘the beloved / unique one’), and Deut 18:15 (αὐτοῦ ἀκούσεσθε, commanding Israel to heed the eschatological prophet like Moses—here present imperative ἀκούετε ‘keep listening to him’). SR-GNT (ℵ B C L Δ) reads ἐγένετο φωνὴ ... ἀκούετε αὐτοῦ, whereas Byzantine 𝔐 (A D W Θ) reads ἦλθεν φωνὴ (‘a voice came’) and fronts the pronoun αὐτοῦ ἀκούετε (matching Deut 18:15 LXX)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And suddenly, having looked-around, no longer did they see anyone except Jesus alone with themselves.",
+      "literary": "And suddenly, looking all around, they no longer saw anyone with them except Jesus alone.",
+      "dynamic": "Suddenly, when they looked around, no one else was there—only Jesus stood with them.",
+      "exegetical_note": "Rare adverb ἐξάπινα (NT hapax legomenon, Hellenistic form of ἐξαπίνης ‘all at once / suddenly’) and Markan verb περιβλεψάμενοι (‘having looked all around’) highlight the abrupt return to ordinary sight, leaving Jesus alone as the sole bearer of divine authority. Earliest witnesses (ℵ B C L) read εἰ μὴ (‘except’), while Byzantine 𝔐 (A D W Θ) reads ἀλλὰ (‘but only’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as they were going-down from the mountain, he charged them so that to no one they might relate [the things] which they saw, except whenever the Son of Man should rise from [the] dead.",
+      "literary": "As they were coming down from the mountain, he strictly ordered them not to tell anyone what they had seen until the Son of Man had risen from the dead.",
+      "dynamic": "As they walked back down the mountain, Jesus strictly instructed them not to tell anyone what they had witnessed until the Son of Man had risen from the dead.",
+      "exegetical_note": "Genitive absolute καταβαινόντων αὐτῶν frames Jesus’s solemn charge (διεστείλατο) imposing the messianic secrecy motif until the resurrection (ἀναστῇ) makes the suffering Son of Man intelligible. Byzantine 𝔐 opens with Καταβαινόντων δὲ instead of Καὶ καταβαινόντων and reorders διηγήσωνται ἃ εἶδον."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the word they held-fast to themselves, debating-together what the rising from [the] dead is.",
+      "literary": "They kept the matter to themselves, debating among themselves what this rising from the dead meant.",
+      "dynamic": "So they held the matter strictly to themselves, though they kept discussing with one another what he meant by ‘rising from the dead.’",
+      "exegetical_note": "Verb ἐκράτησαν (‘seized / held fast’, paired with πρὸς ἑαυτούς ‘kept to themselves’) emphasizes their obedience in silence, while συζητοῦντες (‘debating together’) with articular infinitive τὸ ἐκ νεκρῶν ἀναστῆναι (‘the rising from the dead’) reflects their perplexity—not over general Pharisaic end-time resurrection, but over an individual resurrection of the Messiah prior to the end of the age. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were questioning him, saying, ‘Why do the scribes say that it-is-necessary for Elijah to come first?’",
+      "literary": "And they asked him, ‘Why do the scribes say that Elijah must come first?’",
+      "dynamic": "Then they asked him, ‘Why do the teachers of the Law say that Elijah must come first?’",
+      "exegetical_note": "Here ὅτι functions as the interrogative causal particle ‘Why?’ (equivalent to τί ὅτι, standard Markan idiom, cf. 9:28; Abbott-Smith G3754). Their question reflects Mal 4:5–6 (3:23–24 LXX), where God promises to send Elijah the prophet before the great day of the Lord, using the locked verb of divine necessity δεῖ (‘must / it is necessary’). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Elijah indeed, having come first, restores all [things]; and how does it stand written concerning the Son of Man, that he should suffer many [things] and be treated-with-contempt?",
+      "literary": "He answered them, ‘Elijah does indeed come first to restore all things. Yet how is it written about the Son of Man that he must suffer many things and be treated with contempt?",
+      "dynamic": "Jesus replied, ‘Elijah does indeed come first to restore all things. Yet how, then, do the Scriptures say that the Son of Man must suffer greatly and be rejected with contempt?",
+      "exegetical_note": "Jesus affirms Mal 4:5–6 (μέν ‘indeed’, ἀποκαθιστάνει ‘restores all things’), then pivots with an incisive counter-question grounded in Scripture (perfect passive γέγραπται ‘it stands written’, evoking Isa 53:3–12; Ps 22:6–7) using rare verb ἐξουδενηθῇ (‘be counted as nothing / treated with utter contempt’). SR-GNT (ℵ B C L Δ) reads concise Ὁ δὲ ἔφη, ἀποκαθιστάνει, and ἐξουδενηθῇ, while Byzantine 𝔐 (A D W Θ) reads Ὁ δὲ ἀποκριθείς, εἶπεν, Atticized ἀποκαθιστᾷ, and ἐξουδενωθῇ."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MRK-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But I say to you that Elijah also has come, and they did to him as-many-[things]-as they were wanting, just-as it stands written concerning him.’",
+      "literary": "But I tell you that Elijah has already come, and they did to him whatever they pleased, just as it is written about him.’",
+      "dynamic": "I tell you, Elijah has already come, and people did whatever they wanted to him, just as Scripture foretold about him.’",
+      "exegetical_note": "Perfect ἐλήλυθεν (‘has come’) covertly identifies John the Baptist (already clothed like Elijah in 1:6 and executed by Herod Antipas and Herodias in 6:14–29, mirroring Jezebel’s lethal pursuit of Elijah in 1 Kgs 19:2, 10) as the promised forerunner. Earliest witnesses (ℵ B C L Δ) read imperfect ἤθελον (‘they were wanting / kept wishing’), whereas Byzantine 𝔐 (A D W Θ) reads aorist ἠθέλησαν."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having come to the disciples, they [or: he] saw a great crowd around them, and scribes debating-together with them.",
+      "literary": "When they rejoined the other disciples, Jesus saw a large crowd around them and scribes arguing with them.",
+      "dynamic": "When they came back to the other disciples, Jesus saw a large crowd gathered around them, with some teachers of the Law arguing with them.",
+      "exegetical_note": "Notice the crisp switch in SR-GNT (ℵ B L W Δ) from plural participle ἐλθόντες (‘they having come’—Jesus and the three) to singular main verb εἶδεν (‘he saw’—focusing sharply on Jesus), whereas Byzantine 𝔐 (A C D Θ) harmonizes to singular ἐλθὼν and replaces πρὸς αὐτούς with simple dative αὐτοῖς. The contrast between mountaintop glory and valley conflict vividly mirrors Moses’s descent from Sinai (Exod 32)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately all the crowd, having seen him, were utterly-amazed, and running-to [him] they were greeting him.",
+      "literary": "At once the whole crowd, upon seeing him, was struck with amazement, and they ran up and greeted him.",
+      "dynamic": "The moment the whole crowd caught sight of Jesus, they were overwhelmed with astonishment and ran forward to greet him.",
+      "exegetical_note": "Signature Markan εὐθύς (‘immediately’, Byzantine εὐθέως) pairs with strong compound verb ἐξεθαμβήθησαν (‘were utterly amazed / overcome with awe’, exclusive to Mark in the NT: 9:15; 14:33; 16:5–6—perhaps recalling Israel’s awe at Moses’s radiant face in Exod 34:29–30, or surprise at Jesus’s sudden arrival amid dispute). SR-GNT (ℵ B C D L W) preserves constructio ad sensum plural ἰδόντες ... ἐξεθαμβήθησαν with singular collective ὁ ὄχλος, while Byzantine 𝔐 (A Θ) smooths to singular ἰδὼν ... ἐξεθαμβήθη."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he questioned them, ‘What are you debating-together with them?’",
+      "literary": "He asked them, ‘What are you arguing about with them?’",
+      "dynamic": "Jesus asked them, ‘What are you arguing about with them?’",
+      "exegetical_note": "Earliest witnesses (ℵ B D L W Δ Ψ) read pronoun αὐτούς (‘he questioned them’), leaving Jesus’s broad challenge directed to the crowd and scribes alike (with πρὸς αὑτούς / αὐτούς ‘with one another’ or ‘with them [the disciples]’), whereas Byzantine 𝔐 (A C Θ) clarifies explicitly to τοὺς γραμματεῖς (‘he questioned the scribes’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And one from the crowd answered him, ‘Teacher, I brought my son to you, having a mute spirit.",
+      "literary": "Someone from the crowd answered him, ‘Teacher, I brought my son to you, because he has a spirit that makes him unable to speak.",
+      "dynamic": "A man from the crowd answered him, ‘Teacher, I brought my son to you because he is afflicted by a spirit that keeps him from speaking.",
+      "exegetical_note": "Adjective ἄλαλον (‘mute / speechless’, literally ‘speech-depriving’, later paired with κωφόν ‘deaf’ in 9:25) describes the spirit’s effect on the boy. Earliest witnesses (ℵ B D L Δ Ψ) read concise ἀπεκρίθη αὐτῷ (‘answered him’), whereas Byzantine 𝔐 (A C W Θ) expands to the Semitic pleonasm ἀποκριθεὶς ... εἶπεν (‘answering, said’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And wherever it seizes him, it dashes him [down], and he foams and grinds the teeth, and becomes rigid [withered]. And I spoke to your disciples so that they might cast it out, and they were not strong-enough.’",
+      "literary": "And whenever it seizes him, it throws him to the ground; he foams at the mouth, grinds his teeth, and goes rigid. I asked your disciples to cast it out, and they were not able.’",
+      "dynamic": "Whenever it takes hold of him, it slams him to the ground; he foams at the mouth, grinds his teeth, and turns stiff. I begged your disciples to drive it out, but they could not do it.’",
+      "exegetical_note": "Four stark present-tense verbs portray the recurrent violence: ῥήσσει (‘dashes down / convulses’), ἀφρίζει (‘foams at the mouth’), τρίζει τοὺς ὀδόντας (‘grinds his teeth’; Byzantine 𝔐 adds possessive αὐτοῦ, along with ἂν for ἐὰν and εἶπον for first-aorist εἶπα), and ξηραίνεται (‘dries up / turns stiff and rigid’). Aorist οὐκ ἴσχυσαν (‘they lacked strength / were unable’) underscores the disciples’ humiliating failure despite their earlier authority in 6:7, 13."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he, having answered them, says, ‘O unbelieving generation! Until when shall I be with you? Until when shall I bear-with you? Be bringing him to me.’",
+      "literary": "He answered them, ‘O faithless generation! How much longer must I stay with you? How much longer must I endure you? Bring him to me.’",
+      "dynamic": "Jesus replied to them, ‘What an unbelieving generation! How long must I stay with you? How much longer must I put up with you? Bring the boy to me.’",
+      "exegetical_note": "Historical present λέγει (‘says’, past tense in OLV/ODV) introduces a prophetic lament echoing Deut 32:5, 20 and Num 14:11, 27 (‘a perverse and faithless generation’). Earliest witnesses (𝔓⁴⁵ ℵ A B D L W) read plural αὐτοῖς (‘to them’, encompassing scribes, crowd, father, and disciples alike), whereas Byzantine 𝔐 (C Θ) narrows to singular αὐτῷ (‘to him’, the father alone)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they brought him to him. And having seen him, the spirit immediately threw him into convulsions, and having fallen upon the ground, he was rolling-around, foaming.",
+      "literary": "So they brought the boy to him. As soon as the spirit saw Jesus, it convulsed the boy violently, and he fell to the ground and rolled about, foaming at the mouth.",
+      "dynamic": "So they brought the boy to Jesus. The instant the spirit saw him, it threw the boy into violent convulsions; he collapsed onto the ground and rolled around, foaming at the mouth.",
+      "exegetical_note": "Notice the masculine participle ἰδὼν (‘having seen’) modifying grammatically neuter τὸ πνεῦμα (constructio ad sensum recognizing personal malevolent agency, repeated in 9:26). SR-GNT (ℵ B C L Δ) reads intensified compound συνεσπάραξεν (‘violently convulsed / tore together’, cf. Luke 9:42) with εὐθύς, while Byzantine 𝔐 (A D W Θ) reads εὐθέως and simple ἐσπάραξεν."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he questioned his father, ‘How much time is it since this has happened to him?’ And he said, ‘From childhood.",
+      "literary": "Jesus asked his father, ‘How long has this been happening to him?’ And he answered, ‘Since childhood.",
+      "dynamic": "Jesus asked the boy’s father, ‘How long has he been like this?’ The father answered, ‘Ever since he was a small child.",
+      "exegetical_note": "Perfect γέγονεν (‘has come to be and continues’) probes the chronic depth of the boy’s affliction. Earliest witnesses (ℵ B C* L Δ) preserve the colloquial double-prepositional idiom Ἐκ παιδιόθεν (‘from since childhood’, NT hapax), whereas Byzantine 𝔐 (A C³ D W Θ) trims the pleonastic Ἐκ to read simple Παιδιόθεν."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And often it cast him both into fire and into waters, so that it might destroy him. But if you are able [to do] anything, help us, having been moved-with-compassion toward us.’",
+      "literary": "It has often thrown him both into fire and into water to destroy him. Yet if you can do anything, have compassion on us and help us.’",
+      "dynamic": "Time and again it has hurled him into fire or into water trying to kill him. Please, if there is anything you can do, feel deep compassion for us and help us!’",
+      "exegetical_note": "Notice the locked visceral verb σπλαγχνισθείς (‘having been moved with compassion’—the only time in the Gospels a petitioner explicitly invokes this verb to Jesus!) and the father’s tender plural ἡμῖν / ἡμᾶς (‘help us ... compassion on us’), binding his own anguish to his child’s. SR-GNT reads anarthrous εἰς πῦρ and Hellenistic 2nd-singular δύνῃ (ℵ B C Δ), whereas Byzantine 𝔐 (A D W Θ) reads εἰς τὸ πῦρ and classical δύνασαι."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus said to him, the [saying], ‘“If you are able”? All [things are] possible for the [one] believing.’",
+      "literary": "Jesus said to him, ‘“If you can”! For the one who believes, all things are possible.’",
+      "dynamic": "Jesus answered him, ‘What do you mean, “if you can”? Everything is possible for the one who trusts!’",
+      "exegetical_note": "The neuter article τό before Εἰ δύνῃ functions like quotation marks in Greek grammar, echoing the father’s own hesitant words back to him (‘As for that “If you can”!’; Abbott-Smith G3588). Earliest witnesses (ℵ B C* L W Δ Ψ) preserve this punchy, abrupt retort, whereas Byzantine 𝔐 (A C³ D Θ) expands with πιστεῦσαι (‘If you can believe, all things are possible...’) to smooth the elliptical Greek syntax."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately having cried-out, the father of the child was saying, ‘I believe; be helping my unbelief!’",
+      "literary": "At once the child’s father cried out and said, ‘I believe; lend help to my unbelief!’",
+      "dynamic": "Instantly the boy’s father cried out, ‘I do believe—help me overcome my unbelief!’",
+      "exegetical_note": "One of the most honest prayers in Scripture pairs present indicative Πιστεύω (‘I believe’) with continuous present imperative βοήθει (‘keep helping’) directed to μου τῇ ἀπιστίᾳ (‘my unbelief / lack of faith’). Earliest witnesses (ℵ* A* B C* L W Δ Ψ) transmit this terse cry cleanly, whereas later witnesses and Byzantine 𝔐 (ℵ² A² C³ D Θ) insert μετὰ δακρύων (‘with tears’) before ἔλεγεν and vocative κύριε (‘Lord’) after Πιστεύω."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus, having seen that a crowd is running-together, rebuked the unclean spirit, saying to it, ‘O mute and deaf spirit, I myself command you: come-out from him, and no longer may you enter into him.’",
+      "literary": "When Jesus saw that a crowd was quickly gathering, he rebuked the unclean spirit, saying to it, ‘Mute and deaf spirit, I command you: come out of him and never enter him again.’",
+      "dynamic": "Seeing that a crowd was rapidly converging on them, Jesus rebuked the impure spirit: ‘You deaf and mute spirit, I command you—come out of him and never enter him again!’",
+      "exegetical_note": "Double compound ἐπισυντρέχει (‘is running together toward the spot’, NT hapax legomenon, rendered past tense in OLV/ODV) motivates Jesus to act before spectacle overwhelms the moment. Notice the locked phrase τῷ πνεύματι τῷ ἀκαθάρτῳ (‘the unclean spirit’), emphatic nominative ἐγώ (‘I myself command you’, contrasting Jesus’s sovereign authority with the disciples’ inability), and permanent prohibition μηκέτι εἰσέλθῃς (‘never enter again’). Byzantine 𝔐 slightly alters word order to Τὸ πνεῦμα τὸ ἄλαλον καὶ κωφόν, ἐγώ σοι ἐπιτάσσω."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having cried-out and having convulsed [him] greatly, it came-out; and he became like a dead [person], so that the majority were saying that he died.",
+      "literary": "After shrieking and convulsing him violently, the spirit came out; and the boy lay like a corpse, so that most of them said, ‘He is dead.’",
+      "dynamic": "With a shriek and one last violent convulsion, the spirit left him. The boy lay so limp and motionless, like a corpse, that most of the onlookers thought he had died.",
+      "exegetical_note": "Earliest witnesses (ℵ B C* L Δ) preserve masculine participles κράξας ... σπαράξας (constructio ad sensum for neuter πνεῦμα, cf. 9:20) and articular τοὺς πολλοὺς (‘the majority / most of them’), whereas Byzantine 𝔐 (A C³ D W Θ) grammatically corrects to neuter κράξαν ... σπαράξαν αὐτόν and anarthrous πολλοὺς (‘many’). Notice the deliberate resonance with resurrection imagery in vv. 26–27 (νεκρός, ἀπέθανεν, ἤγειρεν, ἀνέστη)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Jesus, having taken-hold of his hand, raised him, and he rose-up.",
+      "literary": "But Jesus took him by the hand and lifted him up, and he stood up.",
+      "dynamic": "But Jesus grasped him by the hand and helped him up, and the boy got to his feet.",
+      "exegetical_note": "Verbs ἤγειρεν (ἐγείρω ‘raised’) and ἀνέστη (ἀνίστημι ‘rose / stood up’) echo both the raising of Jairus’s daughter (5:41–42) and the two primary verbs of Jesus’s own resurrection (9:9, 31; 16:6). SR-GNT (ℵ B D L Δ) reads κρατήσας τῆς χειρὸς αὐτοῦ, while Byzantine 𝔐 (A C W Θ) places accusative αὐτὸν before τῆς χειρός."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when he had entered into a house, his disciples privately were questioning him, ‘Why were we ourselves not able to cast it out?’",
+      "literary": "After he had gone indoors, his disciples asked him privately, ‘Why could we not cast it out?’",
+      "dynamic": "Once Jesus had gone inside a house, his disciples asked him in private, ‘Why were we unable to drive that spirit out?’",
+      "exegetical_note": "Markan interrogative ὅτι (‘Why?’, cf. 9:11) joins emphatic pronoun Ἡμεῖς (‘we ourselves’, who had previously expelled demons in 6:13). SR-GNT (ℵ B C L Δ) reads standard genitive absolute εἰσελθόντος αὐτοῦ, whereas Byzantine 𝔐 (A D W Θ) reads the unusual accusative absolute εἰσελθόντα αὐτὸν and shifts κατ’ ἰδίαν after ἐπηρώτων αὐτόν."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MRK-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘This kind by nothing is able to come-out, except by prayer and fasting.’",
+      "literary": "And he told them, ‘This kind cannot come out by anything except prayer and fasting.’",
+      "dynamic": "Jesus answered them, ‘This kind of spirit can only be driven out through prayer and fasting.’",
+      "exegetical_note": "Major text-critical crux: SR-GNT agrees with ℵ² A C D L W Θ Ψ f¹ f¹³ and Byzantine 𝔐 in reading ἐν προσευχῇ καὶ νηστείᾳ (‘by prayer and fasting’). However, the earliest Alexandrian and Old Latin witnesses (ℵ* B 0274 itᵏ; 𝔓⁴⁵ is physically fragmentary/damaged at this exact phrase—often debated as 𝔓⁴⁵ᵛⁱᵈ) omit καὶ νηστείᾳ, reading simply ἐν προσευχῇ (‘by prayer alone’). Note that minuscule 2427 (‘Archaic Mark’) is excluded from the apparatus as a modern forgery. Textual critics debate whether early ascetic piety added ‘and fasting’ (paralleling Matt 17:21’s late interpolation and 1 Cor 7:5) or whether early scribes accidentally omitted it; SR-GNT retains the longer reading while the apparatus documents the early 𝔓⁴⁵ / ℵ* B witness tradition transparently."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having gone-out from-there, they were passing-through Galilee, and he was not willing that anyone should know;",
+      "literary": "Leaving that region, they made their way through Galilee, and Jesus did not want anyone to know where they were,",
+      "dynamic": "Leaving that area, they traveled quietly through Galilee. Jesus did not want anyone to know they were there,",
+      "exegetical_note": "Imperfects παρεπορεύοντο (‘were passing along / traveling through’) and οὐκ ἤθελεν (‘did not want’) mark Jesus’s shift from public Galilean crowds to concentrated private instruction of the Twelve on the road toward Jerusalem. SR-GNT reads crasis Κἀκεῖθεν and rare Koine subjunctive γνοῖ (ℵ B C D L), whereas Byzantine 𝔐 reads Καὶ ἐκεῖθεν and Attic γνῷ."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for he was teaching his disciples and was saying to them, ‘The Son of Man is being handed-over into [the] hands of men, and they will kill him, and having been killed, after three days he will rise.’",
+      "literary": "for he was teaching his disciples, saying to them, ‘The Son of Man is being handed over into human hands, and they will kill him; and three days after being killed, he will rise again.’",
+      "dynamic": "because he was devoting his time to teaching his disciples. He kept telling them, ‘The Son of Man is about to be handed over into human hands. They will kill him, and three days after he is killed, he will rise to life again.’",
+      "exegetical_note": "Second Passion prediction (parallel to 8:31 and 10:33–34): note iterative imperfects ἐδίδασκεν (‘was teaching’) and ἔλεγεν (‘was saying’), prophetic/futuristic divine passive παραδίδοται (‘is being handed over’—both betrayed by Judas and delivered by God’s sovereign will, echoing Isa 53:6, 12 LXX), and vivid wordplay between παραδίδοται and εἰς χεῖρας ἀνθρώπων (‘into human hands’). Earliest witnesses (ℵ B C* D L W Δ) preserve Mark’s distinctive μετὰ τρεῖς ἡμέρας (‘after three days’, cf. 8:31; 10:34), whereas Byzantine 𝔐 (A C³ Θ) harmonizes to Matt 17:23 / Luke 9:22 with τῇ τρίτῃ ἡμέρᾳ (‘on the third day’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But they were not-understanding the saying, and they were fearing to question him.",
+      "literary": "Yet they did not understand what he was saying, and they were afraid to ask him about it.",
+      "dynamic": "They still could not grasp what he meant, yet they were too afraid to ask him.",
+      "exegetical_note": "Imperfects ἠγνόουν (‘were failing to comprehend / remained ignorant of’) and ἐφοβοῦντο (‘kept fearing’) capture the disciples’ stunned recoil—likely remembering Peter’s sharp rebuke in 8:32–33—as Jesus’s prediction shatters their triumphalist messianic expectations. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they came into Capernaum. And having come-to-be in the house, he was questioning them, ‘What were you discussing on the road [way]?’",
+      "literary": "Then they came to Capernaum. Once he was inside the house, he asked them, ‘What were you arguing about along the road?’",
+      "dynamic": "When they arrived in Capernaum and were inside the house, Jesus asked them, ‘What were you all debating on the road?’",
+      "exegetical_note": "Notice the locked keyword ἐν τῇ ὁδῷ (‘on the way / road’, repeated in 9:34; 10:32, 52 as the narrative spine of Mark’s central discipleship section 8:27–10:52). Earliest witnesses (ℵ B D W) read plural ἦλθον (‘they came’) and concise Τί ἐν τῇ ὁδῷ διελογίζεσθε; (‘What were you discussing on the road?’, with ℵ B C D L W), whereas Byzantine 𝔐 (A Θ) reads singular ἦλθεν (‘he came’) and inserts πρὸς ἑαυτοὺς (‘among yourselves’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But they were keeping-silent, for with one another they had argued on the road [way] who [was] greater.",
+      "literary": "But they remained silent, because on the road they had been arguing with one another about who was the greatest.",
+      "dynamic": "They stayed completely silent, because along the way they had been arguing among themselves over who was the greatest.",
+      "exegetical_note": "Imperfect ἐσιώπων (‘they kept silent’) poignantly exposes their shame: immediately after Jesus foretold his humiliation and death (v. 31), his followers quarreled (διελέχθησαν) over rank (comparative μείζων functioning superlatively in Koine, ‘who is greatest’). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having sat-down, he called the Twelve and says to them, ‘If anyone wishes to be first, he will be last of all and servant of all.’",
+      "literary": "Sitting down, he summoned the Twelve and said to them, ‘Whoever desires to be first must become the very last of all and the servant of all.’",
+      "dynamic": "Jesus sat down, called the Twelve over, and told them, ‘Anyone who wants to be first must take the very last place and become the servant of everyone.’",
+      "exegetical_note": "Sitting down (καθίσας) assumes the formal posture of an authoritative Jewish teacher; historical present λέγει (‘says’, past tense in OLV/ODV) introduces the upside-down maxim of kingdom status: future imperatival ἔσται (‘must be / shall be’) πάντων ἔσχατος (‘last of all’) and πάντων διάκονος (‘table-attendant / humble servant of all’, distinct from δοῦλος ‘slave’ in 10:44). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having taken a little-child, he stood it in [the] midst of them, and having embraced it in [his] arms, he said to them,",
+      "literary": "Then he took a little child and placed the child among them; taking the child in his arms, he said to them,",
+      "dynamic": "Then he brought a little child forward, had the child stand right in the middle of them, and took the child warmly in his arms. He told them,",
+      "exegetical_note": "Rare Markan verb ἐναγκαλισάμενος (‘having folded in his arms / embraced’, occurring in the NT only here and 10:16) dramatizes Jesus’s radical inversion of honor: in 1st-century Mediterranean society, a young child (παιδίον) possessed zero legal standing or social leverage, serving as the living emblem of the vulnerable ‘least’. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MRK-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Whoever receives one of such little-children upon my name receives me; and whoever receives me does not receive me, but the [One] having sent me.’",
+      "literary": "‘Whoever welcomes one such child in my name welcomes me; and whoever welcomes me welcomes not merely me, but the One who sent me.’",
+      "dynamic": "‘Anyone who welcomes a little child like this on my account welcomes me; and anyone who welcomes me is welcoming not just me, but the One who sent me.’",
+      "exegetical_note": "Grounded in the Jewish principle of authorized agency (שָׁלִיחַ šālîaḥ, ‘a person’s envoy is as the sender himself’, cf. Matt 10:40; John 13:20), Jesus places a powerless child in his own shoes: welcoming (δέξηται) the least ἐπὶ τῷ ὀνόματί μου (‘on the basis of my name / out of allegiance to me’) is direct reception of Jesus and of God who commissioned him (τὸν ἀποστείλαντά με). Note the Semitic dialectical negation ‘not me, but...’ (‘not merely me, but above all...’). Byzantine 𝔐 reads ἐὰν twice for SR-GNT ἂν."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "John said to him, ‘Teacher, we saw someone in your name casting-out demons, and we were trying-to-stop him, because he was not following us.’",
+      "literary": "John said to him, ‘Teacher, we saw someone casting out demons in your name, and we tried to stop him because he was not following us.’",
+      "dynamic": "John spoke up: ‘Teacher, we saw someone driving out demons using your name, and we tried to stop him because he is not following us.’",
+      "exegetical_note": "Conative imperfect ἐκωλύομεν (‘we were trying to prevent / forbid’) and imperfect ἠκολούθει (‘was following’) expose John’s sectarian jealousy—note ‘was not following us’ (ἡμῖν, rather than ‘you’!). Earliest witnesses (ℵ B C L Δ) read concise Ἔφη αὐτῷ ὁ Ἰωάννης, ἐν τῷ ὀνόματί σου, and ἐκωλύομεν ... ἠκολούθει, whereas Byzantine 𝔐 (A D W Θ) expands to Ἀπεκρίθη δὲ αὐτῷ Ἰωάννης, λέγων, omits ἐν, inserts ὃς οὐκ ἀκολουθεῖ ἡμῖν twice, and changes to aorist ἐκωλύσαμεν."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Jesus said, ‘Do not be stopping him; for there is no one who will do a mighty-deed [power] upon my name and will be able quickly to speak-evil-of me.",
+      "literary": "But Jesus answered, ‘Do not stop him; for no one who performs a mighty work in my name will be able soon afterward to speak evil of me.",
+      "dynamic": "‘Do not stop him,’ Jesus replied, ‘because no one who performs a miracle in my name can turn right around and speak badly about me.",
+      "exegetical_note": "Present prohibition Μὴ κωλύετε (‘stop preventing / do not hinder’) affirms genuine spiritual fruit outside the Twelve’s circle: performing a δύναμις (‘mighty work / act of divine power’, locked glossary term) ἐπὶ τῷ ὀνόματί μου (‘invoking my name’) precludes quick slander (κακολογῆσαι, ‘revile / curse’). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For whoever is not against us is for us.",
+      "literary": "For whoever is not against us is on our side.",
+      "dynamic": "Anyone who is not against us is for us.",
+      "exegetical_note": "Complementary to Matt 12:30 / Luke 11:23 (which addresses neutral outsiders refusing decision), this maxim protects fellow kingdom workers from narrow insider exclusion. Earliest witnesses (ℵ B C Δ Ψ) read 1st-person plural ἡμῶν ... ἡμῶν (‘against us ... for us’, Jesus uniting himself with the Twelve), whereas Byzantine 𝔐 (A D L W Θ) reads 2nd-person plural ὑμῶν ... ὑμῶν (‘against you ... for you’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For whoever gives you to drink a cup of water in [my] name, because of Christ you are, Amen, I say to you that he will by-no-means lose his reward.",
+      "literary": "Indeed, whoever gives you a cup of water to drink because you bear the name of Christ—truly I tell you, that person will by no means lose their reward.",
+      "dynamic": "I tell you the truth: anyone who gives you even a cup of water to drink simply because you belong to the Messiah will certainly not lose their reward.",
+      "exegetical_note": "Striking anarthrous genitive Χριστοῦ ἐστε (‘you belong to Christ / Messiah’—the only instance in the Gospels where Jesus uses Χριστός without the article as a virtual title-name) explains the preceding concise phrase ἐν ὀνόματι (‘by name / on account of the name’) in earliest witnesses (ℵ B C* L Δ Ψ). Byzantine 𝔐 (A C³ D W Θ) clarifies by adding μου (‘in my name’) and omits the recitative ὅτι before οὐ μή."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And whoever causes-to-stumble one of these little [ones] believing into me, it is good for him rather if a donkey-millstone lies-around his neck and he has been cast into the sea.",
+      "literary": "And if anyone causes one of these little ones who believe in me to stumble, it would be far better for that person if a great millstone were hung around their neck and they were thrown into the sea.",
+      "dynamic": "On the other hand, if anyone leads one of these humble believers in me into sin, it would be better for them to have a heavy millstone tied around their neck and be thrown into the sea.",
+      "exegetical_note": "Verb σκανδαλίσῃ (‘entrap / cause to stumble into apostasy or sin’) introduces the severe warning of vv. 42–48. Notice the vivid Semitic comparative καλόν ... μᾶλλον (‘better by far’) and concrete image μύλος ὀνικός (‘a millstone turned by a donkey’, massive upper grindstone far heavier than a household handmill, retained in ℵ A B C² L Δ; Byzantine 𝔐 with C* D W Θ reads λίθος μυλικός ‘millstone’ and omits τούτων after μικρῶν). Present passive/middle περίκειται and perfect passive βέβληται vividly depict the irrevocable state of drowning."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And if your hand causes you to stumble, cut it off; it is good for you crippled to enter into life, rather-than having the two hands to go-away into Gehenna, into the unquenchable fire.",
+      "literary": "If your hand leads you to stumble, cut it off. Better for you to enter into life maimed than to go with both hands into Gehenna, into the fire that cannot be quenched.",
+      "dynamic": "If your hand leads you into sin, cut it off! It is far better for you to enter true life maimed than to keep both hands and go into Gehenna, where the fire cannot be put out.",
+      "exegetical_note": "Hyperbolic prophetic metaphor demanding ruthless renunciation of whatever ensnares one into sin: adjective κυλλόν (‘maimed / crippled in hand’) contrasts with entering τὴν ζωήν (‘eternal life’, synonymous with ‘the kingdom of God’ in v. 47) versus τὴν Γέενναν (‘Gehenna’, strictly preserved per locked glossary—Aramaic גֵּיהִנָּם, the Valley of Hinnom south of Jerusalem associated with fiery judgment in Jer 7:31–32; 19:6; Isa 66:24, never flattened into undifferentiated ‘hell’). Byzantine 𝔐 reads dative σοι instead of accusative σε (subject of the infinitive εἰσελθεῖν) and reorders εἰς τὴν ζωὴν before εἰσελθεῖν."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[where their worm does not die, and the fire is not quenched.]]",
+      "literary": "[[where their worm never dies, and the fire is not quenched.]]",
+      "dynamic": "[[where their worm never dies, and the fire is never put out.]]",
+      "exegetical_note": "Byzantine-only verse (omitted by the earliest and strongest witnesses: ℵ B C L W Δ Ψ itᵏ syrˢ copˢᵃ,ᵇᵒ, and absent from SR-GNT). Included in A D Θ f¹ f¹³ and Byzantine 𝔐 by scribal assimilation to the authentic Isa 66:24 refrain standing once at the climax in 9:48, creating a threefold rhythmic repetition after vv. 43, 45, and 47. Translated in double brackets [[...]] from the Robinson-Pierpont Byzantine text to preserve traditional verse numbering."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And if your foot causes you to stumble, cut it off; it is good for you to enter into life lame, rather-than having the two feet to be cast into Gehenna.",
+      "literary": "And if your foot leads you to stumble, cut it off. Better for you to enter into life lame than to be thrown with both feet into Gehenna.",
+      "dynamic": "And if your foot leads you into sin, cut it off! It is far better to enter true life lame than to keep both feet and be thrown into Gehenna.",
+      "exegetical_note": "Second member of the triad (hand, foot, eye—spanning what one does, where one walks, and what one covets). Earliest witnesses (ℵ B C L W Δ Ψ) end cleanly at εἰς τὴν Γέενναν (‘into Gehenna’, locked glossary rendering) with accusative σε, whereas Byzantine 𝔐 (A D Θ) reads dative σοι and appends εἰς τὸ πῦρ τὸ ἄσβεστον (‘into the unquenchable fire’) by assimilation to v. 43."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[where their worm does not die, and the fire is not quenched.]]",
+      "literary": "[[where their worm never dies, and the fire is not quenched.]]",
+      "dynamic": "[[where their worm never dies, and the fire is never put out.]]",
+      "exegetical_note": "Byzantine-only verse (omitted by earliest Alexandrian and Egyptian witnesses: ℵ B C L W Δ Ψ itᵏ syrˢ copˢᵃ,ᵇᵒ, and absent from SR-GNT). Inserted in A D Θ f¹ f¹³ and Byzantine 𝔐 as a second scribal repetition of the Isa 66:24 refrain from 9:48. Translated in double brackets [[...]] from the Robinson-Pierpont Byzantine text to preserve traditional verse numbering."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And if your eye causes you to stumble, cast it out; it is good for you one-eyed to enter into the kingdom [reign] of God, rather-than having two eyes to be cast into Gehenna,",
+      "literary": "And if your eye leads you to stumble, cast it out. Better for you to enter the kingdom of God with a single eye than to be thrown with both eyes into Gehenna,",
+      "dynamic": "And if your eye leads you into sin, tear it out! It is far better to enter God’s kingdom with one eye than to keep both eyes and be thrown into Gehenna,",
+      "exegetical_note": "Notice the parallel equating ‘entering into life’ (vv. 43, 45) with ‘entering into the kingdom of God’ (τὴν Βασιλείαν τοῦ Θεοῦ), as well as the verb ἔκβαλε (‘cast out / tear out’) echoing βληθῆναι (‘be thrown into Gehenna’). Earliest witnesses (ℵ B D L Δ Ψ) read simply εἰς τὴν Γέενναν (and accusative σέ), whereas Byzantine 𝔐 (A C W Θ) reads dative σοι and expands to τὴν γέενναν τοῦ πυρός (‘the Gehenna of fire’, harmonized to Matt 5:22; 18:9)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "where their worm does not die, and the fire is not quenched.",
+      "literary": "where their worm does not die and the fire is not quenched.",
+      "dynamic": "where their worm does not die and the fire is never put out.",
+      "exegetical_note": "Direct citation of the closing judgment oracle of Isaiah (Isa 66:24 LXX: ὁ γὰρ σκώληξ αὐτῶν οὐ τελευτήσει, καὶ τὸ πῦρ αὐτῶν οὐ σβεσθήσεται), placed here alone at the climactic end of the threefold warning in the earliest manuscripts (ℵ B C L W Δ Ψ). Both SR-GNT and 𝔐 agree verbatim in v. 48."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For everyone with fire will be salted.",
+      "literary": "For everyone will be salted with fire.",
+      "dynamic": "For everyone will be salted and purified by fire.",
+      "exegetical_note": "Enigmatic, compact aphorism linked by catchwords ‘fire’ (v. 48) and ‘salt’ (v. 50): just as every covenant grain offering had to be seasoned with salt (Lev 2:13), every follower of Jesus must undergo purifying trials (πυρὶ ἁλισθήσεται) rather than face Gehenna’s destructive fire. Earliest Alexandrian witnesses (ℵ B L W Δ) preserve this stark four-word saying, whereas Byzantine 𝔐 (A C Θ) appends the explanatory Lev 2:13 gloss καὶ πᾶσα θυσία ἁλὶ ἁλισθήσεται (‘and every sacrifice will be salted with salt’), and Western D replaces the first clause with that Leviticus clause altogether."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "MRK-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Good [is] the salt; but if the salt becomes unsalty, with what will you season it? Be having salt in yourselves, and be living-at-peace among one another.’",
+      "literary": "Salt is good; yet if salt loses its saltiness, how can you restore its flavor? Have salt within yourselves, and live at peace with one another.’",
+      "dynamic": "Salt is a good thing, but if salt ever loses its saltiness, how could you make it salty again? Keep that preserving salt within yourselves, and live in peace with one another.’",
+      "exegetical_note": "Closing the entire discourse begun in 9:33–34 (where the Twelve quarreled over greatness!), Jesus links salt’s covenantal fidelity and preservative purity (ἅλας, cognate ἅλα in SR-GNT vs. Byzantine ἅλας) directly to communal peace (present imperative εἰρηνεύετε ἐν ἀλλήλοις, ‘keep living at peace with one another’). Adjective ἄναλον (NT hapax, ‘saltless / insipid’) reflects Dead Sea mineral salt whose sodium chloride could leach out, leaving tasteless gypsum residue."
+    }
+  ]
+}

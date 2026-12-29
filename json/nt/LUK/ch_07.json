@@ -1,0 +1,534 @@
+{
+  "book_code": "LUK",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-07-P1",
+      "title": "The Centurion’s Faith and His Healed Slave",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "LUK-07-P2",
+      "title": "Raising the Widow’s Only Son at Nain",
+      "start_verse": 11,
+      "end_verse": 17
+    },
+    {
+      "id": "LUK-07-P3",
+      "title": "John the Baptist’s Question and Jesus’s Witness",
+      "start_verse": 18,
+      "end_verse": 35
+    },
+    {
+      "id": "LUK-07-P4",
+      "title": "A Sinful Woman Anoints Jesus’s Feet at Simon’s Table",
+      "start_verse": 36,
+      "end_verse": 50
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "After he completed [filled-full] all his sayings into the hearings [ears] of the people, he entered into Capernaum.",
+      "literary": "After bringing all his words to a close in the people’s hearing, Jesus went into Capernaum.",
+      "dynamic": "When Jesus finished delivering all these words to the listening crowd, he went into Capernaum.",
+      "exegetical_note": "Locks πληρόω (‘complete / fill full’, here concluding the Sermon on the Plain) and λαός (‘people’). Semitic idiom εἰς τὰς ἀκοάς (‘into the ears / hearing’) underscores attentive public reception. Textual note: SR-GNT (𝔓⁴⁵, 𝔓⁷⁵, ℵ, B, D, L) opens with temporal Ἐπειδή and Semitic spelling Καφαρναούμ, whereas 𝔐 reads Ἐπεὶ δέ and Καπερναούμ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now a certain centurion’s slave, being ill, was about to die, who was highly-valued to him.",
+      "literary": "There a centurion had a slave whom he valued highly, and who was ill and on the point of death.",
+      "dynamic": "There, a military officer—a centurion—had a deeply valued household slave who had fallen gravely ill and was close to death.",
+      "exegetical_note": "Locks δοῦλος (‘slave’). This Gentile centurion (likely commanding troops stationed at Capernaum under Herod Antipas) stands as the first of Luke–Acts’s striking portraits of devout Roman/Herodian officers (cf. Luke 23:47; Acts 10:1–2). Adjective ἔντιμος (‘prized / precious / highly valued’) illuminates his extraordinary care for a household slave."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having heard concerning Jesus, he sent to him elders of the Jews, asking him that coming he might bring-safely-through his slave.",
+      "literary": "Having heard about Jesus, he sent some Jewish elders to him, asking him to come and heal his slave.",
+      "dynamic": "When the centurion heard about Jesus, he sent some respected Jewish elders to ask Jesus to come and save his slave’s life.",
+      "exegetical_note": "Locks πρεσβύτερος (‘elder’) and δοῦλος (‘slave’). Compound verb διασῴζω (‘bring safely through peril / rescue completely’, favorite of Luke–Acts: Acts 23:24; 27:43–44; 28:1, 4) conveys snatching the dying man back from death’s threshold."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And those having come-near to Jesus were appealing to him earnestly, saying, ‘Worthy he is for whom you shall grant this,",
+      "literary": "When they came to Jesus, they urged him earnestly, saying, ‘He is worthy for you to grant him this,",
+      "dynamic": "When the elders reached Jesus, they pleaded warmly on the officer’s behalf: ‘He truly deserves your help,",
+      "exegetical_note": "Locks παρακαλέω (‘appeal / urge / plead’). Adverb σπουδαίως (‘earnestly / eagerly’) emphasizes their genuine gratitude toward this Gentile patron—sharpening the poignant contrast with the centurion’s own self-effacing humility in vv. 6–7. Textual note: SR-GNT (𝔓⁴⁵, 𝔓⁷⁵, ℵ, B, L) reads Koine 2nd-person singular middle future παρέξῃ, whereas 𝔐 uses Attic spelling παρέξει."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for he loves our nation, and the synagogue he himself built for us.’",
+      "literary": "for he loves our nation, and it was he who built our synagogue for us.’",
+      "dynamic": "because he genuinely loves our nation, and he even funded and built our synagogue for us.’",
+      "exegetical_note": "Locks singular ἔθνος (‘nation’, here explicitly denoting the Jewish people as in Luke 23:2 and Acts 24:2–10) and συναγωγή (‘synagogue’). Emphatic pronoun αὐτός (‘he himself’) celebrates the officer as a generous Gentile ‘God-fearer’ and civic benefactor of Capernaum’s Jewish community."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus was going with them. Now already while he was not far distant from the house, the centurion sent friends, saying to him, ‘Lord, do not trouble-yourself, for I am not adequate that you should enter under my roof;",
+      "literary": "So Jesus went with them. When he was already not far from the house, the centurion sent friends to say to him, ‘Lord, do not burden yourself, for I am not fit for you to enter beneath my roof.",
+      "dynamic": "So Jesus set out with them. When he was almost at the house, the centurion sent friends out to meet him with this message: ‘Lord, please do not put yourself to any trouble, for I do not deserve to have you step under my roof.",
+      "exegetical_note": "Locks Κύριος (‘Lord’). In stark contrast to the elders’ boast ‘he is worthy’ (ἄξιος, v. 4), the centurion confesses οὐ γὰρ ἱκανός εἰμι (‘I am not worthy/sufficient’)—respecting both Jesus’s personal majesty and Jewish purity scruples against entering a Gentile home (cf. Acts 10:28). Textual note: SR-GNT (𝔓⁴⁵, 𝔓⁷⁵, ℵ, B, D, L) omits πρὸς αὐτόν after ἔπεμψεν and orders ἱκανός εἰμι, whereas 𝔐 adds πρὸς αὐτόν and orders εἰμι ἱκανός."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "therefore neither did I deem myself worthy to come to you; rather, speak with a word, and let my servant [boy] be-healed.",
+      "literary": "That is why I did not even presume myself worthy to come to you. Only speak the word, and let my servant be healed.",
+      "dynamic": "That is why I did not even consider myself fit to come meet you in person. Just speak the word from where you are, and let my servant be healed.",
+      "exegetical_note": "Locks ἰάομαι (‘heal’) and παῖς (‘servant / boy’, an affectionate household term used by the centurion in contrast to the narrator’s legal term δοῦλος in vv. 2–3, 10). Textual note: 𝔓⁴⁵ concludes its extant Luke 6–7 portion here, joining 𝔓⁷⁵, ℵ, B, and L in SR-GNT’s vivid 3rd-person aorist passive imperative ἰαθήτω (‘let him be healed!’), whereas 𝔐 (A, C, D, W, Θ) harmonizes to Matt 8:8 with future indicative ἰαθήσεται (‘will be healed’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For even I am a man placed under authority, having soldiers under myself, and I say to this [one], “Go,” and he goes; and to another, “Come,” and he comes; and to my slave, “Do this,” and he does [it].’",
+      "literary": "For I too am a man stationed under authority, with soldiers beneath me; and I say to one, “Go,” and he goes, and to another, “Come,” and he comes, and to my slave, “Do this,” and he does it.’",
+      "dynamic": "I understand how authority works, because I myself take orders from superiors and command soldiers under me. When I tell one soldier, “Go,” he goes; when I tell another, “Come,” he comes; and when I tell my slave, “Do this,” he does it immediately.’",
+      "exegetical_note": "Locks ἐξουσία (‘authority’) and δοῦλος (‘slave’). Drawing an analogy from military chain-of-command, the centurion grasps that Jesus operates directly under God’s sovereign authority, so that sickness and death obey Jesus’s spoken word from a distance just as troops obey an imperial order."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having heard these-things, Jesus marveled at him, and having turned to the crowd following him, he said, ‘I say to you, not-even in Israel have I found so-great faith!’",
+      "literary": "Hearing this, Jesus marveled at him, and turning to the crowd that followed him, he said, ‘I tell you, nowhere—not even inside Israel—have I found faith so great!’",
+      "dynamic": "When Jesus heard those words, he was astonished at the man. Turning around to face the crowd trailing behind him, he declared, ‘I tell you, I have not found faith like this anywhere—not even in Israel!’",
+      "exegetical_note": "Locks ἀκολουθέω (‘follow’) and πίστις (‘faith’). This is one of only two moments in the Gospels where Jesus himself marvels (ἐθαύμασεν)—here at Gentile faith, and in Mark 6:6 at Nazareth’s unbelief. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W; note 𝔓⁴⁵ is lacunose from 7:8 through ch. 8) reads emphatic οὐδέ (‘not even’), whereas 𝔐 reads οὔτε."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-07-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having returned into the house, those who-had-been-sent found the slave being-in-health.",
+      "literary": "When those who had been sent returned to the house, they found the slave completely well.",
+      "dynamic": "When the messengers got back to the house, they found the slave completely healthy.",
+      "exegetical_note": "Locks δοῦλος (‘slave’). Participle ὑγιαίνοντα (‘in sound health’, cf. 5:31) confirms an instantaneous long-distance healing matching the centurion’s exact trust in Jesus’s word. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W) omits the explanatory participle ἀσθενοῦντα (‘who had been sick’) inserted before δοῦλον in 𝔐 (A, C, D, Θ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be in the [time] afterward, he journeyed into a town called Nain, and his disciples and a great crowd were journeying-with him.",
+      "literary": "Soon afterward he went to a town called Nain, and his disciples and a great crowd went along with him.",
+      "dynamic": "Soon afterward, Jesus traveled to a town named Nain, accompanied by his disciples and a large crowd.",
+      "exegetical_note": "Locks μαθητής (‘disciple’). Unique to Luke, Nain sits on the northwest slope of the Hill of Moreh—just across the ridge from Shunem, where Elisha raised the Shunammite woman’s only son (2 Kgs 4:18–37). Textual note: SR-GNT (𝔓⁷⁵, B, L) reads neuter ἐν τῷ ἑξῆς (‘soon afterward’, vs. feminine ἐν τῇ ἑξῆς [ἡμέρᾳ] ‘on the next day’ in ℵ, C, D, W), aorist ἐπορεύθη, and omits ἱκανοί, whereas 𝔐 reads imperfect ἐπορεύετο and adds ἱκανοί (‘many’ after ‘his disciples’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as he drew-near to the gate of the town, then behold, a [man] having died was being carried-out—an only-begotten [one-and-only] son to his mother, and she herself was a widow; and a considerable crowd of the town was with her.",
+      "literary": "As he approached the town gate, behold, a dead man was being carried out—the only son of his mother, and she was a widow; and a sizable crowd from the town was with her.",
+      "dynamic": "Just as he neared the town gate, a funeral procession was coming out. The dead man was his mother’s only son, and she was already a widow; a large crowd from the town was walking with her.",
+      "exegetical_note": "Locks ἰδού (‘behold’). Adjective μονογενής (‘one-and-only / unique’, echoing Jairus’s daughter in 8:42 and the father’s only child in 9:38) paired with χήρα (‘widow’) underscores utter emotional and economic desolation—losing her only son meant losing her sole social protector in antiquity. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W) reads μονογενὴς υἱός and retains ἦν twice, whereas 𝔐 inverts to υἱὸς μονογενής and omits both occurrences of ἦν."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having seen her, the Lord was-moved-with-compassion over her, and he said to her, ‘Stop weeping.’",
+      "literary": "When the Lord saw her, he was moved with compassion for her and said to her, ‘Do not weep.’",
+      "dynamic": "When the Lord saw her, he felt deep compassion for her and gently told her, ‘Do not cry.’",
+      "exegetical_note": "Marks the FIRST occurrence in Luke of Luke’s signature Christological narrative title ὁ Κύριος (‘the Lord’, locking Κύριος; cf. 10:1; 11:39; 12:42; 24:34) paired with visceral locked verb σπλαγχνίζομαι (‘be moved with deep inward compassion’, first of three Lukan occurrences: 7:13; 10:33; 15:20). Jesus acts unasked—not even a plea precedes his mercy."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having come-near, he touched the funeral-bier, and those carrying [it] stood-still; and he said, ‘Young-man, to you I say, be-raised [rise]!’",
+      "literary": "Then he stepped forward and touched the bier, and the bearers stood still. And he said, ‘Young man, I tell you—rise up!’",
+      "dynamic": "Then he stepped up and placed his hand on the open burial stretcher, and the pallbearers halted. ‘Young man,’ Jesus commanded, ‘I tell you, get up!’",
+      "exegetical_note": "Locks ἐγείρω (‘be raised / arise’). Noun σορός designates an open wooden funeral bier/litter (not a sealed coffin); touching it risked seven-day corpse impurity under Num 19:11–16, yet just as in 5:13, Jesus’s life-giving power triumphs over defilement and death alike."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the dead [man] sat-up and began to speak, and he gave him to his mother.",
+      "literary": "The dead man sat up and began to speak, and Jesus gave him back to his mother.",
+      "dynamic": "At once the dead man sat up and began talking, and Jesus handed him back to his mother.",
+      "exegetical_note": "Medical/clinical verb ἀνεκάθισεν (‘sat up in bed / on a litter’, elsewhere in the NT only in Luke’s parallel raising of Tabitha, Acts 9:40!). Closing words καὶ ἔδωκεν αὐτὸν τῇ μητρὶ αὐτοῦ reproduce verbatim the LXX of Elijah restoring the widow of Zarephath’s son in 1 Kgs 17:23—explaining the crowd’s immediate prophetic acclaim in v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now fear seized all, and they were glorifying God, saying, ‘A great prophet has-been-raised-up among us!’ and, ‘God has-visited his people!’",
+      "literary": "Reverent awe seized everyone, and they glorified God, exclaiming, ‘A mighty prophet has been raised among us!’ and, ‘God has come to visit his people!’",
+      "dynamic": "Awe swept over everyone there, and they began praising God, shouting, ‘A mighty prophet has risen among us!’ and ‘God has come to rescue his people!’",
+      "exegetical_note": "Locks προφήτης (‘prophet’), ἐγείρω (divine passive ἠγέρθη ‘has been raised up / has arisen’), and λαός (‘people’). Verb ἐπεσκέψατο (‘visited in saving mercy’) directly echoes Zechariah’s Benedictus in Luke 1:68, 78, hailing Jesus as greater than Elijah and Elisha (cf. Deut 18:15). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads aorist ἠγέρθη, whereas 𝔐 (A, C, W, Θ) shifts to perfect ἐγήγερται."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-07-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And this report went-out in all Judea concerning him, and [in] all the surrounding-country.",
+      "literary": "And this word about him spread throughout all Judea and all the surrounding countryside.",
+      "dynamic": "News of what he had done spread across the entire region of Judea and all the neighboring districts.",
+      "exegetical_note": "Here Ἰουδαία denotes the broad Jewish homeland as a whole (cf. 1:5; 4:44; 23:5), preparing for the report reaching the imprisoned John the Baptist in v. 18. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits a repeated preposition ἐν before πάσῃ τῇ περιχώρῳ, added in 𝔐."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And his disciples reported to John concerning all these-things. And having summoned a certain two of his disciples, John",
+      "literary": "John’s disciples brought him word of all these things. Summoning two of his disciples, John",
+      "dynamic": "John’s disciples brought him reports of everything Jesus was doing. Calling two of his followers to his side, John",
+      "exegetical_note": "Locks μαθητής (‘disciple’). Following SR-GNT’s exact verse division (𝔓⁷⁵, ℵ, B, L), v. 18 concludes with John summoning two disciples and continues directly into the main verb of v. 19, whereas the Byzantine verse division places Καὶ προσκαλεσάμενος... ὁ Ἰωάννης at the start of v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "sent [them] to Jesus, saying, ‘Are you the Coming [One], or should we keep-expecting another?’",
+      "literary": "sent them to Jesus to ask, ‘Are you the one who is to come, or should we look for another?’",
+      "dynamic": "sent them to Jesus with this question: ‘Are you the Coming One we have waited for, or should we keep looking for someone else?’",
+      "exegetical_note": "Title ὁ ἐρχόμενος (‘the Coming One’) echoes John’s own prophecy in 3:16 (cf. Ps 118:26; Mal 3:1). Imprisoned by Herod (3:20) and expecting fiery judgment (3:17), John seeks confirmation when Jesus’s ministry unfolds in mercy and healing instead. Textual note: SR-GNT reads πρὸς τὸν Ἰησοῦν (𝔓⁷⁵, ℵ, A, D, W, 𝔐; vs. πρὸς τὸν Κύριον in B, L, Ξ) and ἕτερον (‘another [of a different sort]’, 𝔓⁷⁵, B, L, W), whereas 𝔐 shifts the opening clause from v. 18 into v. 19 and reads ἄλλον (harmonizing to v. 20 / Matt 11:3)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having arrived before him, the men said, ‘John the Baptist sent us to you, saying, “Are you the Coming [One], or should we keep-expecting another?”’",
+      "literary": "When the men reached him, they said, ‘John the Baptist has sent us to you to ask, “Are you the one who is to come, or should we look for another?”’",
+      "dynamic": "When the two men arrived, they told Jesus, ‘John the Baptist sent us to ask you, “Are you the Coming One, or should we wait for someone else?”’",
+      "exegetical_note": "Exact verbatim repetition of John’s question dramatizes the solemnity of the inquiry. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads Hellenistic aorist εἶπαν and aorist ἀπέστειλεν, whereas 𝔐 reads classical εἶπον and perfect ἀπέσταλκεν (‘has sent’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In that very hour he healed many from diseases and scourges [afflictions] and evil spirits, and to many blind [people] he graciously-granted to see.",
+      "literary": "In that very hour he healed many people of diseases, severe afflictions, and evil spirits, and to many who were blind he granted the gift of sight.",
+      "dynamic": "Right then and there, Jesus healed many people of their illnesses, painful afflictions, and evil spirits, and he gave sight to many who were blind.",
+      "exegetical_note": "Locks θεραπεύω (‘heal’). Luke uniquely inserts this live demonstration right before Jesus’s reply, using the gracious verb ἐχαρίσατο (‘freely bestowed as a gift’, cognate to χάρις) and distinguishing πνεύματα πονηρά (‘evil spirits’, cf. 8:2) from locked phrase πνεύματα ἀκάθαρτα (‘unclean spirits’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) opens with Ἐν ἐκείνῃ τῇ ὥρᾳ and omits article τό before βλέπειν, whereas 𝔐 reads Ἐν αὐτῇ δὲ τῇ ὥρᾳ and adds τό."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, he said to them, ‘Having gone, report to John what you saw and heard: blind [people] receive-sight, lame [people] walk, lepers are cleansed, and deaf [people] hear, dead [people] are raised, poor [people] have-good-news-proclaimed-to-them.",
+      "literary": "And he answered them, ‘Go tell John everything you witnessed and heard: blind eyes regain sight, the lame walk about, lepers stand cleansed, the deaf hear, the dead rise up, and the poor receive the good news proclaimed to them.",
+      "dynamic": "Then Jesus told them, ‘Go back and tell John everything you have just seen and heard: the blind see again, the lame walk, people with leprosy are made clean, the deaf hear, the dead are raised to life, and the poor are hearing the good news proclaimed to them.",
+      "exegetical_note": "Locks ἐγείρω (‘be raised’) and εὐαγγελίζω (passive εὐαγγελίζονται ‘have good news proclaimed to them’). Jesus weaves together Isaiah’s messianic Jubilee signs (Isa 29:18–19; 35:5–6; 26:19; 61:1—notably omitting Isa 61:2’s ‘day of vengeance’, just as in Luke 4:18–19!), letting Isaianic fulfillment answer John’s doubt. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits ὁ Ἰησοῦς and ὅτι while retaining καί before κωφοί, whereas 𝔐 adds ὁ Ἰησοῦς and ὅτι and drops καί."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And blessed [favored] is whoever does not stumble [take-offense] over me.’",
+      "literary": "And blessed is anyone who does not stumble on account of me.’",
+      "dynamic": "And deeply favored is anyone who does not stumble and turn away because of me.’",
+      "exegetical_note": "Locks μακάριος (‘blessed / deeply favored’). A gentle beatitude rather than a harsh rebuke: verb σκανδαλίζω (‘trip over a snare / stumble into offense’) invites John—and every hearer—to embrace a Messiah who brings healing mercy rather than immediate political sword."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when the messengers of John had gone-away, he began to speak to the crowds concerning John: ‘What did you go-out into the wilderness to gaze-at? A reed being shaken by [the] wind?",
+      "literary": "After John’s messengers had departed, Jesus began to speak to the crowds about John: ‘What did you go out into the wilderness to look at? A reed shaken by the wind?",
+      "dynamic": "Once John’s messengers had left, Jesus began speaking to the crowds about John: ‘What did you trek out into the desert to see? A flimsy reed bending in the breeze?",
+      "exegetical_note": "Uses ἄγγελοι in its ordinary human sense (‘messengers’), artfully paving the way for the prophetic ‘messenger’ (ἄγγελος) of Mal 3:1 in v. 27. The ‘reed shaken by the wind’ sharply contrasts John’s unyielding desert courage with pliable courtiers (and possibly alludes to Herod Antipas’s Tiberias coins stamped with a reed!). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads πρὸς τοὺς ὄχλους and aorist ἐξήλθατε across vv. 24–26, whereas 𝔐 reads dative τοῖς ὄχλοις and perfect ἐξεληλύθατε."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Rather, what did you go-out to see? A man clothed in soft garments? Behold, those existing in splendid apparel and luxury are in the royal-palaces.",
+      "literary": "Then what did you go out to see? A man dressed in soft robes? Look, those who wear splendid clothing and live in luxury dwell in royal palaces.",
+      "dynamic": "If not that, what did you go out to see? Someone dressed in fine, soft robes? Look—people who wear luxury garments and live in pampered splendor belong in royal palaces.",
+      "exegetical_note": "Locks ἰδού (‘behold / look’). Sharp historical irony: Luke’s audiences know that John—clothed in desert austerity—presently lies chained inside Herod’s fortress-palace precisely because he confronted royal luxury and sin (3:19–20)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Rather, what did you go-out to see? A prophet? Yes, I say to you, and far-more than a prophet!",
+      "literary": "Then what did you go out to see? A prophet? Yes, I tell you, and much more than a prophet!",
+      "dynamic": "So what did you go out to see? A prophet? Yes, I assure you—far more than a prophet!",
+      "exegetical_note": "Locks προφήτης (‘prophet’). John is περισσότερον προφήτου (‘far more than a prophet’) because he not only foretells the Messiah from afar like Israel’s ancient seers, but is himself the prophesied herald who stands at the threshold and announces the Messiah’s arrival."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This is [the one] concerning whom it stands-written, “Behold, I send my messenger before your face, who will prepare your way ahead-of you.”",
+      "literary": "This is the one of whom it stands written, “Behold, I dispatch my messenger before your face, who shall ready your way ahead of you.”",
+      "dynamic": "He is the very one Scripture speaks of: “Look, I am sending my messenger ahead of you, who will prepare your road before you.”",
+      "exegetical_note": "Locks ἰδού (‘behold’) and ὁδός (‘way’). Conflates Exod 23:20 and Mal 3:1—crucially shifting Malachi’s ‘before ME [YHWH]’ to ‘before YOU [the Messiah]’, placing Jesus in YHWH’s own eschatological coming. Perfect passive γέγραπται (‘stands written’) expresses Scripture’s abiding authority. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits emphatic ἐγώ before ἀποστέλλω, added in 𝔐."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I say to you, among [those] born of women no-one is greater than John; yet the lesser [least] in the kingdom [reign] of God is greater than he.’",
+      "literary": "I assure you, among all borne by women none stands greater than John; yet the smallest inside the kingdom of God is greater than he.’",
+      "dynamic": "I tell you plainly: of everyone ever born to a woman, no one is greater than John; and yet even the least person inside the kingdom of God holds a greater privilege than he.’",
+      "exegetical_note": "Locks βασιλεία τοῦ Θεοῦ (‘kingdom of God’). This contrast is redemptive-historical, not personal: John stands at the summit of the era of promise, yet even the humblest participant in the newly inaugurated messianic kingdom enjoys the full age of fulfillment. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W) reads concise Λέγω ὑμῖν ... Ἰωάννου οὐδείς ἐστιν, whereas 𝔐 (A, Θ, Ψ) expands with γάρ, προφήτης, and τοῦ βαπτιστοῦ."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "(And all the people having heard, and the tax-collectors, vindicated [declared-just] God, having been baptized [with] the baptism of John;",
+      "literary": "(All the people who heard this, including the tax collectors, acknowledged the justice of God, because they had been baptized with John’s baptism;",
+      "dynamic": "(When all the ordinary people—including the tax collectors—heard this, they affirmed that God’s way was right, since they had accepted John’s baptism.",
+      "exegetical_note": "Locks λαός (‘people’) and τελώνης (‘tax collector’). Verses 29–30 form a parenthetical narrator commentary by Luke (matching SR-GNT parentheses) framing how the audience divides. Crucially, ἐδικαίωσαν τὸν Θεόν (‘vindicated / declared God right’) anticipates ἐδικαιώθη ἡ σοφία in v. 35, identifying these humble penitents as Wisdom’s true children."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but the Pharisees and the legal-experts rejected the counsel [purpose] of God for themselves, not having been baptized by him.)",
+      "literary": "whereas the Pharisees and the legal experts rejected God’s purpose for themselves, because they had not been baptized by him.)",
+      "dynamic": "The Pharisees and the experts in the Law, however, rejected God’s saving plan for themselves by refusing to be baptized by John.)",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’). Pairs them with οἱ νομικοί (‘experts in the Law / jurists’, 6× in Luke). Noun ἡ βουλὴ τοῦ Θεοῦ (‘the counsel / saving purpose of God’) is a major theological motif across Luke–Acts (cf. Acts 2:23; 4:28; 13:36; 20:27); refusing John’s baptism of repentance meant nullifying God’s gracious intention toward themselves (εἰς ἑαυτούς)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘To what therefore shall I compare the people of this generation, and to what are they like?",
+      "literary": "‘To what then shall I compare the people of this generation, and what are they like?",
+      "dynamic": "‘So what can I compare the people of this generation to? What are they really like?",
+      "exegetical_note": "Resumes Jesus’s direct discourse after Luke’s narrative aside in vv. 29–30. Phrase τῆς γενεᾶς ταύτης (‘this generation’) evokes Israel’s stubborn wilderness generation (Deut 32:5, 20; Ps 95:10)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They are like little-children sitting in a marketplace and calling-out to one-another, who say, “We played-the-flute for you, and you did not dance; we sang-a-dirge, and you did not weep.”",
+      "literary": "They are like children sitting in the marketplace and calling out to one another, “We piped a flute tune for you, yet you refused to dance; we chanted a dirge, yet you refused to weep.”",
+      "dynamic": "They are just like petulant children sitting around the town square, shouting across to each other, “We played wedding tunes on the flute for you, and you refused to dance! We sang a funeral dirge, and you refused to cry!”",
+      "exegetical_note": "Vivid marketplace vignette of sullen children refusing to join either wedding celebration or funeral mourning—picturing how fickle critics demand that God’s messengers dance to their tune. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads neuter relative ἃ λέγει (plural neuter subject taking singular verb) and omits a second ὑμῖν after ἐθρηνήσαμεν, whereas 𝔐 reads καὶ λέγουσιν and inserts ὑμῖν."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For John the Baptist has-come neither eating bread nor drinking wine, and you say, “He has a demon.”",
+      "literary": "For John the Baptist has come eating no bread and drinking no wine, and you say, “He has a demon.”",
+      "dynamic": "For John the Baptist came living austerely—neither eating regular bread nor drinking wine—and you dismiss him saying, “He has a demon!”",
+      "exegetical_note": "Locks δαιμόνιον (‘demon’). Perfect ἐλήλυθεν (‘has come [with enduring significance]’) pairs with Luke’s concrete expansion ‘eating no bread and drinking no wine’ (echoing John’s lifelong Nazirite abstinence in 1:15). Textual note: SR-GNT (ℵ, B, D, L; note 𝔓⁷⁵ is lacunose at 7:33–34) reads μὴ ἐσθίων ἄρτον μήτε πίνων οἶνον, whereas 𝔐 harmonizes symmetrically to μήτε ἄρτον ἐσθίων μήτε οἶνον πίνων."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Son of Man has-come eating and drinking, and you say, “Behold, a man—a glutton and a wine-drinker, a friend of tax-collectors and sinners!”",
+      "literary": "The Son of Man has come eating and drinking, and you say, “Look, a glutton and a drunkard, a friend of tax collectors and sinners!”",
+      "dynamic": "Then the Son of Man came freely sharing meals and drink with people, and you sneer, “Look at this glutton and heavy drinker—a companion of tax collectors and sinners!”",
+      "exegetical_note": "Locks υἱὸς τοῦ ἀνθρώπου (‘Son of Man’), ἰδού (‘behold / look’), τελώνης (‘tax collector’), and ἁμαρτωλός (‘sinner’). Slanderous label φάγος καὶ οἰνοπότης echoes Deut 21:20’s rebellious son, yet turns unintentionally into one of the Gospel’s most treasured titles for Jesus: ‘friend of tax collectors and sinners’."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-07-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet wisdom was-vindicated by all her children.’",
+      "literary": "Yet wisdom is vindicated by all her children.’",
+      "dynamic": "Even so, God’s wisdom is proven right by every one of her children.’",
+      "exegetical_note": "Gnomic aorist passive ἐδικαιώθη (‘is vindicated / proven right’) links directly back to v. 29 (ἐδικαίωσαν τὸν Θεόν): those who welcome both John’s call to repentance and Jesus’s table grace prove themselves Wisdom’s genuine children (Prov 8–9). Textual note: 𝔓⁷⁵ resumes here and supports SR-GNT’s exact reading ἀπὸ πάντων τῶν τέκνων αὐτῆς (‘by all her children’, 𝔓⁷⁵, B, L, W), whereas 𝔐 (A, D, Θ, Ψ) shifts πάντων to the end (ἀπὸ τῶν τέκνων αὐτῆς πάντων) and ℵ singularly reads ἔργων (‘works’). Compare parallel Matt 11:19, where SR-GNT reads ἀπὸ τῶν τέκνων αὐτῆς without Lukan universal πάντων (‘all’), while early Alexandrian MSS (ℵ, B*, W) read ἀπὸ τῶν ἔργων αὐτῆς (‘by her deeds’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now one of the Pharisees was asking him that he might eat with him; and having entered into the house of the Pharisee, he reclined-at-table.",
+      "literary": "One of the Pharisees invited him to dine with him, so he entered the Pharisee’s house and reclined at table.",
+      "dynamic": "One of the Pharisees invited Jesus over for a meal, so Jesus went into the Pharisee’s house and took his place reclining at the table.",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’). Opens the first of Luke’s three distinctive Pharisee-banquet scenes (7:36–50; 11:37–54; 14:1–24). Guests reclined on low couches resting on their left elbows, leaving their feet angled outward behind them—making the woman’s approach in v. 38 completely natural. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads τὸν οἶκον and κατεκλίθη, whereas 𝔐 reads τὴν οἰκίαν and ἀνεκλίθη."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And behold, a woman who was a sinner in the town—and having learned that he is reclining-at-table in the house of the Pharisee—having brought an alabaster-flask of perfumed-ointment,",
+      "literary": "And behold, a woman in the town who was a sinner, learning that he was reclining at table in the Pharisee’s house, brought an alabaster jar of perfumed ointment;",
+      "dynamic": "Now a woman in that town who had a well-known reputation as a sinner learned that Jesus was dining at the Pharisee’s house. Carrying an alabaster jar of fragrant ointment,",
+      "exegetical_note": "Locks ἰδού (‘behold’), ἁμαρτωλός (‘sinner’), and Φαρισαῖος (‘Pharisee’). Luke leaves her unnamed and never equates her with Mary Magdalene (8:2) or Mary of Bethany (John 12:1–8). An alabaster vessel (ἀλάβαστρον) sealed costly fragrant oil (μύρον), often worn on a cord or kept as a woman’s treasured possession. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) orders γυνὴ ἥτις ἦν ἐν τῇ πόλει ἁμαρτωλός and reads κατάκειται, whereas 𝔐 reorders γυνὴ ἐν τῇ πόλει ἥτις ἦν ἁμαρτωλός, drops καί, and reads ἀνάκειται."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having stood behind beside his feet weeping, with [her] tears she began to wet his feet, and with the hairs of her head she was wiping [them], and she was tenderly-kissing his feet and anointing [them] with the perfumed-ointment.",
+      "literary": "and standing behind him at his feet, weeping, she began to bathe his feet with her tears, wiping them with the hair of her head, kissing his feet again and again, and anointing them with the ointment.",
+      "dynamic": "she stood behind him near his feet, weeping uncontrollably. Her tears began falling onto his feet, and she wiped them dry with her own hair, showering his feet with kisses and pouring the fragrant ointment over them.",
+      "exegetical_note": "Three vivid descriptive imperfects—ἐξέμασσεν (‘kept wiping’), intensive κατεφίλει (‘kept kissing fervently’), and ἤλειφεν (‘kept anointing’)—capture an overwhelming outpouring of gratitude. Letting down her unbound hair in public broke strict Jewish modesty conventions, showing utter disregard for social shame in her devotion to Jesus. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) places ὀπίσω before παρὰ τοὺς πόδας and fronts τοῖς δάκρυσιν before ἤρξατο, whereas 𝔐 moves both phrases to later positions."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having seen [this], the Pharisee who invited him spoke within himself, saying, ‘This [man], if he were a prophet, would be knowing who and what-sort the woman [is] who touches him—that she is a sinner!’",
+      "literary": "Seeing this, the Pharisee who had invited him said to himself, ‘If this man were a prophet, he would know who and what sort of woman this is who is touching him—that she is a sinner!’",
+      "dynamic": "Watching all this, the Pharisee who had invited Jesus thought to himself, ‘If this man were really a prophet, he would immediately know who this woman touching him is and what kind of life she leads—she is a notorious sinner!’",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’), προφήτης (‘prophet’), and ἁμαρτωλός (‘sinner’). Second-class contrary-to-fact condition (εἰ ἦν ... ἐγίνωσκεν ἄν, ‘if he were—which he clearly is not—he would know’) drips with dramatic irony: in the very next verse, Jesus proves he is indeed a prophet—and more—by answering the Pharisee’s unspoken inward thought!"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Jesus said to him, ‘Simon, I have something to tell you.’ And he says, ‘Teacher, speak.’",
+      "literary": "Answering him, Jesus said, ‘Simon, I have something to tell you.’ ‘Speak, Teacher,’ he replied.",
+      "dynamic": "Jesus spoke straight to his unspoken thought: ‘Simon, I have something to say to you.’ ‘Go ahead and tell me, Teacher,’ Simon replied.",
+      "exegetical_note": "Locks διδάσκαλος (‘Teacher’). Narrative historical present φησίν (‘he says’, preserved in OAV and rendered naturally in past tense in OLV/ODV) snaps the dialogue into crisp focus as Jesus addresses his host by name for the first time. Textual note: SR-GNT (ℵ, B, D, L; note 𝔓⁷⁵ is lacunose at v. 40) places φησίν at the end of Simon’s reply, whereas 𝔐 places φησιν before Διδάσκαλε."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Two debtors were [in-debt] to a certain moneylender: the one was owing five-hundred denarii, and the other fifty.",
+      "literary": "‘A certain moneylender had two debtors: one owed five hundred denarii, and the other fifty.",
+      "dynamic": "‘Two men owed money to the same lender. One owed five hundred silver denarii, and the other owed fifty.",
+      "exegetical_note": "A denarius represented a standard day’s wage for a rural laborer: five hundred denarii amounted to roughly a year and a half to two years’ earnings, whereas fifty denarii was under two months’ pay—a sharp ten-to-one contrast, yet neither debtor could pay."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now as they did not have [wherewith] to repay, to both he freely-forgave [the-debt]. Which of them therefore will love him more?’",
+      "literary": "When neither of them had the means to repay, he graciously canceled the debts of both. Which of them, then, will love him more?’",
+      "dynamic": "Since neither of them had any way to pay him back, he generously wiped out both debts. Now tell me: which of those two will love him more?’",
+      "exegetical_note": "Verb ἐχαρίσατο (‘freely bestowed / graciously canceled a debt’, cognate to χάρις; cf. 7:21) underscores sheer, unmerited grace given to completely insolvent debtors. Textual note: 𝔓⁷⁵ resumes at vv. 41–43, joining ℵ, B, D, L in omitting εἰπέ (‘say’) and ordering πλεῖον ἀγαπήσει αὐτόν, whereas 𝔐 adds εἰπέ and orders πλεῖον αὐτὸν ἀγαπήσει."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Simon said, ‘I suppose that [the one] to whom he freely-forgave the more.’ And he said to him, ‘Rightly you have-judged.’",
+      "literary": "Simon answered, ‘I suppose the one to whom he canceled the larger debt.’ And Jesus said to him, ‘You have judged rightly.’",
+      "dynamic": "‘I suppose the one who had the bigger debt canceled,’ Simon answered cautiously. ‘Your judgment is right,’ Jesus replied.",
+      "exegetical_note": "Simon’s guarded verb Ὑπολαμβάνω (‘I suppose / I presume’) hints that he already senses the trap closing—just like David answering Nathan’s parable in 2 Sam 12:5–7. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads anarthrous Σίμων, whereas 𝔐 adds article ὁ."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having turned toward the woman, to Simon he said, ‘Do you see this woman? I entered into your house—water for my feet you did not give; yet this [woman] with [her] tears wet my feet and with her hairs wiped [them].",
+      "literary": "Then turning toward the woman, he said to Simon, ‘Do you see this woman? I entered your house, and you gave me no water for my feet; yet she has bathed my feet with her tears and wiped them with her hair.",
+      "dynamic": "Then, turning his gaze toward the woman, he spoke to Simon: ‘Do you truly see this woman? When I walked into your house, you offered me no water to wash my feet; yet she has washed my feet with her tears and dried them with her hair.",
+      "exegetical_note": "Jesus physically turns toward the marginalized woman while addressing Simon (στραφεὶς πρὸς τὴν γυναῖκα, τῷ Σίμωνι ἔφη), compelling Simon to look beyond a dismissive label (‘sinner’) to a living human being. Providing foot-washing water was basic Mediterranean courtesy for an honored guest (Gen 18:4; 1 Sam 25:41). Textual note: SR-GNT (ℵ, B, D, L; note 𝔓⁷⁵ is lacunose at vv. 44–45) reads ὕδωρ μοι ἐπὶ πόδας and ταῖς θριξὶν αὐτῆς, whereas 𝔐 reads ὕδωρ ἐπὶ τοὺς πόδας μου and expands to ταῖς θριξὶν τῆς κεφαλῆς αὐτῆς."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "A kiss to me you did not give; yet this [woman], from [the time] I entered, has not ceased tenderly-kissing my feet.",
+      "literary": "You gave me no kiss of greeting; yet she, from the moment I came in, has not stopped kissing my feet.",
+      "dynamic": "You did not welcome me with a kiss of greeting; yet from the moment I arrived, she has not stopped showering my feet with kisses.",
+      "exegetical_note": "Second point of hospitality contrast: a respectful cheek kiss welcomed an equal or honored teacher (cf. 22:48), whereas the woman kisses Jesus’s feet in humble, grateful reverence. Note: 𝔓⁷⁵ is lacunose here (resuming at v. 46)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "With olive-oil my head you did not anoint; yet this [woman] with perfumed-ointment anointed my feet.",
+      "literary": "You did not anoint my head with olive oil; yet she has anointed my feet with fragrant ointment.",
+      "dynamic": "You did not even refresh my head with ordinary olive oil; yet she has poured costly perfumed ointment over my feet.",
+      "exegetical_note": "Third contrast escalates both cost and dignity: inexpensive everyday olive oil (ἔλαιον, Ps 23:5) for the head versus precious perfumed ointment (μύρον) for the feet. Textual note: 𝔓⁷⁵ resumes at v. 46 and supports SR-GNT word order ἤλειψεν τοὺς πόδας μου (with ℵ, B, L) vs. 𝔐 ἤλειψέν μου τοὺς πόδας."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On-account-of which, I say to you, her sins—the many—have-been-forgiven, because she loved much; yet to whom little is forgiven, little he loves.’",
+      "literary": "Therefore I tell you, her sins, many as they are, have been forgiven—hence she has shown great love. Yet the one who is forgiven little loves little.’",
+      "dynamic": "For that reason, I tell you, her many sins have already been forgiven—that is why she has shown such overflowing love! On the other hand, someone who is forgiven little shows little love.’",
+      "exegetical_note": "Locks ἀφίημι (‘forgive’). Crucial exegetical point: perfect passive ἀφέωνται (‘have been forgiven [and stand forgiven]’) paired with the second half (‘to whom little is forgiven, little he loves’) and the preceding two-debtors parable proves that ὅτι ἠγάπησεν πολύ is evidential (‘which is shown by the fact that she loved much’ / ‘hence she has loved greatly’), NOT meritorious—her lavish love overflows from forgiveness already received through faith (confirmed explicitly in v. 50: ‘Your faith has saved you’)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to her, ‘Your sins have-been-forgiven.’",
+      "literary": "Then he said to her, ‘Your sins have been forgiven.’",
+      "dynamic": "Then Jesus spoke directly to her: ‘Your sins are completely forgiven.’",
+      "exegetical_note": "Locks ἀφίημι (‘forgive’). Jesus now turns public declaration into direct personal assurance—using the identical perfect passive ἀφέωνται (‘stand forgiven’) spoken to the paralyzed man in 5:20."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And those reclining-at-table-with [him] began to say within themselves, ‘Who is this [one] who even forgives sins?’",
+      "literary": "Those reclining at table with him began to say among themselves, ‘Who is this who even forgives sins?’",
+      "dynamic": "The other dinner guests began murmuring to themselves, ‘Who is this man who even claims to forgive sins?’",
+      "exegetical_note": "Locks ἀφίημι (‘forgive’). Echoes the scribes’ and Pharisees’ stunned question in 5:21, leaving the central Christological question ringing across the dinner hall: only God can forgive sins."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LUK-07-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he said to the woman, ‘Your faith has-saved you; go into peace.’",
+      "literary": "Yet he said to the woman, ‘Your faith has saved you; go in peace.’",
+      "dynamic": "Then Jesus told the woman, ‘Your faith has saved you. Go in peace.’",
+      "exegetical_note": "Locks πίστις (‘faith’) and σῴζω (‘save’, perfect active σέσωκέν emphasizing enduring state of salvation—identical to 8:48!). Semitic farewell πορεύου εἰς εἰρήνην (Heb. לֵךְ לְשָׁלוֹם, 1 Sam 1:17; 20:42) sends her out into God’s wholeness and covenant shalom, confirming that faith—not merit—received salvation."
+    }
+  ]
+}

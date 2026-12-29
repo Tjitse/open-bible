@@ -1,0 +1,420 @@
+{
+  "book_code": "LUK",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-03-P1",
+      "title": "The Prophetic Summons of John in the Wilderness",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "LUK-03-P2",
+      "title": "John Demands Fruit Worthy of Repentance",
+      "start_verse": 7,
+      "end_verse": 14
+    },
+    {
+      "id": "LUK-03-P3",
+      "title": "John Proclaims the Mightier One and Is Imprisoned by Herod",
+      "start_verse": 15,
+      "end_verse": 20
+    },
+    {
+      "id": "LUK-03-P4",
+      "title": "The Baptism of Jesus and the Voice from Heaven",
+      "start_verse": 21,
+      "end_verse": 22
+    },
+    {
+      "id": "LUK-03-P5",
+      "title": "The Genealogy of Jesus Back to Adam and God",
+      "start_verse": 23,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now in [the] fifteenth year of the imperial-reign of Tiberius Caesar, [while] Pontius Pilate [was] governing Judea, and Herod [was] serving-as-tetrarch of Galilee, and Philip his brother [was] serving-as-tetrarch of the region of Ituraea and Trachonitis, and Lysanias [was] serving-as-tetrarch of Abilene,",
+      "literary": "In the fifteenth year of the reign of Tiberius Caesar, when Pontius Pilate was governor of Judea, Herod was tetrarch of Galilee, his brother Philip was tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene,",
+      "dynamic": "In the fifteenth year of Emperor Tiberius’s reign—while Pontius Pilate served as governor of Judea, Herod Antipas ruled as tetrarch of Galilee, his brother Philip ruled the region of Ituraea and Trachonitis, and Lysanias governed Abilene—",
+      "exegetical_note": "Like Thucydides and Israel’s classical prophets (Isa 1:1; Jer 1:1–3), Luke anchors the launch of John’s and Jesus’s public mission in a sixfold imperial and regional synchronism dating to c. 28–29 CE (Tiberius succeeded Augustus in August 14 CE). Locks biological ἀδελφός (‘brother’). SR-GNT preserves the uncontracted spelling τετρααρχοῦντος (ℵ, B, D) against Byzantine τετραρχοῦντος."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "during [the] high-priesthood of Annas and Caiaphas, [a] word of God came-to-be upon John, the son of Zechariah, in the wilderness.",
+      "literary": "while Annas and Caiaphas held the high priesthood, God’s word came upon John, son of Zechariah, out in the wilderness.",
+      "dynamic": "during the high priesthood of Annas and Caiaphas, the word of God came to John, Zechariah’s son, out in the desert wilderness.",
+      "exegetical_note": "Locks singular ἀρχιερεύς (‘high priest’): Joseph Caiaphas held the official Roman appointment (18–36 CE), yet his father-in-law Annas (deposed in 15 CE) retained immense dynastic prestige and informal authority as patriarch (cf. John 18:13; Acts 4:6). Formula ἐγένετο ῥῆμα Θεοῦ ἐπί echoes classic prophetic calls (Jer 1:1–2; Ezek 1:3; Hos 1:1 LXX), marking John as God’s renewed prophetic voice."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he came into all [the] surrounding-region of the Jordan, proclaiming [heralding] [a] baptism of repentance into [for] release [forgiveness] of sins,",
+      "literary": "And he went through the entire region around the Jordan, proclaiming a baptism of repentance for the forgiveness of sins,",
+      "dynamic": "John traveled all through the countryside bordering the Jordan River, publicly proclaiming a baptism of repentance that leads to the forgiveness of sins.",
+      "exegetical_note": "Locks κηρύσσω (‘proclaim / herald’), μετάνοια (‘repentance’, covenantal turning back to God), and ἄφεσις (‘forgiveness / release’, echoing Zechariah’s prophecy in 1:77 and foreshadowing Acts 2:38). Minor difference: SR-GNT omits the article τήν before περίχωρον (ℵ*, B, L, W) against Byzantine πᾶσαν τὴν περίχωρον (ℵ², A, C, D, Θ, 𝔐)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "as it-has-been-written in [the] scroll of [the] words of Isaiah the prophet:\n‘[A] voice of [one] crying-out in the wilderness:\n“Prepare the way of [the] Lord,\nstraight make his beaten-paths.",
+      "literary": "as it stands written in the scroll of the words of Isaiah the prophet:\n‘A voice of one calling aloud in the wilderness:\n“Make ready the way of the Lord,\nlay straight his paths.",
+      "dynamic": "This happened just as it stands written in the scroll of the prophet Isaiah:\n‘A voice shouts out in the desert wilderness:\n“Prepare the highway for the Lord’s arrival;\nmake every path straight before him!",
+      "exegetical_note": "Cites Isa 40:3–5 LXX (vv. 4–6), uniquely extending the quotation beyond Matthew and Mark to reach universal salvation in v. 6. Locks προφήτης (‘prophet’), Κύριος (‘Lord’, LXX YHWH), and ὁδός (‘way’); note adjectival εὐθείας (‘straight’, G2117) is distinct from adverbial εὐθύς (‘immediately’). Minor difference: SR-GNT omits λέγοντος (‘saying’) after προφήτου (ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, C, Θ) adds λέγοντος."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "Every ravine will be filled-full,\nand every mountain and hill will be brought-low;\nand the crooked-places will become into [a] straight [road],\nand the rough-ways into smooth ways;",
+      "literary": "Every ravine shall be filled,\nand every mountain and hill leveled low;\ncrooked stretches shall become a straight path,\nand rough tracks turned into smooth roads;",
+      "dynamic": "Every deep ravine will be filled in,\nand every mountain and hill will be leveled down;\ncrooked stretches will be straightened out,\nand jagged trails turned into smooth roadways;",
+      "exegetical_note": "Locks πληρόω (‘fill’) and ὁδός (‘way / road’). The royal highway engineering imagery of Isa 40:4 LXX—leveling proud mountains and raising sunken valleys—resonates directly with the Magnificat’s social-spiritual reversal (1:52)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-03-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "and all flesh will see the salvation of God.”’",
+      "literary": "and all flesh shall behold the salvation of God.”’",
+      "dynamic": "and all mortal humanity will witness the salvation God brings.”’",
+      "exegetical_note": "Climax of Luke’s extended Isa 40:5 citation! Locks σάρξ (‘flesh’, Hebraic ‘all flesh’ = all humanity without ethnic exclusion) and τὸ σωτήριον (‘salvation / saving deliverance’), directly linking Simeon’s Nunc Dimittis (2:30) and Paul’s climactic word in Rome (Acts 28:28)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore he was saying to the crowds coming-out to be baptized by him, ‘Offspring of vipers! Who warned you to flee from the coming wrath?",
+      "literary": "So he said to the crowds coming out to be baptized by him, ‘Brood of vipers! Who warned you to flee from the wrath about to come?",
+      "dynamic": "John spoke bluntly to the crowds flocking out to be baptized by him: ‘You brood of vipers! Who gave you the idea you could slip away from the coming judgment?",
+      "exegetical_note": "Imperfect Ἔλεγεν portrays John’s repeated, stinging prophetic rebuke. Whereas Matt 3:7 directs ‘brood of vipers’ specifically to Pharisees and Sadducees, Luke widens the warning to all crowds coming out (τοῖς ἐκπορευομένοις ὄχλοις), evoking desert snakes fleeing brushfires ahead of approaching eschatological wrath (ὀργή)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Produce therefore fruits worthy of repentance, and do not begin to say within yourselves, “We have Abraham [as] father”; for I say to you that God is able out-of these stones to raise-up children to Abraham.",
+      "literary": "Produce fruit befitting repentance, and do not start claiming among yourselves, “Abraham is our father”; for I tell you, God can raise up children for Abraham out of these very stones.",
+      "dynamic": "Prove your repentance by the visible fruit of your lives! And do not start telling yourselves, “We are safe because Abraham is our ancestor.” Let me tell you, God can raise up children for Abraham right out of these desert stones!",
+      "exegetical_note": "Locks μετάνοια (‘repentance’) and ἐγείρω (‘raise up’). Plural καρπούς (‘fruits’) demands concrete ethical transformation (specified in vv. 10–14) rather than complacent reliance on ancestral privilege; Hebrew/Aramaic wordplay echoes behind ‘stones’ (ʾăbānîm) and ‘children/sons’ (bānîm). Early papyrus 𝔓⁴ resumes here (extant continuously from 3:8 through 4:2)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And already even the ax lies against the root of the trees; every tree therefore not producing good fruit is being-cut-down and thrown into fire.’",
+      "literary": "Even now the ax lies ready at the root of the trees; therefore every tree that fails to bear good fruit is cut down and cast into the fire.’",
+      "dynamic": "Even now the ax is poised right at the root of the trees! Every tree that does not bear good fruit will be chopped down and thrown into the fire.’",
+      "exegetical_note": "Vivid prophetic present indicatives κεῖται, ἐκκόπτεται, and βάλλεται convey imminent eschatological urgency—Israel’s crisis has already arrived (cf. Isa 10:33–34; Luke 13:6–9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the crowds were questioning him, saying, ‘What then should we do?’",
+      "literary": "And the crowds asked him, ‘What then should we do?’",
+      "dynamic": "The crowds pressed him, ‘Then what should we do?’",
+      "exegetical_note": "Verses 10–14 are unique to Luke, illustrating concrete social ethics of repentance—and introducing the classic Lukan conversion question ‘What should we do?’ (cf. Acts 2:37; 16:30). Text-critical note: SR-GNT reads deliberative aorist subjunctive ποιήσωμεν (𝔓⁴, ℵ, B, C, D, L, W) here and in vv. 12 and 14, whereas Byzantine 𝔐 (A, Θ) reads future indicative ποιήσομεν."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, he was saying to them, ‘The [one] having two tunics, let him share with the [one] not having, and the [one] having food, let him do likewise.’",
+      "literary": "He answered them, ‘Whoever has two tunics must share with the one who has none, and whoever has food must do the same.’",
+      "dynamic": "John replied, ‘Anyone who owns two shirts should share one with someone who has none, and anyone with food should share it the same way.’",
+      "exegetical_note": "A χιτών (‘tunic’) was the standard inner garment; owning a spare while a neighbor went bare violated covenant solidarity (Isa 58:7; cf. 1 John 3:17). Text-critical note: SR-GNT reads narrative imperfect ἔλεγεν (𝔓⁴, ℵ, B, C, L, W), whereas Byzantine 𝔐 (A, D, Θ) shifts to historical present λέγει."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And tax-collectors also came to be baptized, and they said to him, ‘Teacher, what should we do?’",
+      "literary": "Tax collectors also came to be baptized and asked him, ‘Teacher, what should we do?’",
+      "dynamic": "Even tax collectors came to be baptized and asked him, ‘Teacher, what should we do?’",
+      "exegetical_note": "Locks τελώνης (‘tax collector’, local customs/toll agents notorious for gouging under Roman tax-farming) and διδάσκαλος (‘Teacher’, notably applied here to John as well as Jesus). SR-GNT reads deliberative subjunctive ποιήσωμεν against Byzantine future ποιήσομεν."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Nothing more beyond what has-been-appointed to you exact [collect].’",
+      "literary": "He told them, ‘Exact nothing beyond the sum assigned to you.’",
+      "dynamic": "John answered, ‘Never collect a single coin more than the rate officially set for you.’",
+      "exegetical_note": "Remarkably, John does not demand that tax collectors abandon their vocation, but rather practice rigorous integrity within it—refusing the extortionate overcharging by which toll collectors enriched themselves (cf. Zacchaeus in 19:8)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-03-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And [men] serving-as-soldiers also were questioning him, saying, ‘What should we also do?’ And he said to them, ‘Extort-by-violence no-one nor accuse-falsely, and be content with your wages.’",
+      "literary": "Soldiers on duty also asked him, ‘And what should we do?’ He said to them, ‘Never shake anyone down by force or bring false charges, and remain satisfied with your wages.’",
+      "dynamic": "Some soldiers on active duty also asked him, ‘And what about us? What should we do?’ He told them, ‘Never shake anyone down with threats or frame them with false charges, and live satisfied with your wages.’",
+      "exegetical_note": "Present participle στρατευόμενοι denotes armed personnel on active campaign or police duty (likely Herod Antipas’s troops or Judean auxiliary forces guarding Jordan customs stations). Rare verbs διασείω (‘shake down / intimidate for bribes’) and συκοφαντέω (‘bring fraudulent blackmail charges’, cf. 19:8) target chronic military abuses; ὀψώνιον denotes a soldier’s rations and regular pay. Minor word-order difference: SR-GNT reads Τί ποιήσωμεν καὶ ἡμεῖς; and εἶπεν αὐτοῖς (𝔓⁴, ℵ, B, C*, L) against Byzantine Καὶ ἡμεῖς τί ποιήσομεν; and εἶπεν πρὸς αὐτούς (A, D, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now [while] the people [was] eagerly-expecting and all [were] reasoning in their hearts concerning John, whether-perhaps he himself might-be the Christ [Messiah],",
+      "literary": "As the people were filled with expectation and all were wondering in their hearts about John, whether perhaps he might be the Christ,",
+      "dynamic": "Expectation was running high among the people, and everyone was quietly wondering in their hearts whether John himself might be the Messiah.",
+      "exegetical_note": "Locks λαός (‘people’), καρδία (‘heart’), and articular ὁ Χριστός (‘the Christ / the Messiah’). Literary optative εἴη expresses speculative uncertainty, setting up John’s crystal-clear self-effacing witness (cf. John 1:19–27; Acts 13:25)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "John answered, saying to all, ‘I on-the-one-hand with-water baptize you, but there comes the [one] stronger than-me, of whom I am not fit to untie the strap of his sandals; he himself will baptize you in [the] Holy Spirit and fire,",
+      "literary": "John answered them all, ‘I baptize you with water, yet one stronger than I is coming, whose sandal strap I am not fit to unloose. He himself will baptize you with the Holy Spirit and fire.",
+      "dynamic": "John addressed them all plainly: ‘I baptize you with water, but someone far greater than I am is coming—someone so exalted that I am not even fit to kneel and untie his sandal straps. He will baptize you with the Holy Spirit and with fire!",
+      "exegetical_note": "Locks Πνεῦμα Ἅγιον (‘Holy Spirit’). Untying a master’s sandals was considered too menial even for a Hebrew bondservant. ‘Holy Spirit and fire’ holds together both purifying Pentecostal outpouring (Acts 2:3–4) and refining/consuming eschatological judgment (v. 17; Mal 3:2–3). Minor word-order difference: SR-GNT orders λέγων πᾶσιν ὁ Ἰωάννης (𝔓⁴, ℵ, B, C, L, W) against Byzantine ὁ Ἰωάννης ἅπασιν λέγων (A, D, Θ, 𝔐)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "whose winnowing-shovel [is] in his hand to thoroughly-cleanse his threshing-floor and to gather-together the wheat into his granary, but the chaff he will burn-up with unquenchable fire.’",
+      "literary": "His winnowing fork is already in his hand to clear his threshing floor completely and gather the wheat into his barn, but the chaff he will burn up with unquenchable fire.’",
+      "dynamic": "He already holds his winnowing shovel in his hand to sweep his threshing floor clean and gather the wheat into his barn, while the useless chaff he will burn up in a fire that never goes out.’",
+      "exegetical_note": "Vivid agrarian harvest judgment metaphor: tossing threshed grain into the evening breeze with a wooden shovel/fork (πτύον) separates heavy grain from windblown chaff (Ps 1:4; Isa 41:16; Mal 4:1). Text-critical note: SR-GNT reads infinitives of purpose διακαθᾶραι ... καὶ συναγαγεῖν (𝔓⁴, ℵ*, B, W), whereas Byzantine 𝔐 (ℵ², A, C, D, L, Θ) shifts to finite futures καὶ διακαθαριεῖ ... καὶ συνάξει by assimilation to Matt 3:12."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So with many other-things also exhorting [appealing], he was proclaiming-good-news to the people.",
+      "literary": "So with many other exhortations as well, he proclaimed good news to the people.",
+      "dynamic": "With many other urgent appeals like these, John kept announcing the good news to the people.",
+      "exegetical_note": "Locks παρακαλέω (‘exhort / appeal’), εὐαγγελίζω (‘proclaim good news’), and λαός (‘people’). Notably, Luke frames even John’s demanding call to repentance as ‘good news’, because God’s salvation is breaking in! Bodmer Papyrus 𝔓⁷⁵ begins its extant text of Luke right here at 3:18 (preserving 3:18–22 before a lacuna at 3:23–32)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Herod the tetrarch, being-reproved by him concerning Herodias, the wife of his brother, and concerning all the evil-things which Herod did,",
+      "literary": "Yet Herod the tetrarch, when John rebuked him over Herodias, his brother’s wife, and over all the evil things Herod had done,",
+      "dynamic": "However, John also publicly rebuked Herod the tetrarch for marrying his brother’s wife Herodias and for all the other wicked deeds Herod had committed.",
+      "exegetical_note": "Herod Antipas had divorced his Nabataean wife to marry Herodias, the wife of his half-brother Herod (called Philip in Mark 6:17), violating Lev 18:16; 20:21 (cf. Josephus, Ant. 18.5.1–2). Locks biological ἀδελφός (‘brother’). Luke narrates John’s arrest proactively right here to clear the stage cleanly for Jesus’s baptism and public ministry."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-03-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "added also this upon all: he locked-up John in prison.",
+      "literary": "capped it all by locking John up in prison.",
+      "dynamic": "So Herod crowned all his crimes with one more: he had John locked away in prison.",
+      "exegetical_note": "According to Josephus (Ant. 18.5.2), Herod imprisoned John in the desert fortress of Machaerus east of the Dead Sea. Text-critical note: SR-GNT reads vivid asyndetic κατέκλεισεν ... ἐν φυλακῇ (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, C, Θ) adds καί and the article τῇ (καὶ κατέκλεισεν ... ἐν τῇ φυλακῇ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-03-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it came-to-be, in the being-baptized [of] all the people, and [of] Jesus having-been-baptized and praying, [that] the heaven was opened,",
+      "literary": "Now when all the people were being baptized, and when Jesus also had been baptized and was praying, the sky was opened,",
+      "dynamic": "One day, while all the people were being baptized, Jesus was baptized too. As he stood praying afterward, the heavens opened wide,",
+      "exegetical_note": "Distinctively Lukan touches: (1) John is not even named in the scene (having exited in v. 20), placing sole spotlight on Jesus’s solidarity with ‘all the people’ (λαός, locked term); and (2) Jesus is praying (προσευχομένου) when heaven opens—inaugurating Luke’s signature portrait of Jesus praying at every decisive turning point (cf. 5:16; 6:12; 9:18, 28–29; 11:1; 22:41; 23:34, 46)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-03-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the Holy Spirit came-down in bodily form like [a] dove upon him, and [a] voice came-to-be out-of heaven: ‘You are my Son, the beloved; in you I am well-pleased.’",
+      "literary": "and the Holy Spirit descended upon him in bodily form like a dove. And a voice came from heaven: ‘You are my beloved Son; in you I take great delight.’",
+      "dynamic": "and the Holy Spirit came down upon him in visible bodily form like a dove. Then a voice spoke out of heaven: ‘You are my dearly loved Son; you bring me complete joy!’",
+      "exegetical_note": "Locks Πνεῦμα Ἅγιον (‘Holy Spirit’). Unique to Luke is σωματικῷ εἴδει (‘in visible bodily form’), emphasizing the concrete historical reality of Jesus’s messianic anointing (cf. 4:18; Acts 10:38). The heavenly voice weaves Ps 2:7 (royal Davidic Son) with Isa 42:1 (delighted-in Suffering Servant). Major text-critical crux: SR-GNT follows the overwhelming earliest Alexandrian and Byzantine consensus (𝔓⁴, 𝔓⁷⁵, ℵ, A, B, L, W, 𝔐) reading Σὺ εἶ ὁ Υἱός μου ὁ ἀγαπητός, ἐν σοὶ εὐδόκησα (with Byzantine adding λέγουσαν ‘saying’ and ὡσεί), whereas Western Codex Bezae (D), several Old Latin manuscripts, and Justin/Clement quote Ps 2:7 LXX verbatim: Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε (‘You are my Son; today I have begotten you’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus himself was, [when] beginning, about thirty years [of age], being [a] son—as it was supposed—of Joseph, the [son] of Heli,",
+      "literary": "Now Jesus himself was about thirty years of age when he began his ministry, being the son (as was supposed) of Joseph, the son of Heli,",
+      "dynamic": "Jesus was around thirty years old when he began his public work. He was publicly regarded as the son of Joseph, son of Heli,",
+      "exegetical_note": "Age thirty marked full Levitical maturity (Num 4:3) and David’s accession to the throne (2 Sam 5:4). Parenthetical ὡς ἐνομίζετο (‘as was commonly supposed’) carefully guards the virgin conception of ch. 1 while honoring Joseph’s legal paternity. Unlike Matthew’s descending royal line from Abraham (Matt 1:1–17), Luke traces Jesus’s lineage backward from Joseph all the way to Adam and God (v. 38) through David’s son Nathan (v. 31), underscoring universal human solidarity. Minor word-order difference: SR-GNT orders ἦν Ἰησοῦς ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα (𝔓⁴, ℵ, B, L, W) against Byzantine ἦν ὁ Ἰησοῦς ὡσεὶ ἐτῶν τριάκοντα ἀρχόμενος (A, Θ, 𝔐); note 𝔓⁷⁵ has a lacuna across 3:23–32."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Matthat, the [son] of Levi, the [son] of Melchi, the [son] of Jannai, the [son] of Joseph,",
+      "literary": "the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,",
+      "dynamic": "son of Matthat, son of Levi, son of Melchi, son of Jannai, son of Joseph,",
+      "exegetical_note": "Greek repeats only the genitive article τοῦ (‘the [son] of’) seventy-five times across vv. 23–38. Minor spelling difference: SR-GNT reads Ἰανναί (𝔓⁴, ℵ, B, L) against Byzantine Ἰαννά (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Mattathias, the [son] of Amos, the [son] of Nahum, the [son] of Esli, the [son] of Naggai,",
+      "literary": "the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,",
+      "dynamic": "son of Mattathias, son of Amos, son of Nahum, son of Esli, son of Naggai,",
+      "exegetical_note": "Post-exilic descendants in the non-regnal Davidic line preserved in family records; names such as Mattathias, Amos, and Nahum reflect enduring Second Temple Jewish naming traditions."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Maath, the [son] of Mattathias, the [son] of Semein, the [son] of Josech, the [son] of Joda,",
+      "literary": "the son of Maath, the son of Mattathias, the son of Semein, the son of Josech, the son of Joda,",
+      "dynamic": "son of Maath, son of Mattathias, son of Semein, son of Josech, son of Joda,",
+      "exegetical_note": "Text-critical note on archaic name forms: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁴, ℵ, B, L) in reading Σεμεΐν, Ἰωσήχ, and Ἰωδά, whereas Byzantine 𝔐 (A, W, Θ) assimilates them to more familiar biblical forms Σεμεΐ, Ἰωσήφ, and Ἰούδα."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Joanan, the [son] of Rhesa, the [son] of Zerubbabel, the [son] of Shealtiel, the [son] of Neri,",
+      "literary": "the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri,",
+      "dynamic": "son of Joanan, son of Rhesa, son of Zerubbabel, son of Shealtiel, son of Neri,",
+      "exegetical_note": "Here Luke’s line briefly intersects Matthew’s royal line at Zerubbabel and Shealtiel (Matt 1:12; cf. Ezra 3:2; Hag 1:1)—often explained via levirate marriage or adoption joining the Solomon and Nathan branches of David’s house during the Babylonian exile."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Melchi, the [son] of Addi, the [son] of Cosam, the [son] of Elmadam, the [son] of Er,",
+      "literary": "the son of Melchi, the son of Addi, the son of Cosam, the son of Elmadam, the son of Er,",
+      "dynamic": "son of Melchi, son of Addi, son of Cosam, son of Elmadam, son of Er,",
+      "exegetical_note": "Minor spelling difference: SR-GNT reads Ἐλμαδάμ (𝔓⁴, ℵ, B, L) against Byzantine Ἐλμωδάμ (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Joshua, the [son] of Eliezer, the [son] of Jorim, the [son] of Matthat, the [son] of Levi,",
+      "literary": "the son of Joshua, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi,",
+      "dynamic": "son of Joshua, son of Eliezer, son of Jorim, son of Matthat, son of Levi,",
+      "exegetical_note": "Text-critical note: SR-GNT reads Ἰησοῦ (‘Joshua’, Hebrew Yeshua/Yehoshua, 𝔓⁴, ℵ, B, L), whereas Byzantine 𝔐 (A, W, Θ) alters the ancestor’s name to Ἰωσή (‘Jose’), likely out of scribal hesitancy to repeat the sacred name Jesus in the lineage."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Simeon, the [son] of Judah, the [son] of Joseph, the [son] of Jonam, the [son] of Eliakim,",
+      "literary": "the son of Simeon, the son of Judah, the son of Joseph, the son of Jonam, the son of Eliakim,",
+      "dynamic": "son of Simeon, son of Judah, son of Joseph, son of Jonam, son of Eliakim,",
+      "exegetical_note": "Minor spelling difference: SR-GNT reads Ἰωνάμ (𝔓⁴, ℵ, B, L) against Byzantine Ἰωνάν (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Melea, the [son] of Menna, the [son] of Mattatha, the [son] of Natham, the [son] of David,",
+      "literary": "the son of Melea, the son of Menna, the son of Mattatha, the son of Nathan, the son of David,",
+      "dynamic": "son of Melea, son of Menna, son of Mattatha, son of Nathan, son of David,",
+      "exegetical_note": "Luke traces Jesus back to King David through David’s son Nathan (2 Sam 5:14; 1 Chr 3:5; Zech 12:12), rather than Solomon (as in Matt 1:6–7). Minor spelling differences: SR-GNT preserves Μεννά and Ναθάμ (𝔓⁴, ℵ, B, L) against Byzantine Μαϊνάν and familiar Ναθάν (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Jesse, the [son] of Obed, the [son] of Boaz, the [son] of Sala, the [son] of Nahshon,",
+      "literary": "the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon,",
+      "dynamic": "son of Jesse, son of Obed, son of Boaz, son of Sala, son of Nahshon,",
+      "exegetical_note": "Text-critical note: SR-GNT preserves the unusual Alexandrian spellings Ἰωβήδ, Βόος, and Σαλὰ (𝔓⁴, ℵ*, B), whereas Byzantine 𝔐 (A, D, L, W, Θ) conforms them to standard Ruth 4:18–22 / Matt 1:4–5 forms Ὠβήδ, Βοόζ, and Σαλμών (‘Salmon’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Amminadab, the [son] of Admin, the [son] of Arni, the [son] of Hezron, the [son] of Perez, the [son] of Judah,",
+      "literary": "the son of Amminadab, the son of Admin, the son of Arni, the son of Hezron, the son of Perez, the son of Judah,",
+      "dynamic": "son of Amminadab, son of Admin, son of Arni, son of Hezron, son of Perez, son of Judah,",
+      "exegetical_note": "Notable text-critical crux: Bodmer Papyrus 𝔓⁷⁵ resumes right here at 3:33 (extant through 4:2) alongside 𝔓⁴, ℵ, B, and L in attesting the difficult extra/split pair Ἀδμὶν ... Ἀρνί (SR-GNT prints Ἀμιναδάβ, Ἀδμίν, Ἀρνί), whereas Byzantine 𝔐 (A, D, W, Θ) harmonizes the line to Ruth 4:19 / Matt 1:3–4 by reading single Ἀράμ (‘Aram’ / Ram) between Amminadab and Hezron."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Jacob, the [son] of Isaac, the [son] of Abraham, the [son] of Terah, the [son] of Nahor,",
+      "literary": "the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor,",
+      "dynamic": "son of Jacob, son of Isaac, son of Abraham, son of Terah, son of Nahor,",
+      "exegetical_note": "Passing straight past Abraham—where Matthew’s genealogy stops (Matt 1:1–2)—Luke marches steadily back into primeval Genesis history (Gen 11:24–26) to proclaim a Savior for the entire human family."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Serug, the [son] of Reu, the [son] of Peleg, the [son] of Eber, the [son] of Shelah,",
+      "literary": "the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah,",
+      "dynamic": "son of Serug, son of Reu, son of Peleg, son of Eber, son of Shelah,",
+      "exegetical_note": "Follows the post-flood lineage of Gen 11:14–22 LXX. Minor spelling difference: SR-GNT reads Φάλεκ (𝔓⁴, 𝔓⁷⁵, ℵ, B, L) against Byzantine Φάλεγ (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Cainan, the [son] of Arphaxad, the [son] of Shem, the [son] of Noah, the [son] of Lamech,",
+      "literary": "the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech,",
+      "dynamic": "son of Cainan, son of Arphaxad, son of Shem, son of Noah, son of Lamech,",
+      "exegetical_note": "Luke follows the Septuagint text of Gen 11:12–13 LXX (and 1 Chr 1:18 LXX), which includes this second ‘Cainan’ (SR-GNT Καϊνάμ in 𝔓⁴, 𝔓⁷⁵, ℵ, B, L vs. Byzantine Καϊνάν in A, W, Θ, 𝔐; absent from the Hebrew Masoretic Text) between Shelah and Arphaxad."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Methuselah, the [son] of Enoch, the [son] of Jared, the [son] of Mahalalel, the [son] of Kenan,",
+      "literary": "the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalalel, the son of Kenan,",
+      "dynamic": "son of Methuselah, son of Enoch, son of Jared, son of Mahalalel, son of Kenan,",
+      "exegetical_note": "Follows the pre-flood patriarchs of Gen 5:9–25 LXX. Minor spelling differences: SR-GNT reads Ἰάρετ and Καϊνάμ (𝔓⁴, 𝔓⁷⁵, ℵ, B, L) against Byzantine Ἰαρέδ and Καϊνάν (A, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-03-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the [son] of Enosh, the [son] of Seth, the [son] of Adam, the [son] of God.",
+      "literary": "the son of Enosh, the son of Seth, the son of Adam, the son of God.",
+      "dynamic": "son of Enosh, son of Seth, son of Adam, son of God.",
+      "exegetical_note": "A breathtaking theological climax: tracing Jesus back to ‘Adam, the son of God’ sets the stage directly for the wilderness temptation in 4:1–13—where Jesus, newly proclaimed God’s beloved Son (3:22), succeeds as the true Second Adam against the very devil who overcame the first Adam in Eden!"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "book_code": "MRK",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MRK-15-P1",
+      "title": "Jesus Delivered to Pilate and Barabbas Released",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "MRK-15-P2",
+      "title": "The Soldiers Mock the King of the Jews",
+      "start_verse": 16,
+      "end_verse": 20
+    },
+    {
+      "id": "MRK-15-P3",
+      "title": "The Crucifixion at Golgotha",
+      "start_verse": 21,
+      "end_verse": 32
+    },
+    {
+      "id": "MRK-15-P4",
+      "title": "The Death of Jesus and the Centurion’s Confession",
+      "start_verse": 33,
+      "end_verse": 41
+    },
+    {
+      "id": "MRK-15-P5",
+      "title": "The Burial of Jesus by Joseph of Arimathea",
+      "start_verse": 42,
+      "end_verse": 47
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately early-in-the-morning, having held a consultation, the chief-priests with the elders and scribes and the whole council [Sanhedrin], having bound Jesus, led [him] away and handed [him] over to Pilate.",
+      "literary": "And immediately at daybreak the chief priests held a consultation with the elders and scribes and the entire Sanhedrin; they bound Jesus, led him away, and handed him over to Pilate.",
+      "dynamic": "At the first light of dawn, the leading priests met together with the elders, the teachers of the Law, and the entire high council to reach a formal decision. They bound Jesus, led him away, and turned him over to Pilate.",
+      "exegetical_note": "Because Roman prefects held judicial hearings at daybreak (πρωΐ, the fourth Roman watch foreshadowed in 13:35) and Jewish courts lacked authority to execute capital sentences (John 18:31), the full Sanhedrin (ὅλον τὸ Συνέδριον) ratifies its nocturnal verdict at dawn and hands Jesus over (παρέδωκαν, fulfilling 10:33) to Pontius Pilate (Prefect of Judea, 26–36 CE). SR-GNT follows ℵ B C L in reading εὐθὺς πρωῒ and anarthrous Πιλάτῳ, whereas Byzantine A D Θ 𝔐 read εὐθέως ἐπὶ τὸ πρωῒ and articular τῷ Πιλάτῳ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate questioned him, ‘Are you yourself the King of the Jews?’ And he, having answered, says to him, ‘You yourself say [so].’",
+      "literary": "Pilate questioned him, ‘Are you the King of the Jews?’ And answering him, Jesus replied, ‘You say so.’",
+      "dynamic": "Pilate asked him directly, ‘Are you the King of the Jews?’ Jesus answered him, ‘You are the one saying it.’",
+      "exegetical_note": "Translating the Sanhedrin’s religious charge of messianic blasphemy (14:61–64) into Roman political treason (maiestas), Pilate asks with emphatic Σὺ (‘You—this bruised, bound Galilean?’). Jesus’s cryptic Σὺ λέγεις (‘You say [so]’) neither denies his kingship nor endorses Pilate’s political caricature of kingship. Historical present λέγει (SR-GNT ℵ B C L, preserved in OAV and rendered past tense in OLV/ODV) is smoothed to aorist εἶπεν in Byzantine A D Θ 𝔐."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the chief-priests were accusing him of-many-things.",
+      "literary": "And the chief priests kept bringing many accusations against him.",
+      "dynamic": "Then the leading priests began leveling charge after charge against him.",
+      "exegetical_note": "Imperfect κατηγόρουν depicts a relentless barrage of political and seditious indictments pressed by the chief priests (cf. Luke 23:2). Note that Byzantine/Western witnesses like U f¹³ add an explanatory clause (αὐτὸς δὲ οὐδὲν ἀπεκρίνατο, ‘but he answered nothing’), absent from both SR-GNT and Robinson-Pierpont 𝔐."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate again questioned him, saying, ‘Do you not answer anything? Behold, how-many-things they accuse against you!’",
+      "literary": "So Pilate questioned him again, saying, ‘Have you no answer to make? Look how many charges they are bringing against you!’",
+      "dynamic": "Pilate pressed him again: ‘Aren’t you going to defend yourself at all? Listen to how many accusations they are piling up against you!’",
+      "exegetical_note": "Under Roman cognitio extra ordinem procedure, a defendant’s refusal to contest formal charges invited automatic condemnation, heightening Pilate’s perplexity. SR-GNT follows ℵ B C D in repeating κατηγοροῦσιν (‘they accuse’, echoing v. 3), whereas Byzantine A Θ 𝔐 substitute καταμαρτυροῦσιν (‘they testify against’, echoing 14:60)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet Jesus no-longer answered anything, so-that Pilate was marveling.",
+      "literary": "Yet Jesus made no further reply, so that Pilate marveled.",
+      "dynamic": "Yet Jesus said nothing more, leaving Pilate astonished.",
+      "exegetical_note": "Jesus’s composed silence before Roman imperial power again evokes the Suffering Servant of Isaiah 53:7, astonishing the governor (infinitive of result ὥστε θαυμάζειν τὸν Πιλᾶτον), who was accustomed to frantic pleas for mercy."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now at [each] festival he was-accustomed-to-release to them one prisoner whom they were requesting.",
+      "literary": "Now at the festival he used to release for them a single prisoner, whomever they requested.",
+      "dynamic": "Now it was the governor’s custom at the festival to pardon any one prisoner the crowd asked for.",
+      "exegetical_note": "Customary imperfects ἀπέλυεν (‘used to release’) and παρῃτοῦντο (‘used to request’) introduce an amnesty gesture—paralleled in ancient Roman provincial records (e.g., P.Flor. 61)—by which Pilate seeks an exit from condemning a prisoner he deems harmless. SR-GNT reads ὃν παρῃτοῦντο (ℵ* B*), whereas Byzantine A C D Θ 𝔐 read emphatic relative ὅνπερ ᾐτοῦντο."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And there was the [one] called Barabbas, having been bound with the insurrectionists who in the uprising had committed murder.",
+      "literary": "And a man named Barabbas was in prison with the rebels who had committed murder during the insurrection.",
+      "dynamic": "Among those held in chains was a man named Barabbas, arrested along with the rebels who had committed murder during a recent uprising.",
+      "exegetical_note": "Aramaic Βαραββᾶς means ‘Son of the Father’ (bar ʾabbā)—a breathtaking narrative irony alongside Jesus, who cried ‘Abba, Father’ in Gethsemane (14:36) and is confessed as ‘Son of God’ in 15:39! Pluperfect πεποιήκεισαν (‘had committed’) confirms Barabbas’s genuine revolutionary bloodshed (στάσις). SR-GNT follows ℵ B C D L in reading στασιαστῶν (‘the rebels/insurrectionists’), whereas Byzantine A Θ 𝔐 read compound συστασιαστῶν (‘his fellow rebels’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having gone-up, the crowd began to ask-for-themselves just-as he was-accustomed-to-do for them.",
+      "literary": "And the crowd came up and began to ask Pilate to do for them according to his custom.",
+      "dynamic": "Just then the crowd marched up to the governor and began demanding that he grant them the usual festival pardon.",
+      "exegetical_note": "SR-GNT follows earliest Alexandrian and Western witnesses (ℵ B D) in reading ἀναβὰς (‘having come up’ to the elevated tribunal or Herod’s palace courtyard) without adverb ἀεὶ, whereas Byzantine A C Θ 𝔐 read ἀναβοήσας (‘having cried aloud’) and insert ἀεὶ (‘always’) before ἐποίει."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate answered them, saying, ‘Do you wish [that] I release to you the King of the Jews?’",
+      "literary": "Pilate answered them, ‘Do you want me to release for you the King of the Jews?’",
+      "dynamic": "Pilate replied to them, ‘Would you like me to release the King of the Jews for you?’",
+      "exegetical_note": "Pilate’s sarcastic use of the title ‘the King of the Jews’ (recurring six times across 15:2–32) attempts to bypass the priestly leadership by appealing directly to Passover pilgrims—a political miscalculation that backfires fatally."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For he was realizing that through envy the chief-priests had handed him over.",
+      "literary": "For he realized that it was out of envy that the chief priests had handed him over.",
+      "dynamic": "He could plainly see that the leading priests had turned Jesus over to him out of sheer jealousy.",
+      "exegetical_note": "Imperfect Ἐγίνωσκεν (‘well knew / perceived’) and pluperfect παραδεδώκεισαν expose the hollowness of the treason charge: Pilate recognizes internal Jewish rivalry (φθόνος, ‘envy/jealousy’ over Jesus’s popular authority) rather than genuine anti-Roman insurgency."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet the chief-priests stirred-up the crowd so-that rather he might release Barabbas to them.",
+      "literary": "But the chief priests incited the crowd to have him release Barabbas for them instead.",
+      "dynamic": "But the leading priests worked the crowd into a frenzy, urging them to demand the release of Barabbas instead.",
+      "exegetical_note": "Vivid verb ἀνέσεισαν (‘shook up, agitated like a quake’, also Luke 23:5) reveals how the priestly establishment manipulated the crowd into trading the Prince of Peace for an armed revolutionary."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate again having answered was saying to them, ‘What therefore shall I do [with him] whom you call the King of the Jews?’",
+      "literary": "Pilate spoke to them again, asking, ‘Then what shall I do with the man you call the King of the Jews?’",
+      "dynamic": "Pilate called back to them, ‘Then what do you want me to do with the one you call the King of the Jews?’",
+      "exegetical_note": "Instead of upholding Roman justice by acquitting an innocent man, Pilate surrenders the judicial initiative to the mob. SR-GNT follows ℵ B C in concise πάλιν ἀποκριθεὶς ἔλεγεν ... Τί οὖν ποιήσω and articular τὸν Βασιλέα, whereas Byzantine A D Θ 𝔐 read ἀποκριθεὶς πάλιν εἶπεν, insert θέλετε (‘do you want’), and omit τὸν before βασιλέα."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they again cried-out, ‘Crucify him!’",
+      "literary": "And they shouted back, ‘Crucify him!’",
+      "dynamic": "‘Crucify him!’ they roared back.",
+      "exegetical_note": "Aorist ἔκραξαν (‘shrieked/roared’) marks the first appearance of the verb σταυρόω (‘crucify’, locked glossary term) in Mark’s Passion narrative—demanding Rome’s most shameful punishment, reserved for slaves and seditious provincials."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet Pilate was saying to them, ‘Why, what evil did he do?’ But they exceedingly cried-out, ‘Crucify him!’",
+      "literary": "Pilate asked them, ‘Why? What evil has he done?’ Yet they shouted all the louder, ‘Crucify him!’",
+      "dynamic": "‘Why? What crime has he committed?’ Pilate asked them. But they only screamed louder, ‘Crucify him!’",
+      "exegetical_note": "Explanatory γάρ inside a question (Τί γὰρ) carries colloquial force ‘Why, what evil has he done?’, placing an explicit testimony to Jesus’s innocence on the Roman prefect’s own lips. SR-GNT follows ℵ B C L in reading ἐποίησεν κακόν and adverb περισσῶς (‘exceedingly/vehemently’), whereas Byzantine A D Θ 𝔐 transpose κακὸν ἐποίησεν and read comparative περισσοτέρως (‘all the more’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MRK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate, wishing to make the sufficient [satisfaction] for the crowd, released Barabbas to them, and handed-over Jesus, having scourged [him], in-order-that he might be crucified.",
+      "literary": "So Pilate, wishing to satisfy the crowd, released Barabbas for them; and after having Jesus scourged, he handed him over to be crucified.",
+      "dynamic": "Eager to appease the crowd, Pilate set Barabbas free; then he ordered Jesus to be brutally flogged and handed him over to be crucified.",
+      "exegetical_note": "Packed with two striking Roman legal Latinisms reflecting Mark’s Rome-oriented readership: (1) τὸ ἱκανὸν ποιῆσαι directly calques Latin satisfacere (‘give legal/political satisfaction, appease’); (2) φραγελλώσας transliterates Latin flagellare—the brutal Roman flagrum whip tipped with bone and lead pellets that routinely preceded crucifixion and tore flesh to the ribs, often proving fatal in itself (Josephus, War 6.304)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MRK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the soldiers led him away inside the courtyard—which is [the] praetorium—and they call-together the whole cohort.",
+      "literary": "Then the soldiers led him away inside the palace courtyard—that is, the praetorium—and summoned the entire cohort.",
+      "dynamic": "The soldiers led Jesus inside the courtyard of the governor’s palace—known as the praetorium—and assembled the entire garrison company.",
+      "exegetical_note": "Historical present συγκαλοῦσιν (OAV ‘call together’, OLV/ODV past tense). Mark translates Judean αὐλή (‘palace courtyard’) for Roman readers with the Latin loanword πραιτώριον (praetorium, the Roman governor’s official Jerusalem headquarters, probably Herod’s fortified palace on the western hill). Noun σπεῖρα denotes a Roman military cohort (cohors, nominally 600 auxiliary soldiers—a staggering show of mockery against one bleeding prisoner)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MRK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they clothe him [in] purple, and having woven a thorny crown, they place [it] around him,",
+      "literary": "They clothed him in a purple cloak, and twisting together a crown of thorns, they placed it on his head,",
+      "dynamic": "They draped him in a purple robe, twisted a wreath of sharp thorns together, and jammed it onto his head.",
+      "exegetical_note": "Two historical presents (ἐνδιδύσκουσιν ... περιτιθέασιν, preserved in OAV, converted to past tense in OLV/ODV; Byzantine reads shorter present ἐνδύουσιν). Purple dye (πορφύρα, perhaps a faded crimson military sagum) and the thorn wreath (ἀκάνθινος στέφανος, mimicking a Hellenistic royal radiate crown) enact a cruel Saturnalia-like coronation parody—unwittingly heralding Jesus’s authentic kingship."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MRK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they began to salute him, ‘Hail, King of the Jews!’",
+      "literary": "and they began to salute him: ‘Hail, King of the Jews!’",
+      "dynamic": "Then they began saluting him in mockery: ‘Hail, King of the Jews!’",
+      "exegetical_note": "Parodies the Roman imperial acclamation Ave, Caesar! (‘Hail, Caesar!’). SR-GNT follows ℵ B C D L in direct vocative Βασιλεῦ, whereas Byzantine A Θ 𝔐 read nominative-for-vocative with article ὁ βασιλεὺς."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MRK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were striking his head with a reed, and were spitting on him, and placing [their] knees, they were paying-homage to him.",
+      "literary": "They kept striking his head with a reed, spitting on him, and dropping to their knees to pay him mock homage.",
+      "dynamic": "Again and again they beat him on the head with a reed staff, spat on him, and dropped to their knees in mock worship.",
+      "exegetical_note": "Three iterative imperfects (ἔτυπτον ... ἐνέπτυον ... προσεκύνουν) prolong the brutal pantomime of royal homage—driving the thorns deeper with the mock scepter (κάλαμος) and fulfilling Jesus’s precise prophecy of Gentile spitting and mockery (10:34; Isa 50:6)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MRK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when they had mocked him, they stripped off him the purple and clothed him [in] his own outer-garments; and they lead him out in-order-that they might crucify him.",
+      "literary": "And when they had finished mocking him, they stripped him of the purple cloak and put his own clothes back on him. Then they led him out to crucify him.",
+      "dynamic": "Once they had their fill of mocking him, they pulled off the purple cloak and dressed him again in his own garments. Then they marched him out to be crucified.",
+      "exegetical_note": "Historical present ἐξάγουσιν (OAV ‘lead out’, OLV/ODV past tense) initiates the death march beyond the city walls (cf. Lev 24:14; Heb 13:12). SR-GNT follows ℵ B C* D L in reading τὰ ἴδια ἱμάτια αὐτοῦ, whereas Byzantine A C² Θ 𝔐 read τὰ ἱμάτια τὰ ἴδια."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they press-into-service a certain passerby, Simon a Cyrenian, coming from [the] countryside, the father of Alexander and Rufus, in-order-that he might carry his cross.",
+      "literary": "They pressed into service a passerby coming in from the countryside—Simon of Cyrene, the father of Alexander and Rufus—to carry his cross.",
+      "dynamic": "Along the road, the soldiers forced a passerby who was coming in from the countryside—Simon of Cyrene, the father of Alexander and Rufus—to carry Jesus’s cross.",
+      "exegetical_note": "Historical present ἀγγαρεύουσιν (Persian/Roman loanword denoting imperial impressment of civilians or pack animals into forced labor, cf. Matt 5:41; OAV present, OLV/ODV past). Condemned prisoners normally carried the horizontal wooden crossbeam (patibulum) themselves, implying Jesus was weakened from flogging. Cyrene in North Africa (Libya) hosted a large Jewish diaspora community (Acts 2:10; 6:9). Mark’s casual mention of Simon’s sons Alexander and Rufus presupposes his Roman audience knew them personally (cf. Paul’s greeting to ‘Rufus, chosen in the Lord’ in Rome, Rom 16:13!). Locks σταυρός (‘cross’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they bring him to the Golgotha place, which being translated is ‘Place of a Skull.’",
+      "literary": "And they brought him to the place called Golgotha, which means ‘Place of a Skull.’",
+      "dynamic": "They brought Jesus to the site known as Golgotha, which translates as ‘Place of a Skull.’",
+      "exegetical_note": "Historical present φέρουσιν (OAV ‘bring’, OLV/ODV past). Aramaic gulgōltā (Hebrew gulgōlet, ‘skull’; Latin Calvaria) probably designated a prominent skull-shaped limestone outcrop in an abandoned quarry just outside Jerusalem’s western wall along a busy thoroughfare (v. 29). SR-GNT follows ℵ B C L in reading τὸν Γολγοθᾶν, τόπον and masculine participle μεθερμηνευόμενος, whereas Byzantine A Θ 𝔐 read indeclinable Γολγοθᾶ τόπον and neuter μεθερμηνευόμενον."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were offering him myrrh-spiced wine, yet he did not take [it].",
+      "literary": "They offered him wine mingled with myrrh, yet he did not take it.",
+      "dynamic": "There they offered him wine drugged with myrrh to dull the pain, but he refused it.",
+      "exegetical_note": "Conative imperfect ἐδίδουν (‘tried to give / offered’) refers to aromatic myrrh-infused wine (ἐσμυρνισμένον οἶνον), a mild sedative traditionally offered to condemned criminals (cf. Prov 31:6; b. Sanh. 43a). Jesus declines it, honoring his Passover vow of abstention (14:25) and choosing to drink the Father’s cup (14:36) with fully lucid consciousness. SR-GNT follows ℵ B C* L in omitting infinitive πιεῖν (‘to drink’) and reading demonstrative ὃς δὲ, whereas Byzantine A C² D Θ 𝔐 add πιεῖν and read ὁ δὲ."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having crucified him, they divide-among-themselves his outer-garments, casting a lot upon them [for] who should take what.",
+      "literary": "And they crucified him and divided his garments among themselves, casting lots for them to decide what each should take.",
+      "dynamic": "Then they crucified him and divided up his clothes by casting lots to see which piece each soldier would get.",
+      "exegetical_note": "With breathtaking restraint, Mark compresses the physical horror of nailing into a single subordinate participle (σταυρώσαντες αὐτόν) and shifts directly to the soldiers’ callous dice-game (historical present διαμερίζονται: OAV present, OLV/ODV past)—a direct verbal echo of Psalm 22:18 [21:19 LXX] (διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον), launching a sustained weave of Psalm 22 across 15:24–34!"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it was [the] third hour, and they crucified him.",
+      "literary": "Now it was the third hour when they crucified him.",
+      "dynamic": "It was nine o’clock in the morning when they crucified him.",
+      "exegetical_note": "Mark structures Passion Friday into crisp three-hour intervals anchored to Roman/Jewish daylight reckoning from sunrise (~6 a.m.): the third hour (~9 a.m., crucifixion, v. 25), the sixth hour (~noon, darkness, v. 33), and the ninth hour (~3 p.m., Jesus’s cry and death, vv. 34–37). Semitic parataxis (‘it was the third hour, and they crucified him’) underscores the stark chronology."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the inscription of his charge was inscribed: ‘The King of the Jews.’",
+      "literary": "And the inscription of the charge against him read: ‘The King of the Jews.’",
+      "dynamic": "The written notice of the official charge against him read: ‘The King of the Jews.’",
+      "exegetical_note": "Roman executions displayed a wooden placard (titulus) announcing the condemned prisoner’s capital offense (αἰτία, ‘legal charge’). Pilate’s scornful placard serves as Mark’s supreme ironic proclamation: Jesus’s cross is indeed his royal enthronement."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And with him they crucify two bandits, one at [his] right and one at his left.",
+      "literary": "And with him they crucified two bandits, one on his right and one on his left.",
+      "dynamic": "Alongside him they crucified two armed rebels, one on his right and the other on his left.",
+      "exegetical_note": "Historical present σταυροῦσιν (OAV ‘crucify’, OLV/ODV past). Noun λῃσταί (‘bandits / armed revolutionaries’, cf. 14:48) echoes James and John’s earlier request to sit ‘one at your right hand and one at your left’ in Jesus’s glory (10:37)—horrifically inverting their ambition by revealing the true positions flanking Messiah’s throne!"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[And the Scripture was fulfilled, the [one] saying, ‘And with lawless [ones] he was reckoned.’]]",
+      "literary": "[[And the Scripture was fulfilled that says, ‘And he was numbered with the lawless.’]]",
+      "dynamic": "[[In this way the Scripture came true that says, ‘He was counted among the lawless.’]]",
+      "exegetical_note": "TEXT-CRITICAL CRUX (Byzantine-only): Omitted by the earliest and weightiest Greek and versional witnesses (ℵ A B C D Ψ itᵏ syrˢ copˢᵃ,ᵇᵒ) and by SR-GNT, whereas included in L Θ 083 0250 f¹ f¹³ 𝔐 and Latin/Syriac majority texts. Almost certainly originated as a pious marginal cross-reference quoting Isaiah 53:12 LXX via Luke 22:37 (καὶ μετὰ ἀνόμων ἐλογίσθη) that was later absorbed into the text—especially notable since Mark himself rarely uses explicit editorial fulfillment formulas (contrast Matthew). Translated here from the exact Robinson-Pierpont Byzantine text in double brackets [[ ... ]] to preserve traditional verse numbering."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [ones] passing-by were blaspheming [reviling] him, shaking their heads and saying, ‘Aha! The [one] demolishing the sanctuary [inner-temple] and building [it] in three days,",
+      "literary": "Those who passed by reviled him, wagging their heads and shouting, ‘Aha! You who would tear down the inner sanctuary and rebuild it in three days,",
+      "dynamic": "Passersby hurled insults at him, shaking their heads in derision and jeering, ‘Aha! So you’re the one who was going to tear down the inner sanctuary and rebuild it in three days!",
+      "exegetical_note": "Directly echoes Psalm 22:7 [21:8 LXX] (‘all who see me mock me ... they shake their heads’, ἐκίνησαν κεφαλήν) and Lamentations 2:15. Sarcastic interjection Οὐά (‘Aha! / Bah!’) revives the Sanhedrin’s distorted charge of 14:58, strictly preserving ναός (‘inner sanctuary’, never flattened to ἱερόν ‘temple complex’). SR-GNT orders οἰκοδομῶν ἐν τρισὶν ἡμέραις (ℵ B C D L), whereas Byzantine A Θ 𝔐 transpose ἐν τρισὶν ἡμέραις οἰκοδομῶν."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "save yourself, having come-down from the cross!’",
+      "literary": "save yourself and come down from the cross!’",
+      "dynamic": "Rescue yourself now—come right down off that cross!’",
+      "exegetical_note": "Echoes the primal temptation to abandon the cross for self-preservation (8:32–35). SR-GNT follows ℵ B D L in subordinate participle καταβὰς (‘save yourself by coming down’), whereas Byzantine A C Θ 𝔐 coordinate two imperatives (καὶ κατάβα, ‘and come down’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Likewise also the chief-priests, mocking among one-another with the scribes, were saying, ‘Others he saved; himself he is not able to save.",
+      "literary": "In the same way the chief priests, mocking him among themselves along with the scribes, said, ‘He saved others; he cannot save himself!",
+      "dynamic": "In the same way, the leading priests and the teachers of the Law mocked him among themselves: ‘He saved plenty of others, yet he can’t save himself!",
+      "exegetical_note": "Unwittingly speaks the central paradox of Mark’s Gospel (8:35; 10:45): precisely because Jesus refuses to save himself, he saves others! Locks σῴζω (‘save’, spanning his past healings and his saving death), ἀρχιερεῖς (‘chief priests’), and γραμματεῖς (‘scribes / teachers of the Law’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MRK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Let the Christ, the King of Israel, come-down now from the cross, so-that we may see and believe!’ And the [ones] having been crucified-with him were reviling him.",
+      "literary": "Let the Christ, the King of Israel, come down now from the cross, so that we may see and believe!’ Even those who were crucified with him kept taunting him.",
+      "dynamic": "Let this Messiah, the King of Israel, climb down from the cross right now so we can see it and believe!’ Even the two men crucified beside him hurled insults at him.",
+      "exegetical_note": "Combines the Jewish title ‘the Christ’ (locked: OAV/OLV ‘the Christ’, ODV ‘Messiah’) with ‘King of Israel’, demanding a spectacular sign as a precondition for faith (echoing 8:11–12)—yet true Markan sight and faith will arrive not from descending the cross, but from how Jesus dies upon it (v. 39!). SR-GNT reads anarthrous Ἰσραὴλ, absolute πιστεύσωμεν, and σὺν αὐτῷ (ℵ B C D L), whereas Byzantine A Θ 𝔐 insert τοῦ before Ἰσραὴλ, add dative αὐτῷ (‘believe him’), and omit σὺν."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And [the] sixth hour having come, darkness came-to-be over the whole land until [the] ninth hour.",
+      "literary": "When the sixth hour came, darkness fell over the whole land until the ninth hour.",
+      "dynamic": "At noon, darkness swept over the entire land and lasted until three o’clock in the afternoon.",
+      "exegetical_note": "Three hours of midday darkness (noon to 3 p.m.) unmistakably invoke Exodus’s ninth plague (Exod 10:21–23) and Amos 8:9 (‘I will make the sun go down at noon and darken the earth in broad daylight ... like mourning for an only son’), marking the cross as cosmic Day-of-the-Lord judgment and mourning. Noun γῆ spans both ‘the land [of Judea]’ and ‘the earth’. SR-GNT opens Καὶ γενομένης (ℵ B D L), whereas Byzantine A C Θ 𝔐 open Γενομένης δὲ."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And at the ninth hour Jesus cried-out with a loud voice, ‘Eloi, Eloi, lema sabachthani?’—which being translated is, ‘My God, my God, for what [reason] have you forsaken me?’",
+      "literary": "And at the ninth hour Jesus cried out with a loud voice, ‘Eloi, Eloi, lema sabachthani?’ which means, ‘My God, my God, why have you forsaken me?’",
+      "dynamic": "At three o’clock Jesus cried out in a loud voice, ‘Eloi, Eloi, lema sabachthani?’—which translates as, ‘My God, my God, why have you abandoned me?’",
+      "exegetical_note": "Jesus’s sole spoken sentence from the cross in Mark quotes Psalm 22:1 [21:2 LXX] in Galilean Aramaic (ʾĕlāhî / ʾĕlōhî, lĕmā šĕbaqtānî)—preserved cleanly across all three tiers—expressing unfiltered covenantal anguish while invoking the entire psalm that moves from forsakenness to vindication and Gentile worship (Ps 22:22–31). Textual note: SR-GNT (ℵ B D L) omits λέγων after μεγάλῃ, spells Aramaic λεμὰ (ℵ C L Δ Ψ; Byzantine λιμὰ A K Π 𝔐; B λαμά; Western D assimilates to Hebrew Ἠλεὶ Ἠλεὶ λαμὰ ζαφθανεί), and orders ἐγκατέλιπές με (vs. Byzantine με ἐγκατέλιπες)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And some of the [ones] standing-by, having heard, were saying, ‘Behold, Elijah he is calling!’",
+      "literary": "When some of the bystanders heard this, they said, ‘Look, he is calling Elijah!’",
+      "dynamic": "Hearing his cry, some of those standing nearby said, ‘Listen—he’s calling for Elijah!’",
+      "exegetical_note": "Whether through deliberate mockery or acoustic confusion in the gloom, bystanders hear Aramaic Ἐλωΐ (‘my God’) as Ἠλίαν (‘Elijah’, Hebrew ʾĒlîyāh)—the fiery prophet expected in popular Jewish lore to rescue righteous sufferers in distress (Mal 4:5; cf. Mark 9:11–13). SR-GNT reads Mark’s favored active interjection Ἴδε (ℵ B L), whereas Byzantine A C D Θ 𝔐 read middle Ἰδού."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now someone having run and having filled a sponge of sour-wine, having put [it] on a reed, was giving him to drink, saying, ‘Leave [it] alone; let us see whether Elijah comes to take him down.’",
+      "literary": "Someone ran, soaked a sponge in sour wine, mounted it on a reed, and held it up for him to drink, saying, ‘Wait—let us see if Elijah comes to take him down.’",
+      "dynamic": "One man ran, dipped a sponge in cheap sour wine, stuck it on the end of a reed, and lifted it to his lips to drink, saying, ‘Hold on! Let’s see whether Elijah shows up to rescue him.’",
+      "exegetical_note": "Echoes Psalm 69:21 [68:22 LXX] (‘for my thirst they gave me sour wine [ὄξος] to drink’—Roman posca, vinegar-water carried by soldiers). Imperfect ἐπότιζεν (‘tried to give him a drink / held it up for him to drink’) avoids contradicting 14:25 while deepening the taunt. SR-GNT reads indefinite τις without τε (ℵ B L), whereas Byzantine A C Θ 𝔐 read εἷς (‘one’) and insert τε after περιθείς."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus, having let-go a loud cry, breathed-his-last.",
+      "literary": "Then Jesus let out a loud cry and breathed his last.",
+      "dynamic": "Then Jesus gave a loud shout and breathed his last breath.",
+      "exegetical_note": "Unlike ordinary crucifixion victims who faded silently into asphyxiation, Jesus dies uttering a ringing shout (ἀφεὶς φωνὴν μεγάλην) and expiring decisively (ἐξέπνευσεν, lit. ‘breathed out [his spirit]’)—precisely the startling manner of death that stops the centurion in his tracks (v. 39)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the curtain of the sanctuary [inner-temple] was torn-apart into two, from top unto bottom.",
+      "literary": "And the curtain of the inner sanctuary was torn in two, from top to bottom.",
+      "dynamic": "At that moment the heavy curtain of the inner sanctuary was ripped straight down the middle, from top to bottom.",
+      "exegetical_note": "Rigidly locks ναός (‘inner sanctuary’, strictly distinct from outer ἱερόν!). Passive verb ἐσχίσθη (‘was torn apart’) forms a breathtaking inclusio with the opening of Mark’s Gospel, where the heavens were torn open (σχιζομένους τοὺς οὐρανούς, 1:10) and God’s voice declared Jesus his beloved Son! Whether referring to the inner veil guarding the Most Holy Place (Exod 26:31–35; Heb 10:19–20) or the towering outer tapestry embroidered with the constellations before the Holy Place (Josephus, War 5.212–214), the divine passive ‘from top to bottom’ (ἀπʼ ἄνωθεν ἕως κάτω; Byzantine unelided ἀπὸ ἄνωθεν) signifies both judgment on the old temple order and the dramatic unveiling of direct access to God’s presence."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the centurion, the [one] standing-by opposite him, having seen that thus he breathed-his-last, said, ‘Truly this man was Son of God!’",
+      "literary": "And when the centurion who stood facing him saw how he had breathed his last, he said, ‘Truly this man was the Son of God!’",
+      "dynamic": "When the Roman centurion standing right in front of Jesus saw the way he died, he exclaimed, ‘Without a doubt, this man was the Son of God!’",
+      "exegetical_note": "The dramatic summit of Mark’s entire Gospel! A Gentile Roman officer (Latin loanword κεντυρίων, centurio) becomes the first human being in Mark to confess Jesus’s full identity—completing the grand inclusio with Mark 1:1 (‘Son of God’, locked glossary title across all three tiers). Grammatically, anarthrous predicate nominative Υἱὸς Θεοῦ preceding the verb ἦν is qualitative/definite by Greek word-order principles (Colwell’s rule)—carrying pagan imperial resonance (‘divine son’ like Augustus divi filius) on the soldier’s lips yet unmistakable full Christological force for Mark’s hearers! Textual note: SR-GNT follows ℵ B L in concise ὅτι οὕτως ἐξέπνευσεν and οὗτος ὁ ἄνθρωπος Υἱὸς Θεοῦ ἦν, whereas Byzantine A C Θ 𝔐 insert κράξας (‘having cried out’) before ἐξέπνευσεν and order ὁ ἄνθρωπος οὗτος υἱὸς ἦν θεοῦ."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there were also women watching from afar, among whom [were] both Mary the Magdalene, and Mary the mother of James the younger [smaller] and of Joses, and Salome,",
+      "literary": "There were also women looking on from a distance, among whom were Mary Magdalene, Mary the mother of James the younger and of Joses, and Salome.",
+      "dynamic": "Some women were also watching from a distance. Among them were Mary Magdalene, Mary the mother of James the younger and Joses, and Salome.",
+      "exegetical_note": "While the male disciples fled (14:50), these faithful Galilean women serve as Mark’s crucial eyewitness bridge linking the crucifixion (v. 40), burial (v. 47), and empty tomb (16:1–8). Epithet τοῦ μικροῦ (‘the small/younger’) distinguishes this James either in stature or age. SR-GNT spells Semitic Μαριὰμ and omits verb ἦν and article τοῦ before Ἰακώβου (ℵ B C L), whereas Byzantine A D Θ 𝔐 spell Hellenized Μαρία and insert ἦν and τοῦ."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MRK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "who, when he was in Galilee, were following him and serving him, and many other [women] who had come-up-with him into Jerusalem.",
+      "literary": "When he was in Galilee, these women used to follow him and minister to him; and there were many other women who had come up with him to Jerusalem.",
+      "dynamic": "Back in Galilee, these women had followed him and cared for his needs, and many other women who had traveled up to Jerusalem with him were also there.",
+      "exegetical_note": "Pairs two signature Markan verbs of true discipleship—ἠκολούθουν (‘were following’, locked ἀκολουθέω) and διηκόνουν (‘were serving/ministering’, echoing 1:31 and Jesus’s own self-definition in 10:45!)—quietly naming these Galilean women as models of steadfast discipleship when the Twelve faltered. SR-GNT opens concisely αἳ ὅτε ἦν (ℵ B L), whereas Byzantine A C D Θ 𝔐 insert καὶ after αἳ."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And evening having already come, since it was Preparation-day—which is [the] day-before-Sabbath—",
+      "literary": "When evening had already come, since it was the Day of Preparation—that is, the day before the Sabbath—",
+      "dynamic": "Evening was already approaching, and because it was Preparation Day—the day right before the Sabbath—",
+      "exegetical_note": "Deuteronomy 21:22–23 forbade leaving a hanged body exposed overnight, and sundown on Friday (‘Preparation Day’, παρασκευή, glossed for Gentile Roman readers as προσάββατον, ‘Sabbath-eve’) inaugurated Sabbath rest, leaving minimal time for honorable burial."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Joseph the [man] from Arimathea, a respected council-member who also himself was waiting-for the kingdom of God, having come, having dared, went-in to Pilate and asked-for the body of Jesus.",
+      "literary": "Joseph of Arimathea, a respected member of the council who was himself waiting expectantly for the kingdom of God, came, took courage, went in to Pilate, and asked for the body of Jesus.",
+      "dynamic": "Joseph of Arimathea—a prominent council member who himself was eagerly awaiting the kingdom of God—summoned his courage, went straight in to Pilate, and requested Jesus’s body.",
+      "exegetical_note": "Participle τολμήσας (‘having dared / summoned courage’) underscores the personal peril of requesting an executed political rebel’s body from a volatile Roman prefect. Though a respected βουλευτής (‘council member’—likely of the Jerusalem Sanhedrin), Joseph stands apart as one awaiting ‘the kingdom of God’ (locked glossary phrase). SR-GNT reads participle ἐλθὼν and articular τὸν Πιλᾶτον (ℵ A B C L), whereas Byzantine D Θ 𝔐 read finite verb ἦλθεν and anarthrous Πιλάτον."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet Pilate marveled whether he had already died; and having called-to-himself the centurion, he questioned him whether he had already died.",
+      "literary": "Pilate was surprised to hear that he was already dead; and summoning the centurion, he asked him whether Jesus had already died.",
+      "dynamic": "Pilate was surprised that Jesus could already be dead, so he called in the centurion and asked him whether Jesus had died yet.",
+      "exegetical_note": "Crucifixion victims often lingered in agony for two or three days, explaining Pilate’s disbelief and official verification from the executing officer—establishing rock-solid historical certification of Jesus’s real death. Notice the sharp aspect shift from perfect τέθνηκεν (‘stands already dead’) to aorist ἀπέθανεν (‘died’). SR-GNT follows B D W in repeating ἤδη (‘already’) before ἀπέθανεν, whereas ℵ A C L Θ 𝔐 read πάλαι (‘some time ago / for some while’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having learned [it] from the centurion, he granted the corpse to Joseph.",
+      "literary": "When he had learned the truth from the centurion, he granted the corpse to Joseph.",
+      "dynamic": "Once the centurion confirmed it, Pilate released the dead body to Joseph.",
+      "exegetical_note": "Middle verb ἐδωρήσατο (‘granted as a gift/concession’, waiving any bribe) pairs in SR-GNT (ℵ B D L) with stark, clinical τὸ πτῶμα (‘the corpse’, echoing John the Baptist’s burial in 6:29!), underlining the finality of Jesus’s physical death before the shock of Easter morning; Byzantine A C Θ 𝔐 soften πτῶμα to τὸ σῶμα (‘the body’, matching v. 43)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having bought a linen-shroud, having taken him down, he wrapped [him] in the linen-shroud and laid him in a tomb which had been hewn out-of rock, and he rolled a stone against the doorway of the tomb.",
+      "literary": "So Joseph bought a linen shroud, took him down, wrapped him in the linen shroud, and laid him in a tomb that had been hewn out of rock; and he rolled a stone across the entrance of the tomb.",
+      "dynamic": "Joseph purchased a fine linen sheet, took Jesus down from the cross, wrapped him in the linen, and placed him in a rock-cut tomb. Then he rolled a heavy stone across the tomb’s entrance.",
+      "exegetical_note": "Rapid participles capture the urgent race against Friday sunset: purchasing fine linen (σινδών, echoing 14:51), removing the body, wrapping it without full spicing (deferred until after the Sabbath, 16:1), laying it in a hewn rock chamber (μνῆμα ... λελατομημένον ἐκ πέτρας), and sealing the low entrance with a heavy rolling stone. SR-GNT follows ℵ B L in asyndetic καθελὼν, simple ἔθηκεν, and μνήματι, whereas Byzantine A C D Θ 𝔐 add καὶ before καθελὼν and read κατέθηκεν ... ἐν μνημείῳ."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "MRK-15-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Mary the Magdalene and Mary the [mother] of Joses were watching where he has been laid.",
+      "literary": "Meanwhile Mary Magdalene and Mary the mother of Joses watched where he was laid.",
+      "dynamic": "Mary Magdalene and Mary the mother of Joses watched closely to see where his body was laid.",
+      "exegetical_note": "Imperfect ἐθεώρουν (‘were watching attentively’) establishes unbroken eyewitness continuity—eliminating any possibility that the women later visited the wrong tomb (16:1–6). SR-GNT follows ℵ B C D L in reading articular ἡ Ἰωσῆ and perfect passive τέθειται (‘had been laid [and remained there]’), whereas Byzantine A Θ 𝔐 omit ἡ before Ἰωσῆ and read present passive τίθεται (‘was being laid’)."
+    }
+  ]
+}

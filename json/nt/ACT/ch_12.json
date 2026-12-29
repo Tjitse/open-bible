@@ -1,0 +1,290 @@
+{
+  "book_code": "ACT",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-12-P1",
+      "title": "Herod Executes James and Imprisons Peter",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "ACT-12-P2",
+      "title": "An Angel of the Lord Rescues Peter from Prison",
+      "start_verse": 6,
+      "end_verse": 11
+    },
+    {
+      "id": "ACT-12-P3",
+      "title": "Peter’s Astonishing Arrival at Mary’s House",
+      "start_verse": 12,
+      "end_verse": 17
+    },
+    {
+      "id": "ACT-12-P4",
+      "title": "Herod’s Rage and Sudden Death in Caesarea",
+      "start_verse": 18,
+      "end_verse": 23
+    },
+    {
+      "id": "ACT-12-P5",
+      "title": "The Word Multiplies; Barnabas and Saul Complete Their Mission",
+      "start_verse": 24,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-12-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now about that time, Herod the king laid his hands [on] to mistreat some of the [ones] from the assembly [church].",
+      "literary": "About that time King Herod laid violent hands on some who belonged to the church to mistreat them.",
+      "dynamic": "Around that same time, King Herod launched a violent crackdown on certain members of the church.",
+      "exegetical_note": "‘Herod the king’ is Herod Agrippa I, grandson of Herod the Great, whom Emperor Claudius appointed king over Judea and Samaria in 41 CE (reigned until his death in 44 CE, v. 23). Verb κακόω (‘harm / mistreat’) paired with ἐπέβαλεν ... τὰς χεῖρας (‘laid hands upon’) marks deliberate political persecution targeting leaders of the Jerusalem church (ἐκκλησία). SR-GNT and Byzantine 𝔐 are lexically identical here."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-12-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he killed James, the brother of John, with [a] sword.",
+      "literary": "He executed James, the brother of John, by the sword.",
+      "dynamic": "He had James, the brother of John, executed by the sword.",
+      "exegetical_note": "James son of Zebedee becomes the first of the Twelve to suffer martyrdom (fulfilling Jesus’s cup prediction in Mark 10:39); execution by the sword (μαχαίρῃ, decapitation) was a royal political punishment rather than Sanhedrin stoning. Singular biological ἀδελφόν locks ‘brother’ across all tiers. SR-GNT preserves the Koine Ionic dative μαχαίρῃ (ℵ A B D), while Byzantine 𝔐 prints classical Attic μαχαίρᾳ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-12-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-seen that it is pleasing to the Jews, he proceeded-further to seize Peter also (and [those] were [the] days of Unleavened-Bread),",
+      "literary": "Seeing that this pleased the Jews, he proceeded to arrest Peter as well—this was during the Days of Unleavened Bread.",
+      "dynamic": "When Herod saw how much this pleased the Jewish people, he went further and had Peter arrested too. This took place during the Festival of Unleavened Bread.",
+      "exegetical_note": "A Semitic idiom familiar from the LXX (προσέθετο + infinitive, rendering Heb. yāsap, ‘he added to do X’ = ‘he proceeded further to arrest’). Agrippa I was celebrated by Josephus (Ant. 19.331) for cultivating popular favor in Jerusalem through public Torah devotion. SR-GNT reads Ἰδὼν δέ and anarthrous ἡμέραι (𝔓⁷⁴ ℵ A B), whereas Byzantine 𝔐 reads Καὶ ἰδών and articular αἱ ἡμέραι."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-12-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "whom also having-seized, he put into prison, having-handed [him] over to four squads-of-four of soldiers to guard him, intending after the Passover to bring him up to the people.",
+      "literary": "After seizing him, he put him in prison, handing him over to four squads of four soldiers to guard him, intending to bring him out before the people after the Passover.",
+      "dynamic": "Once Peter was captured, Herod threw him into prison under the watch of sixteen soldiers rotating in squads of four, planning to bring him out publicly before the people once Passover ended.",
+      "exegetical_note": "Four quaternions (τέσσαρσιν τετραδίοις, sixteen soldiers total) guarded Peter in four three-hour night watches—two chained to his wrists inside and two posted outside the door (v. 6)—an extraordinary precaution perhaps reflecting earlier apostolic escapes (5:19). Greek τὸ Πάσχα denotes the Jewish Passover festival (never the later Christian holiday ‘Easter’); τῷ λαῷ denotes the covenant people gathered in Jerusalem."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-12-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Peter indeed therefore was-being-kept in the prison; but prayer was earnestly coming-to-be by the assembly [church] to God concerning him.",
+      "literary": "So Peter was kept under guard in the prison, while earnest prayer was continually offered to God for him by the church.",
+      "dynamic": "So Peter remained locked away in prison, while the church prayed fervently to God on his behalf.",
+      "exegetical_note": "Classic Lukan μέν ... δέ contrast pits Herod’s iron security (imperfect passive ἐτηρεῖτο, ‘was being tightly guarded’) against the church’s unbroken intercession (periphrastic imperfect ἦν ... γινομένη, ‘was continually rising’). Adverb ἐκτενῶς (lit. ‘stretched out / intently’, cf. Luke 22:44) is read by SR-GNT (𝔓⁷⁴ ℵ* A B) with περί, whereas the Byzantine Majority Text (𝔐) reads adjective ἐκτενής (‘earnest’) and preposition ὑπέρ."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when Herod was-about to bring him forward on that night, Peter was sleeping between two soldiers, having-been-bound with two chains, and guards before the door were-keeping the prison.",
+      "literary": "On the very night before Herod was about to bring him out, Peter was sleeping between two soldiers, bound with two chains, and sentries before the door were guarding the prison.",
+      "dynamic": "The very night before Herod planned to bring him out publicly, Peter was fast asleep between two soldiers, bound with two iron chains, while sentries stood watch outside the prison gate.",
+      "exegetical_note": "Dramatic suspense peaks on ‘that very night’ (τῇ νυκτὶ ἐκείνῃ): Peter sleeps serenely (periphrastic imperfect ἦν ... κοιμώμενος) despite being double-shackled (perfect passive participle δεδεμένος). SR-GNT reads double-augmented ἤμελλεν and aorist infinitive προσαγαγεῖν (‘bring forward’, 𝔓⁷⁴ ℵ A B), whereas the Byzantine Majority Text (𝔐) reads ἔμελλεν and present infinitive προάγειν (‘lead forth’) with transposed αὐτόν."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And behold, [an] angel of [the] Lord stood-by, and [a] light shone in the cell. And having-struck the side of Peter, he roused [awakened] him, saying, ‘Rise-up in haste.’ And his chains fell-off out-of his hands.",
+      "literary": "And behold, an angel of the Lord suddenly appeared, and a light shone in the cell. Striking Peter on the side, he woke him and said, ‘Get up quickly!’ And the chains fell off his wrists.",
+      "dynamic": "Suddenly an angel of the Lord stood right there, and brilliant light flooded the cell. The angel jabbed Peter in the side to wake him, saying, ‘Quick—get up!’ Instantly the chains dropped from his wrists.",
+      "exegetical_note": "Epiphanic Καὶ ἰδού (‘And behold’) introduces divine rescue, with οἴκημα functioning in its classical Attic/Koine euphemism for a prison cell (lit. ‘chamber / dwelling’, Abbott-Smith G3612). Verb πατάξας (‘having struck’) creates vivid Lukan irony with v. 23, where the angel of the Lord ‘strikes’ (ἐπάταξεν) Herod fatally—here striking Peter to awaken him to freedom (ἤγειρεν, ‘roused / woke’). SR-GNT preserves Hellenistic first-aorist ἐξέπεσαν (ℵ A B D), while Byzantine 𝔐 prints classical second-aorist ἐξέπεσον."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the angel said to him, ‘Gird-yourself and tie-on your sandals.’ And he did so. And he says to him, ‘Wrap-around your cloak, and follow me.’",
+      "literary": "The angel said to him, ‘Fasten your belt and put on your sandals.’ Peter obeyed. Then the angel told him, ‘Wrap your cloak around yourself and follow me.’",
+      "dynamic": "‘Fasten your belt and strap on your sandals,’ the angel told him. Peter did so. ‘Now throw your cloak over your shoulders and follow me,’ the angel directed.",
+      "exegetical_note": "Rapid-fire Exodus echoes: just as Israel ate Passover belted and shod in haste (Exod 12:11), Peter dresses step by step during the Days of Unleavened Bread and obeys the familiar command ἀκολούθει μοι (‘follow me’, cf. John 21:19). Notice narrative historical present λέγει (‘says’) preserved in OAV and rendered past tense (‘said’) in OLV per Charter Rule 1. SR-GNT reads Εἶπεν δέ and simple Ζῶσαι (ℵ B D), whereas Byzantine 𝔐 reads Εἶπέν τε and compound Περίζωσαι."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-gone-out, he was-following, and he did-not know that what was-coming-to-be through the angel is real, but he was-supposing to be-seeing [a] vision.",
+      "literary": "He went out and followed, not realizing that what was happening through the angel was real; instead, he thought he was seeing a vision.",
+      "dynamic": "Peter stepped out and followed behind, having no idea that what the angel was doing was actually real—he assumed he was caught in a vision.",
+      "exegetical_note": "Imperfect verbs ἠκολούθει (‘was following’) and ἐδόκει (‘kept supposing’) paired with pluperfect οὐκ ᾔδει (‘did not know’) depict Peter’s dazed, half-awake state. Present indicative ἐστιν stands inside indirect discourse (preserving the speaker/thinker’s contemporaneous frame). SR-GNT omits αὐτῷ after ἠκολούθει (𝔓⁷⁴ ℵ A B D), which the Byzantine Majority Text (𝔐) supplies."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-passed-through [a] first guardpost and [a] second, they came upon the iron gate—the [one] leading into the city—which of-its-own-accord was-opened to them; and having-gone-out, they went-forward one street, and immediately the angel departed from him.",
+      "literary": "After passing the first guardpost and the second, they came to the iron gate leading into the city, which swung open for them by itself. They went out and walked the length of one street, and immediately the angel left him.",
+      "dynamic": "They slipped past the first guardpost and then the second, reaching the heavy iron gate that opened onto the city. It swung open for them all by itself! They stepped outside and walked down one lane, and at once the angel vanished from his side.",
+      "exegetical_note": "Adjective αὐτομάτη (‘acting of its own will / by itself’, only here and Mark 4:28 in the NT, ancestor of English ‘automatic’) captures the uncanny silent swing of the outer prison gate; ῥύμη (‘narrow street / alley’) is matched by locked adverb εὐθέως (‘immediately’). SR-GNT reads ἦλθαν and second-aorist passive ἠνοίγη (ℵ A B D), while Byzantine 𝔐 prints ἦλθον and first-aorist passive ἠνοίχθη. Western Codex Bezae (D) adds a picturesque local detail after ‘went out’: κατέβησαν τοὺς ἑπτὰ βαθμούς (‘they went down the seven steps’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-12-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Peter, having-come to himself, said, ‘Now I know truly that [the] Lord sent-forth his angel and rescued me out-of [the] hand of Herod and all the expectation of the people of the Jews.’",
+      "literary": "When Peter came to himself, he said, ‘Now I know beyond doubt that the Lord sent out his angel and delivered me from Herod’s grasp and from all that the Jewish people expected.’",
+      "dynamic": "Coming to his senses, Peter said, ‘Now I know without a doubt that the Lord sent his angel to rescue me from Herod’s grip and from everything the Jewish crowd was hoping to see happen!’",
+      "exegetical_note": "Idiom ἐν ἑαυτῷ γενόμενος (‘coming to himself’, cf. Luke 15:17) marks Peter’s sudden lucidity in the night air, echoing Daniel’s deliverance (Dan 3:28; 6:22 LXX) and Moses’s Exodus praise (Exod 18:4, 8–10 LXX, ‘rescued from the hand of Pharaoh’). Locked λαός denotes Israel as the populace expecting Peter’s post-Passover trial. SR-GNT reads ἐν ἑαυτῷ γενόμενος and Koine aorist ἐξείλατο (ℵ A B D), whereas Byzantine 𝔐 reverses to γενόμενος ἐν ἑαυτῷ and classical ἐξείλετο."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-realized [it], he came to the house of Mary, the mother of John—the [one] being-surnamed Mark—where considerable [numbers] were having-been-gathered-together and praying.",
+      "literary": "Once he took stock of this, he went to the house of Mary, the mother of John whose other name was Mark, where many were gathered together and praying.",
+      "dynamic": "Realizing where he was, Peter hurried to the home of Mary, the mother of John (also called Mark), where a large group of believers had gathered to pray.",
+      "exegetical_note": "Participle συνιδών (‘having realized / taken stock’) leads to the first mention of John Mark (Barnabas’s cousin, Col 4:10, and future travel companion in 12:25; 13:5, 13; 15:37–39) and his mother Mary’s spacious Jerusalem home—large enough to have a gated courtyard porch (πυλών, v. 13), a gate-attendant, and room for a sizable prayer meeting. SR-GNT includes the article τῆς before Μαρίας (ℵ A B D), which Byzantine 𝔐 omits."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as he knocked-at the door of the gateway, [a] young-servant-girl came-up to answer, by name Rhoda.",
+      "literary": "When he knocked at the door of the outer gate, a servant girl named Rhoda came to answer.",
+      "dynamic": "He knocked at the outer courtyard gate, and a young servant girl named Rhoda came to see who was there.",
+      "exegetical_note": "Noun παιδίσκη denotes a young female household servant or enslaved girl; her Greek name Ῥόδη means ‘Rose’. Verb ὑπακοῦσαι (lit. ‘listen closely / heed’) is standard classical and Koine idiom for answering a door (LSJ I.3). SR-GNT reads pronoun αὐτοῦ (‘as he knocked’, 𝔓⁴⁵ 𝔓⁷⁴ ℵ A B D), whereas Byzantine 𝔐 clarifies the subject with τοῦ Πέτρου (‘as Peter knocked’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-recognized the voice of Peter, from the joy she did-not open the gateway, but having-run-in, she reported Peter to-be-standing before the gateway.",
+      "literary": "Recognizing Peter’s voice, in her joy she did not open the gate, but ran inside and announced that Peter was standing before the gate.",
+      "dynamic": "The moment she recognized Peter’s voice, she was so overjoyed that she forgot to open the gate—instead she sprinted back inside and shouted that Peter was standing right outside!",
+      "exegetical_note": "A masterstroke of Lukan comic realism: the praying church leaves their answered prayer standing exposed on a Jerusalem street while the overjoyed gatekeeper rushes inside! Perfect infinitive ἑστάναι emphasizes Peter’s continuing stance right outside the outer portal (πυλών)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But they said to her, ‘You are-mad!’ Yet she was-insisting-strongly [it] to be so. And they were-saying, ‘It is his angel.’",
+      "literary": "They said to her, ‘You are out of your mind!’ Yet she kept insisting that it was so. Then they said, ‘It must be his angel.’",
+      "dynamic": "‘You’ve lost your mind!’ they told her. Yet she insisted emphatically that it really was him. ‘Then it must be his guardian angel,’ they decided.",
+      "exegetical_note": "Imperfects διϊσχυρίζετο (‘kept insisting stubbornly’, a Lukan verb shared with Luke 22:59) and ἔλεγον (‘kept saying’) dramatize the disbelief of a congregation praying for Peter’s release yet stunned when God actually answers! Their explanation—‘his angel’—reflects widespread Second Temple Jewish belief in a personal guardian angel or heavenly double who could appear in a person’s likeness (cf. Matt 18:10). SR-GNT reads εἶπαν and Ὁ ἄγγελός ἐστιν αὐτοῦ (ℵ A B D), whereas Byzantine 𝔐 prints εἶπον and Ὁ ἄγγελος αὐτοῦ ἐστιν."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Peter was-continuing knocking; and having-opened, they saw him and were-astonished.",
+      "literary": "Meanwhile Peter kept on knocking, and when they opened the gate, they saw him and were astounded.",
+      "dynamic": "All this time Peter kept knocking outside. When they finally opened the gate and saw him standing there, they were utterly amazed.",
+      "exegetical_note": "Imperfect ἐπέμενεν with present participle κρούων (‘kept persisting in knocking’) underscores the humorous urgency of Peter’s wait on the street, followed by aorist ἐξέστησαν (‘stood beside themselves / were astounded’). SR-GNT prints Hellenistic aorist εἶδαν (𝔓⁴⁵ ℵ A B D), while Byzantine 𝔐 standardizes to εἶδον."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-12-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-motioned to them with the hand to be-silent, he recounted to them how the Lord led him out-of the prison. And he said, ‘Report these-things to James and to the brothers.’ And having-gone-out, he traveled into another place.",
+      "literary": "Motioning to them with his hand to be silent, he described to them how the Lord had brought him out of the prison, and he said, ‘Tell these things to James and to the brothers and sisters.’ Then he departed and went to another place.",
+      "dynamic": "Peter waved his hand to quiet them down and told them the whole story of how the Lord had led him out of prison. ‘Report all of this to James and the rest of the brothers and sisters,’ he instructed. Then he slipped away and went to another location.",
+      "exegetical_note": "The hand gesture for silence (κατασείω τῇ χειρί) is uniquely Lukan in the NT (12:17; 13:16; 19:33; 21:40). Since James son of Zebedee was executed in v. 2, this ‘James’ is James the brother of the Lord, now emerging as the central pillar of the Jerusalem church (cf. 15:13; 21:18; Gal 1:19; 2:9), alongside the wider congregation (ἀδελφοῖς: ‘brothers’ OAV, ‘brothers and sisters’ OLV/ODV). Peter’s withdrawal to ‘another place’ marks a major narrative hinge as Acts shifts focus from Peter to Paul. SR-GNT reads Εἶπέν τε (ℵ A B D), whereas Byzantine 𝔐 reads Εἶπεν δέ."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when day came-to-be, there was no small commotion among the soldiers [as to] what then Peter had-become.",
+      "literary": "When daylight came, there was no small commotion among the soldiers over what had become of Peter.",
+      "dynamic": "At daybreak, utter panic broke out among the soldiers trying to figure out what on earth had happened to Peter.",
+      "exegetical_note": "Uses classic Lukan litotes τάραχος οὐκ ὀλίγος (‘no small commotion’, cf. 19:23) paired with baffled indirect question τί ἄρα ὁ Πέτρος ἐγένετο (‘what on earth had become of Peter’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Herod, having-searched-for him and not having-found [him], having-examined the guards, ordered [them] to be-led-away. And having-gone-down from Judea into Caesarea, he was-staying-on.",
+      "literary": "After Herod had searched for him and failed to find him, he interrogated the guards and ordered them to be led away to execution. Then he went down from Judea to Caesarea and stayed there.",
+      "dynamic": "Herod had the city scoured for Peter, and when he could not be found, he interrogated the guards and ordered them executed. Afterward Herod left Judea and went down to Caesarea, where he stayed for a time.",
+      "exegetical_note": "Verb ἀπαχθῆναι (‘to be led away’) is standard judicial shorthand for execution, consistent with Roman military law (Justinian, Digest 48.3.12) requiring guards who lost a prisoner to suffer the prisoner’s penalty. Imperfect διέτριβεν (‘remained / stayed’) transitions the scene to coastal Caesarea Maritima, the Roman administrative capital. SR-GNT omits the article before Καισάρειαν (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B), whereas Byzantine 𝔐 reads εἰς τὴν Καισάρειαν."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he was fiercely-angry with [the] Tyrians and Sidonians; but with-one-accord they were-present before him, and having-won-over Blastus—the [one] over the bedchamber of the king—they were-asking-for peace, on-account-of their country being-nourished from the royal [territory].",
+      "literary": "Now Herod was bitterly angry with the people of Tyre and Sidon. So they came before him with one accord, and having won over Blastus, the king’s chamberlain, they asked for peace, because their region depended on the king’s country for its food supply.",
+      "dynamic": "Now Herod was locked in a bitter dispute with the cities of Tyre and Sidon. Their delegates arrived together to meet him, and after winning over Blastus, the king’s personal chamberlain, they sued for peace—for their coastal territory relied on Herod’s kingdom for its food.",
+      "exegetical_note": "NT hapax legomenon θυμομαχέω (‘fight bitterly / harbor fierce anger’) reflects an economic or political rift with the Phoenician port cities of Tyre and Sidon, which depended on grain from Galilee and Judea (especially acute during the Claudian food shortages of 11:28). Blastus (ὁ ἐπὶ τοῦ κοιτῶνος, ‘the one in charge of the royal bedchamber’) held intimate court access. SR-GNT omits the explicit subject ὁ Ἡρῴδης (𝔓⁷⁴ ℵ A B D), which the Byzantine Majority Text (𝔐) supplies at the paragraph opening."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And on [an] appointed day, Herod, having-put-on royal apparel, having-sat-down upon the judgment-seat, was-making-a-public-address to them.",
+      "literary": "On an appointed day Herod put on his royal robes, took his seat upon the tribunal, and began delivering a public address to them.",
+      "dynamic": "On the scheduled day, Herod dressed himself in gleaming royal robes, took his seat on the official platform, and began addressing the assembly.",
+      "exegetical_note": "Independent confirmation comes from Josephus (Ant. 19.343–346), who describes Agrippa I appearing in the Caesarea theater during games honoring Claudius (44 CE), wearing a dazzling garment woven entirely of silver that flashed in the morning sun. Imperfect ἐδημηγόρει (‘was delivering a public oration’, NT hapax) depicts the scene at full theatrical height. SR-GNT joins the participles asyndetically (καθίσας, 𝔓⁴⁵ 𝔓⁷⁴ ℵ A B), while Byzantine 𝔐 inserts καί (καὶ καθίσας)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the populace was-shouting-out, ‘Of [a] god [is this] voice, and not of [a] human!’",
+      "literary": "The crowd kept shouting, ‘The voice of a god, and not of a mortal!’",
+      "dynamic": "The crowd began roaring back, ‘That’s the voice of a god, not a mere human!’",
+      "exegetical_note": "Civic noun ὁ δῆμος (‘the public assembly / populace’, 4× in Acts) paired with imperfect ἐπεφώνει (‘kept shouting in acclamation’) portrays sycophantic Greco-Roman ruler flattery—which Josephus likewise notes Agrippa failed to rebuke (Ant. 19.345–346). SR-GNT fronts emphatic Θεοῦ (Θεοῦ φωνή, 𝔓⁷⁴ ℵ A B D), whereas Byzantine 𝔐 normalizes to Φωνὴ θεοῦ."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-12-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And instantly [an] angel of [the] Lord struck him, in-return-for which [because] he did-not give the glory to God; and having-become worm-eaten, he breathed-his-last.",
+      "literary": "At once an angel of the Lord struck him down because he did not give the glory to God, and he was eaten by worms and breathed his last.",
+      "dynamic": "Instantly an angel of the Lord struck him down because he failed to give glory to God. Consumed by worms, he died.",
+      "exegetical_note": "Lukan adverb παραχρῆμα (‘on the spot’) introduces poetic judgment: the same verb πατάσσω (‘strike’) by which the angel woke Peter in v. 7 here fells the persecuting king (cf. Isa 42:8; 2 Macc 9:5–12). NT hapax σκωληκόβρωτος (‘eaten by worms’) and ἐξέψυξεν (‘breathed his last’, elsewhere in the NT only at Acts 5:5, 10 of Ananias and Sapphira) compress the five days of agonizing abdominal illness reported by Josephus (Ant. 19.346–350). SR-GNT includes the article τὴν δόξαν (ℵ A B D), which Byzantine 𝔐 omits."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-12-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the word of God was-growing and was-being-multiplied.",
+      "literary": "Yet the word of God kept growing and multiplying.",
+      "dynamic": "Yet God’s message kept spreading and winning more and more people.",
+      "exegetical_note": "One of Luke’s signature structural progress summaries (cf. 6:7; 9:31; 19:20): paired imperfects ηὔξανεν (‘kept growing’) and ἐπληθύνετο (‘kept multiplying’) create stark irony—Herod the persecutor is dead and gone, while the living word of God advances unhindered."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-12-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Barnabas and Saul returned to Jerusalem, having-fulfilled the service, having-taken-along John, the [one] having-been-surnamed Mark.",
+      "literary": "When Barnabas and Saul had fulfilled their service to Jerusalem, they returned, taking along John, who was also called Mark.",
+      "dynamic": "Once Barnabas and Saul had completed their relief mission to Jerusalem, they returned to Antioch, bringing along John, also known as Mark.",
+      "exegetical_note": "Links back to the famine-relief delegation of 11:29–30 and introduces John Mark (12:12) for the upcoming mission (13:5, 13). Famous text-critical crux: SR-GNT and the Byzantine Majority Text (𝔐) both follow ℵ B in reading ὑπέστρεψαν εἰς Ἰερουσαλήμ (‘returned to Jerusalem’), a notoriously hard reading because 11:30 already sent them to Jerusalem and 13:1 finds them back in Antioch; grammatically, εἰς Ἰερουσαλήμ is best construed by hyperbaton with τὴν διακονίαν (‘having fulfilled their service to Jerusalem, they returned [to Antioch]’, reflected in OLV/ODV while OAV preserves the literal Greek order). Early Alexandrian and Western witnesses smooth the geography to ἐξ Ἰερουσαλήμ (‘out of Jerusalem’, 𝔓⁷⁴ A 33) or ἀπὸ Ἰερουσαλήμ (‘from Jerusalem’, D E). Byzantine 𝔐 also adds καί before Ἰωάννην."
+    }
+  ]
+}

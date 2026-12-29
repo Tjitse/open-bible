@@ -1,0 +1,420 @@
+{
+  "book_code": "ACT",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-20-P1",
+      "title": "Journey Through Macedonia and Greece to Troas",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ACT-20-P2",
+      "title": "Eutychus Raised to Life in Troas",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "ACT-20-P3",
+      "title": "Voyage Along the Aegean Coast to Miletus",
+      "start_verse": 13,
+      "end_verse": 16
+    },
+    {
+      "id": "ACT-20-P4",
+      "title": "Paul’s Farewell Address to the Ephesian Elders at Miletus",
+      "start_verse": 17,
+      "end_verse": 35
+    },
+    {
+      "id": "ACT-20-P5",
+      "title": "Tearful Prayer and Departure from Miletus",
+      "start_verse": 36,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now after the uproar ceased, Paul, having-sent-for the disciples and having-encouraged [them], having-embraced [them], went-out to journey into Macedonia.",
+      "literary": "After the uproar had ceased, Paul sent for the disciples, encouraged them, took leave of them, and departed to travel to Macedonia.",
+      "dynamic": "Once the uproar died down, Paul called the disciples together, spoke words of encouragement, said his goodbyes, and set out for Macedonia.",
+      "exegetical_note": "Enforces locked μαθητής (‘disciple’) and παρακαλέω (‘encouraged’). Paul’s departure into Macedonia frames the historical setting of 2 Corinthians (written from Macedonia, 2 Cor 2:13; 7:5). SR-GNT reads μεταπεμψάμενος ... καὶ παρακαλέσας ἀσπασάμενος ... πορεύεσθαι (𝔓⁷⁴ ℵ A B E; note Codex C remains lacunose through 20:10), whereas Byzantine 𝔐 reads προσκαλεσάμενος, omits παρακαλέσας, and uses aorist πορευθῆναι εἰς τὴν Μακεδονίαν."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-passed-through those districts and having-encouraged them with much speech, he came into Greece.",
+      "literary": "Having passed through those regions and given them much encouragement, he came to Greece.",
+      "dynamic": "He traveled across those Macedonian districts, offering the believers plenty of encouragement along the way, and then continued south into Greece.",
+      "exegetical_note": "Enforces locked παρακαλέω (‘encouraged’). Phrase τὰ μέρη ἐκεῖνα (‘those regions’) spans Philippi, Thessalonica, Berea, and perhaps as far west as Illyricum (Rom 15:19), while ἡ Ἑλλάς (‘Greece’, unique in the NT) refers to the province of Achaia, chiefly Corinth."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-spent three months, a plot having-come-to-be against him by the Jews as [he] was-about to set-sail into Syria, he became of-the-mind to return through Macedonia.",
+      "literary": "There he spent three months. When a plot was formed against him by the Jews just as he was about to sail for Syria, he decided to return by way of Macedonia.",
+      "dynamic": "He stayed there for three months. Just as he was preparing to sail for Syria, he uncovered a plot against his life by some of the Jews, so he changed his plan and headed back north through Macedonia.",
+      "exegetical_note": "During these three winter months in Corinth (c. 56–57 CE), Paul wrote his Epistle to the Romans (Rom 15:25–26; 16:1, 23). An ambush aboard a crowded pilgrim ship bound for Passover in Judea would have been easy to conceal; taking the overland Macedonian route thwarted it. SR-GNT reads genitive of quality ἐγένετο γνώμης (‘became of the resolution’, 𝔓⁷⁴ ℵ A B E) vs. Byzantine nominative ἐγένετο γνώμη (‘a decision arose’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And there-was-accompanying him Sopater [son] of Pyrrhus, a Berean, and of [the] Thessalonians Aristarchus and Secundus, and Gaius a Derbean, and Timothy, and Asians Tychicus and Trophimus.",
+      "literary": "He was accompanied by Sopater son of Pyrrhus from Berea, by Aristarchus and Secundus from Thessalonica, by Gaius from Derbe and Timothy, and by Tychicus and Trophimus from the province of Asia.",
+      "dynamic": "Accompanying him were Sopater son of Pyrrhus from Berea, Aristarchus and Secundus from Thessalonica, Gaius from Derbe, Timothy, and Tychicus and Trophimus from the province of Asia.",
+      "exegetical_note": "This seven-member international delegation represents the Gentile churches of Macedonia, Galatia, and Asia jointly escorting the financial relief collection to Jerusalem (1 Cor 16:3–4; 2 Cor 8:19–21)—embodied proof of Jew-Gentile unity in Christ. SR-GNT preserves the patronymic Πύρρου (‘son of Pyrrhus’) and omits ἄχρι τῆς Ἀσίας (𝔓⁷⁴ ℵ A B D E), whereas Byzantine 𝔐 adds ἄχρι τῆς Ἀσίας (‘as far as Asia’) and omits Πύρρου."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now these, having-come-forward [gone-ahead], were-waiting-for us in Troas;",
+      "literary": "These men went on ahead and were waiting for us at Troas,",
+      "dynamic": "These companions went on ahead and waited for us in Troas.",
+      "exegetical_note": "Resumes the second ‘we’ narrative block (20:5–15, continuing through 21:18)—picking up precisely at Philippi, where the first ‘we’ passage ceased in 16:40! Note textual nuance: SR-GNT (with ℵ B* E and Byzantine 𝔐) spells προσελθόντες (‘having come forward / proceeded’), whereas A B² D 33 read προελθόντες (‘having gone on ahead’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-20-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and we sailed-out after the days of Unleavened [Bread] from Philippi, and came to them into Troas within five days, where we spent seven days.",
+      "literary": "while we sailed from Philippi after the days of Unleavened Bread, and within five days we joined them at Troas, where we stayed for seven days.",
+      "dynamic": "We sailed from Philippi after the Festival of Unleavened Bread, and five days later we met up with them in Troas, where we stayed for a week.",
+      "exegetical_note": "Timing departure after Unleavened Bread (Passover week, spring 57 CE) shows Paul still observing Israel’s liturgical calendar as a chronological frame. Against contrary northeastern winds, the crossing from Philippi’s port Neapolis to Troas took five days—more than twice the two-day straight run of 16:11. SR-GNT reads ὅπου (𝔓⁷⁴ ℵ A B E) vs. Byzantine οὗ."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And on the first [day] of the week, when we had-gathered to break bread, Paul was-reasoning with them, being-about to depart on the next-day; and he prolonged the speech until midnight.",
+      "literary": "On the first day of the week, when we had gathered to break bread, Paul conversed with them, intending to leave the next day; and he prolonged his discourse until midnight.",
+      "dynamic": "On the first day of the week, we gathered together to break bread. Because Paul planned to leave the next morning, he spoke at length with the believers, continuing his message right up until midnight.",
+      "exegetical_note": "Enforces locked σάββατον in its weekly time idiom τῇ μιᾷ τῶν σαββάτων (‘the first day of the week’, Sunday—the earliest explicit New Testament witness to Christian Sunday worship centered on ‘breaking bread’, i.e., the Lord’s Supper and fellowship meal, alongside 1 Cor 16:2). Textual variant: SR-GNT preserves eyewitness ‘we’ συνηγμένων ἡμῶν (𝔓⁷⁴ ℵ A B D E), whereas Byzantine 𝔐 substitutes third-person συνηγμένων τῶν μαθητῶν (‘when the disciples had gathered’, a classic lectionary incipit adaptation)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there-were quite-a-few lamps in the upper-room where we were gathered.",
+      "literary": "There were many lamps in the upstairs room where we were gathered.",
+      "dynamic": "There were plenty of oil lamps burning in the upstairs room where we had assembled.",
+      "exegetical_note": "Vivid eyewitness detail: numerous flickering oil lamps (λαμπάδες) both warmed and thickened the air of the crowded third-story room—explaining Eutychus’s drowsiness by the open window—and quietly underscored the transparent, respectable character of Christian evening assemblies."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And a certain young-man by name Eutychus, sitting upon the window, being-borne-down by deep sleep as Paul was-reasoning even longer, having-been-overcome by the sleep, fell down from the third-story and was-picked-up dead.",
+      "literary": "A young man named Eutychus, sitting on the windowsill, was sinking into a deep sleep as Paul spoke on and on. Overcome by sleep, he fell down from the third story and was picked up dead.",
+      "dynamic": "A young man named Eutychus was perched on the open windowsill. As Paul kept speaking on and on, Eutychus drifted into a deep sleep; finally overcome by sleep, he plunged three stories down to the ground and was picked up dead.",
+      "exegetical_note": "Masterful verbal-aspect pairing of the same compound verb καταφέρω: present passive participle καταφερόμενος (‘gradually sinking down into deep sleep’) culminates in aorist passive participle κατενεχθείς (‘completely overcome / carried down by sleep’). Luke states plainly without hedging that Eutychus ἤρθη νεκρός (‘was taken up dead’). SR-GNT reads Καθεζόμενος (𝔓⁷⁴ ℵ A B D E) vs. Byzantine Καθήμενος."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But having-gone-down, Paul fell upon him, and having-embraced [him], he said, ‘Do not be-troubled, for his soul [life] is in him.’",
+      "literary": "Paul went down, threw himself upon him, and taking him in his arms, said, ‘Do not be alarmed, for his life is in him.’",
+      "dynamic": "Paul hurried downstairs, threw himself over the boy, and wrapped his arms around him. ‘Don’t panic!’ he said. ‘He is alive!’",
+      "exegetical_note": "Enforces locked ψυχή (‘soul [life]’ / ‘life’). Paul’s gesture—falling upon the body and wrapping his arms around him (συμπεριλαβών, NT hapax)—deliberately echoes Elijah raising the widow’s son (1 Kgs 17:21) and Elisha raising the Shunammite’s son (2 Kgs 4:34), as well as Peter raising Tabitha (Acts 9:40), certifying that life has miraculously returned."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-gone-up, and having-broken the bread and having-eaten, and having-conversed for a considerable [time] until daybreak, thus he departed.",
+      "literary": "Then Paul went back upstairs, broke the bread and ate, and after conversing with them a long while until daybreak, he departed.",
+      "dynamic": "Then Paul went back upstairs, broke bread and shared the meal with them, and kept talking with them a long time until dawn broke; then he finally left.",
+      "exegetical_note": "Notice the calm, unhurried return to table fellowship (κλάσας τὸν ἄρτον, articular ‘the bread’ in SR-GNT 𝔓⁷⁴ ℵ A B C* D vs. Byzantine anarthrous ἄρτον—note Codex C resumes here at 20:11 after its long lacuna from 16:37!) and warm intimate conversation (ὁμιλήσας) until sunrise (αὐγῆς, NT hapax)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-20-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they brought the boy alive, and were-comforted not moderately.",
+      "literary": "And they took the boy home alive and were greatly comforted.",
+      "dynamic": "Meanwhile, they led the boy home alive, and everyone was filled with immense comfort and relief.",
+      "exegetical_note": "Enforces locked παῖς in its literal sense (‘boy / lad’, typically an adolescent youth aged roughly 8–14, matching νεανίας in v. 9) and locked παρακαλέω (‘comforted’) sharpened by understated Lukan litotes οὐ μετρίως (‘not moderately’, i.e., immeasurably)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-20-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now we, having-gone-ahead to the ship, set-sail for Assos, being-about to take Paul aboard from-there; for thus he had-arranged, being-about himself to go-on-foot.",
+      "literary": "Going ahead to the ship, we set sail for Assos, intending to take Paul aboard there, for so he had arranged, preparing himself to travel overland on foot.",
+      "dynamic": "The rest of us went on ahead to the ship and set sail for Assos, where we planned to pick Paul up. That was the arrangement he had made, since he wanted to walk overland himself.",
+      "exegetical_note": "While the vessel rounded Cape Lectum (roughly forty miles by sea), Paul walked the direct twenty-mile Roman road overland to Assos—gaining extra hours with the Troas believers or solitary prayer before his impending Jerusalem ordeal. SR-GNT reads ἐπὶ τὴν Ἆσσον and διατεταγμένος, ἦν μέλλων (𝔓⁷⁴ ℵ A B C E) vs. Byzantine εἰς τὴν Ἄσσον and ἦν διατεταγμένος, μέλλων."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-20-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when he met us at Assos, having-taken him aboard, we came to Mitylene.",
+      "literary": "When he met us at Assos, we took him aboard and sailed to Mitylene.",
+      "dynamic": "When he met up with us at Assos, we brought him aboard and sailed on to Mitylene.",
+      "exegetical_note": "Mitylene was the chief port on the eastern side of the island of Lesbos, a comfortable single day’s sail south from Assos. SR-GNT reads imperfect συνέβαλλεν (𝔓⁷⁴ ℵ A B C E) vs. Byzantine aorist συνέβαλεν."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-20-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-sailed-away from-there, on the following [day] we arrived opposite Chios; and on the next [day] we crossed-over to Samos; and on the following [day] we came into Miletus.",
+      "literary": "Sailing from there, we arrived opposite Chios the next day; the following day we touched at Samos; and the day after that we reached Miletus.",
+      "dynamic": "Sailing on from Mitylene, we passed opposite the island of Chios the next day, crossed over to Samos the day after that, and arrived in Miletus the following day.",
+      "exegetical_note": "Accurate Aegean coastal navigation diary following daily morning northerly breezes before anchoring at evening. Major textual divergence: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁷⁴ ℵ A B C*) in moving directly from Samos to Miletus, whereas Byzantine 𝔐 (with Western D E and C³) inserts an overnight stop: καὶ μείναντες ἐν Τρωγυλλίῳ (‘and after staying at Trogyllium’, the mainland promontory just across the narrow strait from Samos)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-20-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For Paul had-decided to sail-past Ephesus, so-that it might not happen to him to spend-time in Asia; for he was-hurrying, if it might-be possible for him, to be in Jerusalem [by] the day of Pentecost.",
+      "literary": "For Paul had decided to sail past Ephesus so that he would not have to spend time in Asia; he was hurrying to reach Jerusalem, if possible, by the day of Pentecost.",
+      "dynamic": "Paul had decided to bypass Ephesus so he wouldn’t get delayed in the province of Asia, because he was eager to make it to Jerusalem in time for the day of Pentecost if at all possible.",
+      "exegetical_note": "Miletus lay about thirty miles south of Ephesus by road (and roughly a day’s journey each way for messengers and elders), allowing Paul to keep his vessel’s schedule while holding a final pastoral summit. Pluperfect Κεκρίκει (‘had decided’) and classical optative εἰ δυνατὸν εἴη (‘if it might be possible’) stand in SR-GNT (𝔓⁷⁴ ℵ A B C* E) vs. Byzantine aorist Ἔκρινεν and indicative ἦν."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now from Miletus, having-sent to Ephesus, he summoned the elders of the assembly [church].",
+      "literary": "From Miletus he sent word to Ephesus and summoned the elders of the church.",
+      "dynamic": "From Miletus, Paul sent messengers to Ephesus to summon the elders of the church.",
+      "exegetical_note": "Enforces locked πρεσβύτερος (‘elders’) and ἐκκλησία (‘assembly [church]’ / ‘church’). Crucially, these very same Ephesian πρεσβύτεροι are explicitly addressed as ἐπίσκοποι (‘overseers’) in v. 28, providing foundational New Testament evidence that ‘elder’ and ‘overseer’ originally designated one and the same local pastoral office (cf. Titus 1:5, 7; 1 Pet 5:1–2)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when they came to him, he said to them, ‘You yourselves know, from [the] first day from which I set-foot into Asia, how I was with you the whole time,",
+      "literary": "When they arrived to meet him, he said to them, ‘You yourselves know how I lived among you the entire time from the very first day that I set foot in Asia,",
+      "dynamic": "When they arrived, he spoke to them: ‘You know well how I conducted myself among you the entire time from the very first day I set foot in Asia,",
+      "exegetical_note": "Opens Paul’s deeply moving Miletus farewell testament (vv. 18–35)—the only speech in Acts addressed solely to Christian leaders, resonating closely with the vocabulary, personal tenderness, and pastoral theology of Paul’s own letters (especially 1 Thessalonians and the Pastorals) as well as biblical farewell testaments (Moses, Samuel, Jesus)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "serving-as-a-slave to the Lord with all humility and tears and trials—the [ones] having-befallen me through the plots of the Jews;",
+      "literary": "serving the Lord with all humility, with tears, and through the trials that befell me because of the plots of the Jews;",
+      "dynamic": "serving the Lord with complete humility, with tears, and through the trials that befell me from the plots of the Jews.",
+      "exegetical_note": "Participle δουλεύων (cognate of locked δοῦλος) frames apostolic leadership as humble bondservice to the Lord. Noun ταπεινοφροσύνη (‘humility’, despised in Greco-Roman honor culture yet prized by Jesus and Paul, Phil 2:3; Eph 4:2) joins ‘tears’ and ‘trials’ (echoing Paul’s Ephesian perils in 1 Cor 15:32; 2 Cor 1:8–10). SR-GNT omits πολλῶν before δακρύων (𝔓⁷⁴ ℵ A B C) vs. Byzantine 𝔐 πολλῶν δακρύων (‘many tears’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "how I shrank-back [from] nothing of the profitable [things] so-as not to declare to you and to teach you publicly and from house to house,",
+      "literary": "how I withheld nothing that would benefit you, declaring it to you and teaching you both in public and from house to house,",
+      "dynamic": "You know I never held back from telling you anything that would help you, teaching you openly in public gatherings and privately from house to house,",
+      "exegetical_note": "Enforces locked διδάσκω (‘teach’). Verb ὑπεστειλάμην (originally nautical ‘furl/lower sails’, metaphorically ‘draw back timidly / withhold out of fear’, repeated in v. 27) contrasts Paul’s courageous candor with flattering itinerant sophists. Phrase δημοσίᾳ καὶ κατʼ οἴκους captures both open hall teaching (Tyrannus’s lecture hall, 19:9) and intimate house-church instruction."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "solemnly-testifying both to Jews and to Greeks repentance toward God and faith toward our Lord Jesus Christ.",
+      "literary": "testifying solemnly to both Jews and Greeks of repentance toward God and faith in our Lord Jesus Christ.",
+      "dynamic": "solemnly urging Jews and Greeks alike to turn back to God in repentance and put their faith in our Lord Jesus Christ.",
+      "exegetical_note": "Enforces locked μετάνοια (‘repentance’) and πίστις (‘faith’), bound under one Greek article (τὴν ... μετάνοιαν καὶ πίστιν) as two inseparable dimensions of a single saving turn to God through Christ. Textual variant: SR-GNT follows ℵ A C D E in including Χριστόν (‘our Lord Jesus Christ’, printing an incidental period before Χριστόν in the base punctuation), whereas Byzantine 𝔐 (with B) omits Χριστόν and adds articles τόν before θεόν and τήν before εἰς."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And now behold, having-been-bound by the Spirit, I am-journeying into Jerusalem, not knowing the [things] that-will-meet me in it,",
+      "literary": "And now, behold, bound by the Spirit, I am on my way to Jerusalem, not knowing what will happen to me there,",
+      "dynamic": "And now, compelled and bound by the Spirit, I am heading to Jerusalem without knowing what awaits me there,",
+      "exegetical_note": "Enforces locked ἰδού (‘behold’). Perfect passive participle δεδεμένος (‘bound / held captive’) with τῷ Πνεύματι (‘by/in the Spirit’) carries poignant double resonance: already constrained by the Holy Spirit’s sovereign call (cf. 19:21) in anticipation of the literal chains (δεσμά) prophesied in v. 23. Minor word-order and spelling variants: SR-GNT δεδεμένος ἐγώ, Ἰερουσαλήμ, ἐμοί (𝔓⁷⁴ ℵ A B C) vs. Byzantine ἐγὼ δεδεμένος, Ἱερουσαλήμ, μοι."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "except that the Holy Spirit solemnly-testifies to me city by city, saying that chains and afflictions await me.",
+      "literary": "except that the Holy Spirit testifies to me in every city that imprisonment and afflictions await me.",
+      "dynamic": "except that in city after city the Holy Spirit solemnly warns me that chains and suffering lie ahead for me.",
+      "exegetical_note": "Enforces locked Πνεῦμα Ἅγιον (‘Holy Spirit’). Distributive κατὰ πόλιν (‘city by city’) anticipates prophetic warnings like Tyre (21:4) and Agabus binding himself with Paul’s belt at Caesarea (21:11). SR-GNT places μοι after διαμαρτύρεται and με before μένουσιν (𝔓⁷⁴ ℵ A B C D) vs. Byzantine omission of μοι and δεσμά με καὶ θλίψεις."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But I make [my] life of no account [as] precious to myself, so-that I may-finish my course and the ministry which I received from the Lord Jesus, to solemnly-testify [to] the good-news [gospel] of the grace of God.",
+      "literary": "Yet I hold my own life as of no account to myself, provided that I complete my course and the service entrusted to me by the Lord Jesus—bearing solemn witness to the gospel of God’s grace.",
+      "dynamic": "Yet I count my own life as nothing compared with finishing the race and completing the mission the Lord Jesus entrusted to me—the task of testifying wholeheartedly to the good news of God’s grace.",
+      "exegetical_note": "Enforces three locked lemmas: ψυχή (‘life’), εὐαγγέλιον (‘good-news [gospel] / gospel / good news’—one of only two occurrences of the noun in Acts alongside 15:7!), and χάρις (‘grace’). Athletic metaphor τὸν δρόμον μου (‘my race-course’, cf. 2 Tim 4:7; 1 Cor 9:24) defines apostolic faithfulness. Major textual divergence: SR-GNT follows earliest Alexandrian witnesses (𝔓⁷⁴ ℵ* B C) in the terse, rugged phrasing οὐδενὸς λόγου ποιοῦμαι τὴν ψυχὴν τιμίαν ἐμαυτῷ, ὡς τελειώσω τὸν δρόμον μου, whereas Byzantine 𝔐 smooths the syntax and adds μετὰ χαρᾶς (‘finish my course with joy’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And now behold, I know that you all, among whom I went-about proclaiming the kingdom [reign], will no-longer see my face.",
+      "literary": "And now, behold, I know that not one of you among whom I passed proclaiming the kingdom will behold my face again.",
+      "dynamic": "And now I know that none of you—the people among whom I traveled proclaiming God’s reign—will ever see my face again.",
+      "exegetical_note": "Enforces locked ἰδού, κηρύσσω (‘proclaiming’), and βασιλεία (‘kingdom / reign’). Note that this solemn conviction (οἶδα) voices Paul’s heartfelt human expectation as he sets his face toward Jerusalem and Rome (cf. 19:21; Rom 15:23–28), triggering the elders’ deepest grief in v. 38. Textual variant: SR-GNT follows earliest Alexandrian witnesses (𝔓⁷⁴ ℵ A B C) in absolute τὴν βασιλείαν (‘the kingdom’), whereas Byzantine 𝔐 (with E) expands to τὴν βασιλείαν τοῦ θεοῦ (‘the kingdom of God’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore I testify to you on this very day that I am clean [innocent] from the blood of all,",
+      "literary": "Therefore I bear witness before you this day that my hands stand free of the blood of all,",
+      "dynamic": "So I solemnly declare to you today that my hands are completely clean of the blood of any one of you,",
+      "exegetical_note": "Echoes Ezekiel’s faithful watchman who blows the warning trumpet and thus stands clear of bloodguilt (Ezek 33:1–9; cf. Acts 18:6). SR-GNT reads καθαρός εἰμι (𝔓⁷⁴ ℵ B C D E) vs. Byzantine 𝔐 verbless καθαρὸς ἐγώ."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for I did not shrink-back from declaring all the counsel of God to you.",
+      "literary": "for I held back nothing from setting before you the entire purpose of God.",
+      "dynamic": "because I never held back from proclaiming to you the entire purpose of God.",
+      "exegetical_note": "Repeats ὑπεστειλάμην from v. 20 to frame Paul’s three-year Ephesian ministry as complete fidelity to πᾶσαν τὴν βουλὴν τοῦ Θεοῦ—God’s comprehensive redemptive plan encompassing Christ’s death, resurrection, Gentile inclusion, and coming kingdom (cf. Luke 7:30; Acts 2:23; 13:36)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Keep-watch over yourselves and over all the flock, in which the Holy Spirit appointed you overseers, to shepherd the assembly [church] of God, which he acquired [purchased] through his own blood.",
+      "literary": "Guard yourselves carefully and the whole flock among which the Holy Spirit has placed you as overseers, to tend as shepherds the church of God, which he acquired by his own blood.",
+      "dynamic": "Keep a careful watch over yourselves and over the entire flock that the Holy Spirit has entrusted to you as overseers. Shepherd the church of God, which he bought at the price of his own blood.",
+      "exegetical_note": "Paramount theological and textual crux of Acts: (1) Enforces locked Πνεῦμα Ἅγιον (‘Holy Spirit’) and ἐκκλησία (‘assembly [church] / church’) while addressing the πρεσβύτεροι of v. 17 directly as ἐπίσκοποι (‘overseers’) called to shepherd (ποιμαίνειν, cf. 1 Pet 5:2; John 21:16). (2) Three-way textual variant on ‘church of God’: SR-GNT follows the two premier 4th-century Alexandrian codices ℵ and B (alongside early versions and Latin Vulgate) in reading τὴν ἐκκλησίαν τοῦ Θεοῦ (‘the church of God’—the harder reading, uniquely attested in Pauline epistles 11×, e.g., 1 Cor 1:2; 10:32); early witnesses 𝔓⁷⁴ A C* D E Ψ 33 read τὴν ἐκκλησίαν τοῦ Κυρίου (‘the church of the Lord’, likely softening the bold phrase ‘blood of God’); and the Byzantine Majority Text (C³ 𝔐) conflates both into τοῦ κυρίου καὶ θεοῦ (‘of the Lord and God’), while adding οὖν after Προσέχετε and inverting τοῦ ἰδίου αἵματος. (3) Syntactic crux on διὰ τοῦ αἵματος τοῦ ἰδίου: second-position τοῦ ἰδίου naturally functions attributively (‘through his own blood’—a striking Christological unity statement echoed by Ignatius, Eph. 1.1, ‘in the blood of God’), OR substantively as masculine genitive (‘through the blood of his own [One]’, i.e., God’s own Son, cf. Rom 8:32 τοῦ ἰδίου Υἱοῦ). Middle verb περιεποιήσατο (‘acquired for himself / purchased’, echoing Isa 43:21 LXX) grounds pastoral accountability in the infinite cost of Christ’s cross."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I know that after my departure fierce wolves will-come-in among you, not sparing the flock,",
+      "literary": "I know that once I depart, predatory wolves will break in among you and show no mercy to the flock;",
+      "dynamic": "I know that once I am gone, vicious wolves will force their way in among you and show no mercy to the flock.",
+      "exegetical_note": "Extends the shepherd-flock imagery of v. 28 with Jesus’s warning of predatory wolves (Matt 7:15; John 10:12; Ezek 34:2–5). Noun ἄφιξις (NT hapax) carries its Koine sense ‘departure’ (foreshadowing both Paul’s travel and ultimate death). SR-GNT opens starkly Ἐγὼ οἶδα ὅτι (𝔓⁷⁴ ℵ A B C* D) vs. Byzantine 𝔐 Ἐγὼ γὰρ οἶδα τοῦτο, ὅτι."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and out-of your own selves men will-rise-up speaking twisted [things], to draw-away the disciples after themselves.",
+      "literary": "and even out of your own number men will rise up uttering twisted words, so as to lure the disciples away behind them.",
+      "dynamic": "Even from within your own ranks, people will rise up teaching twisted doctrines in order to pull the disciples away into following them.",
+      "exegetical_note": "Enforces locked μαθητής (‘disciple’). Perfect passive participle διεστραμμένα (‘distorted / twisted things’) warns of internal doctrinal corruption—tragically fulfilled later in Ephesus as reflected in 1 Timothy 1:3–7, 2 Timothy 2:17–18, and Revelation 2:2–6. SR-GNT reads reflexive ἑαυτῶν (𝔓⁷⁴ ℵ A B C D) vs. Byzantine αὐτῶν."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore keep-watch, remembering that for three-years, night and day, I did not cease admonishing each one with tears.",
+      "literary": "Stay vigilant, then, recalling how for three years, night and day, I never stopped warning each one with tears.",
+      "dynamic": "So stay wide awake! Never forget how for three whole years, day and night, I never stopped warning and counseling every single one of you with tears.",
+      "exegetical_note": "Present imperative γρηγορεῖτε (‘stay alert / keep watch’, echoing Jesus’s eschatological watchfulness command in Mark 13:35–37) roots pastoral vigilance in Paul’s own three-year Ephesian example (τριετίαν, inclusive reckoning of 19:8, 10, 22). Personal care ἕνα ἕκαστον (‘each individual one’) with νουθετῶν (‘admonishing / counseling’) and ‘tears’ reveals the intensely personal heart of Paul’s shepherding."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And now I entrust you to God and to the word of his grace—to the [one] being-able to build-up and to give the inheritance among all the [ones] having-been-sanctified.",
+      "literary": "And now I entrust you to God and to the message of his grace—powerful to build up and to bestow the inheritance among all who have been sanctified.",
+      "dynamic": "And now I place you in the care of God and the message of his grace—the message that has the power to build you up and give you your rightful inheritance among all those God has made holy.",
+      "exegetical_note": "Enforces locked χάρις (‘grace’). Middle verb παρατίθεμαι (‘entrust for safekeeping as a sacred deposit’, cf. 14:23; Luke 23:46) commits the elders to God and ‘the word of his grace’ (echoing v. 24; participle τῷ δυναμένῳ grammatically matches either ‘God’ or ‘the word’). Perfect passive participle τοῖς ἡγιασμένοις (‘those who have been set apart / sanctified’) echoes Deut 33:3–4 and Eph 1:18’s shared inheritance. SR-GNT omits ἀδελφοί and ὑμῖν and reads simplex οἰκοδομῆσαι (𝔓⁷⁴ ℵ A B D) vs. Byzantine 𝔐 ἀδελφοί, ἐποικοδομῆσαι, and ὑμῖν."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Silver, or gold, or clothing of no-one did I covet.",
+      "literary": "I coveted no one’s silver or gold or clothing.",
+      "dynamic": "I have never coveted anyone’s silver, gold, or fine clothing.",
+      "exegetical_note": "Deliberately recalls Samuel’s farewell integrity audit before Israel (1 Sam 12:3) and stands as a stark rebuke to greedy religious hucksters (like the Ephesian silversmiths and exorcists of ch. 19; cf. 1 Thess 2:5)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You yourselves know that to my needs and to the [ones] being with me these hands ministered.",
+      "literary": "You yourselves know that these hands of mine provided for my own needs and for those who were with me.",
+      "dynamic": "You know for yourselves that these very hands worked to provide for my own needs and for the companions traveling with me.",
+      "exegetical_note": "Dramatic rhetorical gesture: holding up his own calloused craftsman’s hands (αἱ χεῖρες αὗται, cf. 18:3; 1 Cor 4:12), Paul models unselfish, self-supporting pastoral service—a living example for overseers tempted by financial gain (cf. 1 Pet 5:2; Titus 1:7)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "ACT-20-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In all [things] I showed you that thus laboring it-is-necessary to support the weak, and to remember the words of the Lord Jesus, that he himself said, “It is more blessed to give than to receive.”’",
+      "literary": "In every respect I demonstrated to you that by laboring thus we must support the weak, calling to mind the words of the Lord Jesus, for he himself declared, “It is more blessed to give than to receive.”’",
+      "dynamic": "In every way I have shown you that by working hard like this we must support the weak, always remembering the words of the Lord Jesus himself: “It is more blessed to give than to receive.”’",
+      "exegetical_note": "Closes Paul’s Miletus address (begun in v. 18). Enforces locked impersonal δεῖ (‘it is necessary / must’) and locked μακάριος (‘blessed’—never trivialized ‘happy’). Preserves the New Testament’s only explicit agraphon (a spoken saying of the earthly Jesus preserved outside the four Gospels), deeply consistent with Jesus’s teaching in Luke 6:30–38 and 14:12–14, crowning Paul’s farewell with Christ’s own ethic of generous self-giving."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "ACT-20-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-said these [things], having-placed his knees [down], he prayed with them all.",
+      "literary": "When he had finished speaking, he knelt down with all of them and prayed.",
+      "dynamic": "When Paul finished speaking, he knelt down with all of them and prayed.",
+      "exegetical_note": "Idiom θεὶς τὰ γόνατα αὐτοῦ (‘having knelt down’, cf. Luke 22:41; Acts 7:60; 9:40; 21:5) marks solemn, heartfelt intercession—contrasting with the usual Jewish posture of standing for ordinary prayer."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "ACT-20-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And considerable weeping of all came-to-be, and having-fallen upon the neck of Paul, they were-kissing him tenderly,",
+      "literary": "There was much weeping among them all; they embraced Paul’s neck and kissed him affectionately,",
+      "dynamic": "They all broke into loud weeping, throwing their arms around Paul’s neck and kissing him goodbye again and again,",
+      "exegetical_note": "Compound imperfect κατεφίλουν (‘kept kissing warmly / affectionately’) combined with ἐπιπεσόντες ἐπὶ τὸν τράχηλον (‘falling upon his neck’) directly echoes the running father welcoming the prodigal son in Luke 15:20 (and Gen 45:14–15), capturing the deep familial love between apostle and elders."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "ACT-20-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "being-grieved most-of-all over the word which he had-spoken, that they were no-longer about to behold his face. And they were-escorting him to the ship.",
+      "literary": "deeply pained above all by what he had spoken—that they were no longer to behold his face. Then they accompanied him to the ship.",
+      "dynamic": "heartbroken most of all because he had said they would never see his face again. Then they walked with him down to the ship.",
+      "exegetical_note": "Strong participle ὀδυνώμενοι (‘pierced with sorrow / deeply pained’, cf. Luke 2:48) and pluperfect εἰρήκει (‘he had spoken’) recall v. 25, while imperfect Προέπεμπον (‘were escorting / sending him on his way’, standard early Christian hospitality term, cf. 15:3; 21:5) closes the chapter on an unforgettable note of sorrowful devotion."
+    }
+  ]
+}

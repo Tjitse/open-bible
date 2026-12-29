@@ -1,0 +1,258 @@
+{
+  "book_code": "EPH",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "EPH-1-P1",
+      "title": "Epistolary Greeting to the Saints",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "EPH-1-P2",
+      "title": "The Great Berakah: Every Spiritual Blessing in Christ",
+      "start_verse": 3,
+      "end_verse": 14
+    },
+    {
+      "id": "EPH-1-P3",
+      "title": "Prayer for Illuminated Wisdom and Christ’s Cosmic Headship",
+      "start_verse": 15,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EPH-1-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Paul, an apostle [sent-one] of Christ [Anointed] Jesus through [the] will of God, to the holy-ones who are in Ephesus and faithful [ones] in Christ Jesus:",
+      "literary": "Paul, an apostle of Christ Jesus by the will of God, to the saints who are in Ephesus and are faithful in Christ Jesus:",
+      "dynamic": "From Paul, an apostle of Christ Jesus by God’s will, to God’s holy people living in Ephesus, who remain faithful and united with Christ Jesus:",
+      "exegetical_note": "Both SR-GNT and the Byzantine Majority Text include ἐν Ἐφέσῳ (‘in Ephesus,’ supported by ℵ2, A, B2, D, Ψ, 𝔐), yet the earliest surviving witnesses—𝔓⁴⁶ (c. 200 CE), original Codex Sinaiticus (ℵ*), original Codex Vaticanus (B*), minuscules 6 and 1739, and the explicit testimony of Origen and Basil—omit ἐν Ἐφέσῳ, leaving τοῖς ἁγίοις τοῖς οὖσιν καὶ πιστοῖς. This major textual phenomenon strongly indicates that Ephesians originally circulated as an encyclical (circular letter) among churches across Roman Asia, with a blank left for each local congregation’s name until the copy preserved at the metropolitan center of Ephesus fixed the title. Additionally, SR-GNT orders Χριστοῦ Ἰησοῦ (𝔓⁴⁶, B, D, F, G), whereas the Byzantine Majority Text transposes to Ἰησοῦ χριστοῦ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EPH-1-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "grace to you and peace from God our Father and [the] Lord Jesus Christ.",
+      "literary": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+      "dynamic": "May grace and peace be yours from God our Father and from the Lord Jesus Christ.",
+      "exegetical_note": "Paul’s signature epistolary salutation fuses Greek χάρις (‘unmerited favor,’ transforming the conventional letter greeting χαίρειν) with Hebrew-rooted εἰρήνη (šālôm, ‘covenantal wholeness’). Placing God the Father and Lord Jesus Christ under a single preposition ἀπό establishes their shared divine agency as the source of grace and peace."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Blessed [be] the God and Father of our Lord Jesus Christ, the [one] having-blessed us in every spiritual blessing in the heavenly [realms] in Christ,",
+      "literary": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms,",
+      "dynamic": "Praise belongs to the God and Father of our Lord Jesus Christ! United with Christ, he has poured out on us every blessing of the Spirit from the heavenly realm,",
+      "exegetical_note": "Launches one of the longest unbroken sentences in ancient Greek prose: a single liturgical berakah (Jewish blessing-hymn, cf. Ps 72:18; 2 Cor 1:3) spanning vv. 3–14 in 202 words. A resonant threefold cognate wordplay opens the period—Εὐλογητός (‘blessed/praised’), ὁ εὐλογήσας (‘who blessed,’ aorist participle), and εὐλογίᾳ (‘blessing’)—while πνευματικῇ denotes blessings mediated by God’s Spirit. The substantive plural ἐν τοῖς ἐπουρανίοις (‘in the heavenly realms’) is unique in the NT to Ephesians (1:3, 20; 2:6; 3:10; 6:12), signifying the unseen spiritual dimension where Christ reigns and hostile powers contend."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "just as he chose us for-himself in him before [the] foundation of [the] world, [for] us to be holy and unblemished before him in love,",
+      "literary": "even as he chose us in him before the laying of the world’s foundation, that we should stand holy and unblemished before him in love;",
+      "dynamic": "just as he chose us in Christ before the world’s foundation was ever laid, so that we would live set apart and spotless in his sight, grounded in love.",
+      "exegetical_note": "Aorist middle ἐξελέξατο (‘chose for himself’) roots the church’s election ἐν αὐτῷ (‘in Christ’) prior to creation (πρὸ καταβολῆς κόσμου). The pair ἁγίους καὶ ἀμώμους draws on Levitical sacrificial vocabulary (‘consecrated and without blemish,’ cf. 5:27). Syntactically, ἐν ἀγάπῃ (‘in love’) sits at the seam between vv. 4 and 5: following SR-GNT punctuation, it crowns the ethical aim of v. 4 (‘holy and unblemished before him in love’), though many ancient and modern interpreters attach it forward to προορίσας in v. 5 (‘in love having predestined us’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "having-predestined us unto adoption-as-sons through Jesus Christ unto himself, according to the good-pleasure of his will,",
+      "literary": "having marked us out beforehand for adoption as sons through Jesus Christ unto himself, according to the gracious purpose of his will,",
+      "dynamic": "He decided beforehand to adopt us as his own children through Jesus Christ and bring us to himself—doing so because it gave his willing heart deep delight—",
+      "exegetical_note": "Aorist participle προορίσας (‘having marked off boundaries beforehand / predestined’) defines election teleologically: unto υἱοθεσία (‘adoption as sons’), a Greco-Roman legal term conferring full adult status and inheritance rights on all believers regardless of gender (preserved literally as ‘adoption-as-sons’ in OAV and ‘adoption as sons’ in OLV, unpacked inclusively as ‘adopt us as his own children’ in ODV). Εὐδοκία expresses God’s joyful, uncoerced delight."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "unto [the] praise of [the] glory of his grace, which he graced-upon us in the [one] having-been-loved,",
+      "literary": "to the praise of his glorious grace, with which he has freely favored us in the Beloved,",
+      "dynamic": "all so that people will praise the radiant splendor of his grace, which he has generously lavished on us in his deeply loved Son.",
+      "exegetical_note": "First of three doxological refrains structuring the berakah (vv. 6, 12, 14). Notice the wordplay linking χάριτος (‘grace’) with the rare verb ἐχαρίτωσεν (‘graced / bestowed favor upon,’ elsewhere in the NT only Luke 1:28), centered on the perfect passive participle ἐν τῷ ἠγαπημένῳ (‘in the Beloved One,’ evoking the baptismal voice of Mark 1:11 and Isa 42:1). SR-GNT reads the relative pronoun ἧς attracted to the genitive of χάριτος (𝔓⁴⁶, ℵ*, A, B), whereas the Byzantine Majority Text resolves the attraction to instrumental ἐν ᾗ (‘by which’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "in whom we have the redemption [ransoming-release] through his blood, the forgiveness of the trespasses, according to the wealth of his grace,",
+      "literary": "in whom we possess redemption through his blood, the forgiveness of our trespasses, according to the riches of God’s grace,",
+      "dynamic": "United with him, we experience liberation bought by his lifeblood—the full pardon of our offenses—measured by the boundless wealth of God’s grace,",
+      "exegetical_note": "Moves from the Father’s eternal election (vv. 4–6) to the Son’s historical work (vv. 7–12). Ἀπολύτρωσις (‘ransoming-release / redemption,’ invoking both Exodus deliverance and slave manumission) is defined appositionally as ἄφεσις τῶν παραπτωμάτων (‘release/remission of false steps and offenses’), paid διὰ τοῦ αἵματος αὐτοῦ (Christ’s sacrificial death). SR-GNT preserves the Hellenistic neuter form τὸ πλοῦτος (𝔓⁴⁶, ℵ*, B, D*), whereas the Byzantine Majority Text conforms to classical masculine τὸν πλοῦτον."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "which he made-to-abound toward us in all wisdom and insight,",
+      "literary": "which he caused to overflow toward us in all wisdom and discerning insight,",
+      "dynamic": "which he made to overflow toward us with every kind of wisdom and practical discernment,",
+      "exegetical_note": "Transitive aorist ἐπερίσσευσεν (‘caused to abound / poured out in surplus,’ with ἧς again attracted to genitive χάριτος) underscores lavish divine generosity. Σοφία (‘comprehensive wisdom’) and φρόνησις (‘practical moral and spiritual discernment’) sit at the clause hinge: following SR-GNT punctuation they describe the rich manner in which God lavished his grace upon us (or the gifts granted alongside it), though some attach the phrase forward to γνωρίσας in v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "having-made-known to us the mystery of his will, according to his good-pleasure, which he set-forth-beforehand in him,",
+      "literary": "making known to us the mystery of his will, according to his gracious purpose which he purposed beforehand in Christ,",
+      "dynamic": "by revealing to us the once-hidden plan of his will, in keeping with the good purpose he formed beforehand in Christ—",
+      "exegetical_note": "Μυστήριον (‘mystery,’ from apocalyptic Aramaic rāz in Dan 2) signifies a sovereign purpose once concealed in God’s counsel and now unveiled in history (unpacked in 3:3–9). Aorist middle προέθετο (‘set forth beforehand / purposed’) ends with ἐν αὐτῷ, which in unaccented manuscripts can be read either reflexively (‘in himself,’ God) or Christologically (‘in him,’ Christ, resuming ἐν ᾧ of v. 7 and anticipating ἐν τῷ Χριστῷ of v. 10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "unto a stewardship [household-administration] of the fullness of the appointed-times, to sum-up-under-one-head all things in the Christ—the things upon the heavens and the things upon the earth—in him,",
+      "literary": "for the administration of the fullness of the times: to gather up all things as one under the headship of Christ, things in heaven and things on earth—in him,",
+      "dynamic": "a divine plan to be carried out when the appointed eras reach their full measure: to bring everything in heaven and everything on earth together into harmony under Christ as supreme head. In him,",
+      "exegetical_note": "Crowning climax of the cosmic vision. Οἰκονομία (‘household-administration / stewardship / divine plan’) moves toward τὸ πλήρωμα τῶν καιρῶν (‘the full ripeness of the decisive eras,’ cf. Gal 4:4). The rare compound verb ἀνακεφαλαιώσασθαι (from κεφαλή, ‘head’; elsewhere in the NT only Rom 13:9) denotes summing up scattered elements under one unifying head—restoring cosmic fracture under Messiah’s rule. SR-GNT places the resumptive ἐν αὐτῷ (‘in him’) at the close of v. 10, whereas the Byzantine Majority Text shifts ἐν αὐτῷ to the beginning of v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "in whom also we were-claimed-as-a-heritage, having-been-predestined according to [the] purpose of the [one] working all things according to the counsel of his will,",
+      "literary": "in whom we too were claimed as God’s heritage, having been predestined according to the design of him who works out all things by the counsel of his will,",
+      "dynamic": "we too were chosen to become God’s treasured heritage, marked out beforehand according to the purpose of the One who brings everything to pass in line with his deliberate will,",
+      "exegetical_note": "New Testament hapax ἐκληρώθημεν (aorist passive of κληρόω) bears two rich covenantal senses: ‘we were claimed/appointed as God’s own portion’ (echoing Deut 32:9 LXX and anticipating περιποίησις in v. 14 and κληρονομία αὐτοῦ in v. 18) or ‘we were allotted an inheritance’ (middle/passive sense). Both rest on the sovereignty of τοῦ τὰ πάντα ἐνεργοῦντος (‘the One actively working all things’), guided not by blind fate but by βουλὴ τοῦ θελήματος αὐτοῦ (‘the deliberate counsel of his will’). On the placement of ἐν αὐτῷ at the seam of vv. 10–11, see v. 10 note."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for us to be unto [the] praise of his glory, the [ones] having-hoped-beforehand in the Christ;",
+      "literary": "so that we, who hoped beforehand in Christ, might live for the praise of his glory;",
+      "dynamic": "so that we who were the first to place our confident hope in the Messiah would live to bring praise to his radiant majesty.",
+      "exegetical_note": "Second doxological refrain (εἰς ἔπαινον δόξης αὐτοῦ). Perfect active participle τοὺς προηλπικότας (NT hapax, ‘those who hoped beforehand’) identifies Jewish believers—Paul and the earliest Israelite disciples who awaited the Messiah before the Gentile mission—setting up the joyful transition to καὶ ὑμεῖς (‘and you Gentiles also’) in v. 13. Articular ἐν τῷ Χριστῷ preserves titular Messianic resonance (‘in the Christ’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "in whom also you, having-heard the word of the truth, the good-news [gospel] of your salvation, in whom also having-believed, you were-sealed with the Spirit of the promise, the Holy [Spirit],",
+      "literary": "in whom you also, once you heard the word of truth—the gospel of your salvation—and placed your trust in him, were sealed with the promised Holy Spirit,",
+      "dynamic": "And united with him, you Gentiles too—after hearing the true message, the good news that rescues you, and putting your trust in him—were marked with the royal seal of the promised Holy Spirit,",
+      "exegetical_note": "Moves to the Spirit’s eschatological work (vv. 13–14). Two aorist participles (ἀκούσαντες ... πιστεύσαντες) lead to the decisive aorist passive ἐσφραγίσθητε (‘you were stamped with a seal’): in ancient commerce and royal decrees, a wax or clay signet seal authenticated genuineness, declared ownership, and guaranteed safekeeping until delivery. Τῷ Πνεύματι τῆς ἐπαγγελίας τῷ Ἁγίῳ identifies the Holy Spirit as the long-promised gift of the prophets (Joel 2:28; Ezek 36:27)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EPH-1-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "who is [the] down-payment [pledge] of our inheritance, unto [the] redemption [ransoming-release] of the acquired-possession, unto [the] praise of his glory.",
+      "literary": "who is the pledge of our inheritance, until the full redemption of God’s treasured possession—to the praise of his glory.",
+      "dynamic": "who serves as the first installment guaranteeing our promised inheritance, securing the final liberation of the people God has claimed as his own—all to the praise of his radiant glory.",
+      "exegetical_note": "Concludes the 202-word berakah with its third doxological refrain (εἰς ἔπαινον τῆς δόξης αὐτοῦ). Ἀρραβών (Semitic loanword ʿērābôn) is a binding commercial down-payment that both guarantees and already partakes of the full future inheritance (κληρονομία). Περιποίησις echoes Israel’s covenant designation as God’s ‘treasured possession’ (Exod 19:5; Mal 3:17 LXX), awaiting its final eschatological release (ἀπολύτρωσις, cf. 4:30). SR-GNT reads neuter ὅ (𝔓⁴⁶, A, B, agreeing grammatically with neuter Πνεύματι), whereas the Byzantine Majority Text reads masculine ὅς (ℵ, D, Ψ, 𝔐, agreeing with masculine ἀρραβών and highlighting the Spirit’s personal agency)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On-account-of this, I-also, having-heard of the faith among you in the Lord Jesus and the [faithfulness] toward all the holy-ones,",
+      "literary": "For this reason, ever since I heard of the faith among you in the Lord Jesus and your devotion toward all the saints,",
+      "dynamic": "Because of all this, ever since I heard about your faith in the Lord Jesus and your steadfast loyalty toward all of God’s holy people,",
+      "exegetical_note": "Opens a second expansive Greek sentence (vv. 15–23) uniting thanksgiving and intercession. Note an important textual divergence: SR-GNT omits ἀγάπην (‘love’), reading καὶ τὴν εἰς πάντας τοὺς ἁγίους (supported by 𝔓⁴⁶, ℵ*, A, B, 048, Jerome), which either carries πίστιν forward in its broader sense of ‘fidelity/devotion’ toward all the saints or implies ‘love’ by ellipsis; the Byzantine Majority Text (ℵ2, D, Ψ, 𝔐) supplies τὴν ἀγάπην τήν (‘and the love that is toward all the saints,’ harmonizing with Col 1:4 and Phlm 5)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "do not cease giving-thanks on-behalf-of you, making mention upon [in] my prayers,",
+      "literary": "I never cease giving thanks for you, making mention of you in my prayers,",
+      "dynamic": "I have never stopped thanking God for you, bringing you before him whenever I pray.",
+      "exegetical_note": "Present middle οὐ παύομαι paired with present participles εὐχαριστῶν and ποιούμενος depicts habitual, ongoing intercession. SR-GNT omits ὑμῶν after μνείαν (𝔓⁴⁶, ℵ*, A, B, D*), whereas the Byzantine Majority Text inserts ὑμῶν (‘making mention of you,’ echoing Rom 1:9; 1 Thess 1:2)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "that the God of our Lord Jesus Christ, the Father of the glory, may-give to you a spirit of wisdom and of revelation [unveiling] in [the] full-knowledge of him,",
+      "literary": "asking that the God of our Lord Jesus Christ, the Father of glory, may grant you a spirit of wisdom and of revelation in the full knowledge of him,",
+      "dynamic": "I ask the God of our Lord Jesus Christ, the glorious Father, to grant you the Spirit who imparts wisdom and unveils truth, so that you may know him deeply—",
+      "exegetical_note": "Rare Hellenistic optative δῴη expresses earnest petition. The title ὁ Πατὴρ τῆς δόξης (‘the Father of glory,’ i.e., the Father to whom radiant majesty belongs and from whom it flows) pairs with πνεῦμα σοφίας καὶ ἀποκαλύψεως—anarthrous πνεῦμα, denoting either the Holy Spirit as giver of wisdom and unveiling (Isa 11:2 LXX) or a Spirit-imparted inner disposition of insight. Ἐπίγνωσις αὐτοῦ signifies deep, relational recognition of God rather than abstract speculation."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "the eyes of your heart having-been-enlightened, unto your knowing what is the hope of his calling, what [is] the wealth of the glory of his inheritance among the holy-ones,",
+      "literary": "with the eyes of your heart enlightened, so that you may know what hope belongs to his calling, what glorious wealth lies in his inheritance among the saints,",
+      "dynamic": "with the eyes of your inner being flooded with light, so that you may grasp the confident hope of his call, the dazzling richness of the inheritance he treasures among his holy people,",
+      "exegetical_note": "Perfect passive participle πεφωτισμένους depicts an enduring state of illumination in the καρδία (‘heart,’ biblical seat of mind, perception, and will). Three interrogative clauses (τίς ... τίς ... καὶ τί in vv. 18–19) unfold the prayer’s content. Notably, τῆς κληρονομίας αὐτοῦ ἐν τοῖς ἁγίοις highlights God’s own treasured heritage in his consecrated people (echoing Deut 32:9), though it can also encompass the rich inheritance believers share together. SR-GNT links the second clause asyndetically (τίς ὁ πλοῦτος, 𝔓⁴⁶, ℵ, A, B, D*), whereas the Byzantine Majority Text inserts καί (‘and what’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and what [is] the surpassing greatness of his power toward us who are believing, according to the working of the might of his strength,",
+      "literary": "and what is the surpassing greatness of his power toward us who believe, measured by the active working of his mighty strength,",
+      "dynamic": "and the beyond-measure greatness of his power operating for us who trust him—a power matching the unstoppable surge of his mighty strength,",
+      "exegetical_note": "To stretch human language to its limits, Paul stacks four distinct Greek power-terms: δύναμις (‘inherent power/capability’), ἐνέργεια (‘active operational energy’), κράτος (‘ruling sovereign might’), and ἰσχύς (‘enduring force/strength’). Present participle τοὺς πιστεύοντας characterizes believers by their ongoing trust."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "which he has-put-to-work in the Christ, having-raised him from [the] dead and having-seated [him] at his right-hand in the heavenly [realms],",
+      "literary": "which he exerted in Christ when he raised him from the dead and seated him at his right hand in the heavenly realms,",
+      "dynamic": "which he set in motion in Christ when he raised him out of death and enthroned him at his own right hand in the heavenly realm,",
+      "exegetical_note": "The ultimate benchmark of God’s power toward believers is the resurrection and session of Christ at God’s right hand (echoing Ps 110:1 [109:1 LXX]). Note three SR-GNT vs. Byzantine differences: SR-GNT reads perfect active ἐνήργηκεν (‘has put to work,’ emphasizing enduring effect; 𝔓⁴⁶, A, B), anarthrous ἐκ νεκρῶν, and aorist participle καθίσας (𝔓⁴⁶, ℵ, A, B); the Byzantine Majority Text reads aorist ἐνήργησεν, articular ἐκ τῶν νεκρῶν, and finite aorist ἐκάθισεν (‘and he seated’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "far-above every rule, and authority, and power, and lordship, and every name being-named, not only in this age, but also in the [one] about-to-come;",
+      "literary": "far above every rule and authority, power and dominion, and above every name that can be invoked, not only in this age but also in the age to come;",
+      "dynamic": "high above every cosmic ruler, authority, power, and lordship, and above every title or spirit-name that could ever be spoken—not just in the present age, but in the coming age as well.",
+      "exegetical_note": "Double compound ὑπεράνω (‘high/far above’) elevates the risen Messiah over every tier of unseen spiritual hierarchy (ἀρχή, ἐξουσία, δύναμις, κυριότης). The phrase παντὸς ὀνόματος ὀνομαζομένου (‘every name being named/invoked’) carried sharp local resonance in Ephesus, renowned across the Mediterranean for magical incantations invoking secret names of spirits and deities (cf. Acts 19:13–19)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and all things he subjected under his feet, and him he gave [as] head over all things to the assembly [church],",
+      "literary": "and God placed all things in subjection beneath his feet, and gave him as head over all things to the church,",
+      "dynamic": "God put everything in submission beneath Christ’s feet and gave him—as supreme head over the entire universe—as a gift to the church,",
+      "exegetical_note": "Cites Ps 8:6 (8:7 LXX, πάντα ὑπέταξας ὑποκάτω τῶν ποδῶν αὐτοῦ), uniting Adam’s vocation of cosmic dominion with Davidic enthronement (Ps 110:1 in v. 20). Remarkable syntax of ἔδωκεν κεφαλὴν ὑπὲρ πάντα τῇ ἐκκλησίᾳ: God did not merely impose Christ as ruler over the church, he ‘gave him’ (as supreme cosmic Head) to the church for its life and flourishing."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EPH-1-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "which is his body, the fullness of the [one] filling all things in all [ways].",
+      "literary": "which is his body, the fullness of him who fills all things in every way.",
+      "dynamic": "which is his living body—filled to the brim by the very One who fills every corner of creation in every way.",
+      "exegetical_note": "Crowning ecclesiological paradox linking σῶμα (‘body’) and πλήρωμα (‘fullness’). The present middle participle πληρουμένου (‘filling’ in intensive middle voice, cf. 4:10 ἵνα πληρώσῃ τὰ πάντα) portrays Christ as actively filling the entire cosmos, while his church—his body—stands as his fullness: either passively as the community completely filled with his presence (cf. 3:19) or actively as the visible vessel through which his cosmic fullness is manifested."
+    }
+  ]
+}

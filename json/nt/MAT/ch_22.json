@@ -1,0 +1,500 @@
+{
+  "book_code": "MAT",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MAT-22-P1",
+      "title": "The Parable of the Royal Wedding Banquet",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "MAT-22-P2",
+      "title": "The Question About Paying Taxes to Caesar",
+      "start_verse": 15,
+      "end_verse": 22
+    },
+    {
+      "id": "MAT-22-P3",
+      "title": "The Sadducees’ Question About the Resurrection",
+      "start_verse": 23,
+      "end_verse": 33
+    },
+    {
+      "id": "MAT-22-P4",
+      "title": "The Greatest Commandment",
+      "start_verse": 34,
+      "end_verse": 40
+    },
+    {
+      "id": "MAT-22-P5",
+      "title": "The Question About David’s Son and Lord",
+      "start_verse": 41,
+      "end_verse": 46
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-answered, Jesus again spoke in parables [comparisons] to them, saying,",
+      "literary": "Jesus spoke to them once more in parables, saying,",
+      "dynamic": "Jesus responded by telling them yet another parable:",
+      "exegetical_note": "Semitic-Greek transition ἀποκριθεὶς ... εἶπεν (‘having answered, he spoke’) responds directly to the hostility described in 21:45–46, introducing the third and culminating judgment parable in the temple courts. Locked lemma παραβολή (‘parable’). Minor word-order diff: SR-GNT places ἐν παραβολαῖς before αὐτοῖς (ℵ B L), whereas Byzantine 𝔐 reads αὐτοῖς ἐν παραβολαῖς (C D W Θ)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Was-likened the kingdom [reign] of the heavens to [a] man, [a] king, who made wedding-festivities for his son.",
+      "literary": "‘The kingdom of heaven may be compared to a king who gave a wedding banquet for his son.",
+      "dynamic": "‘The kingdom of heaven can be pictured as a king who threw a grand wedding feast for his son.",
+      "exegetical_note": "Locked Matthean circumlocution ἡ Βασιλεία τῶν Οὐρανῶν (‘kingdom of heaven’). Plural γάμους denotes multi-day royal wedding festivities, invoking the OT eschatological banquet (Isa 25:6–8) and messianic bridegroom imagery (Matt 9:15; 25:1–13)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he sent-out his slaves to call the [ones] having-been-invited to the wedding-festivities, and they were not willing to come.",
+      "literary": "He sent his slaves to summon those who had been invited to the wedding banquet, yet they were unwilling to come.",
+      "dynamic": "He sent his slaves out to notify the invited guests that the feast was starting, but they refused to come.",
+      "exegetical_note": "Locked lemma δοῦλος (‘slave’—royal servants in a parabolic master-slave frame). In ancient Mediterranean banquet etiquette, an initial invitation (perfect passive participle τοὺς κεκλημένους, ‘those who had already been invited’) was followed by a second personal summons once the feast was ready. Imperfect οὐκ ἤθελον highlights stubborn, sustained refusal."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Again he sent-out other slaves, saying, “Say to the [ones] having-been-invited: Behold, my banquet I have-prepared, my oxen and the fattened-[calves] [have been] slaughtered, and all [things are] ready; come to the wedding-festivities.”",
+      "literary": "Again he sent other slaves, saying, “Tell those who have been invited: Behold, I have prepared my feast; my oxen and fattened cattle have been slaughtered, and everything is ready. Come to the wedding banquet!”",
+      "dynamic": "Still, he sent out a second wave of slaves with the message, “Tell my invited guests: Look, the feast is completely ready! My prime oxen and grain-fed calves have been butchered, and the table is set—come to the wedding banquet!”",
+      "exegetical_note": "Locked lemmas δοῦλος (‘slave’) and ἰδού (‘behold’). The king’s extravagant patience mirrors God’s repeated prophetic embassies, stressing abundant festive readiness. Textual note: SR-GNT reads perfect ἡτοίμακα (‘I have prepared’, ℵ B* C* L), capturing completed preparation still standing ready, whereas Byzantine 𝔐 shifts to aorist ἡτοίμασα (B² C³ D W Θ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet they, having-paid-no-heed, went-away—one indeed to his own farm, and another to his business;",
+      "literary": "But they paid no attention and went off—one to his farm, another to his business—",
+      "dynamic": "Yet they brushed off the invitation and went their own ways—one back to his farm, another to his trading business—",
+      "exegetical_note": "Participle ἀμελήσαντες (‘making light of, disregarding’) exposes callous indifference toward the king’s honor as guests prioritize ordinary agricultural and commercial pursuits (ἐμπορία). Minor textual note: SR-GNT uses classical relative ὃς μὲν ... ὃς δὲ ... ἐπὶ τὴν ἐμπορίαν (ℵ B L), whereas Byzantine 𝔐 smooths to demonstrative ὁ μὲν ... ὁ δὲ ... εἰς τὴν ἐμπορίαν (C D W Θ)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the rest, having-seized his slaves, mistreated [them] and killed [them].",
+      "literary": "while the rest seized his slaves, abused them shamefully, and killed them.",
+      "dynamic": "while the rest grabbed his slaves, brutally mistreated them, and murdered them.",
+      "exegetical_note": "Locked lemma δοῦλος (‘slave’). Verb ὑβρίζω denotes arrogant, violent outrage intended to humiliate the sovereign whose envoys they attack, paralleling the murderous tenants of 21:35."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the king became-enraged, and having-sent his armies, he destroyed those murderers and their city he burned-down.",
+      "literary": "The king was enraged; he sent his troops, destroyed those murderers, and burned their city.",
+      "dynamic": "The king burned with anger. He dispatched his armies, wiped out those murderers, and put their city to the torch.",
+      "exegetical_note": "Rebellion against royal envoys was an act of open treason; burning the murderers’ city (τὴν πόλιν αὐτῶν ἐνέπρησεν) employs classic OT prophetic imagery of covenant judgment (cf. Isa 1:7; Jer 34:22) and foreshadows the destruction of Jerusalem in 70 CE. Textual note: SR-GNT reads tersely Ὁ δὲ βασιλεὺς ὠργίσθη (ℵ B L), whereas Byzantine 𝔐 expands to Καὶ ἀκούσας ὁ βασιλεὺς ἐκεῖνος ὠργίσθη (‘And when that king heard it, he was enraged’, C W Θ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then he says to his slaves, “The wedding-banquet indeed is ready, yet the [ones] having-been-invited were not worthy.",
+      "literary": "Then he said to his slaves, “The wedding banquet is ready, but those who were invited were not worthy.",
+      "dynamic": "Then he turned to his slaves and declared, “The wedding feast is ready, yet those original guests proved unworthy of it.",
+      "exegetical_note": "Locked lemma δοῦλος (‘slave’). Historical present λέγει is preserved in OAV and rendered past tense in OLV/ODV. Imperfect ἦσαν sums up the rejected guests’ settled disqualifying attitude."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Go therefore onto the outlets of the roads, and as-many-as you may find, call into the wedding-festivities.”",
+      "literary": "Go therefore to the main thoroughfares where the roads lead out, and invite to the wedding banquet everyone you find.”",
+      "dynamic": "Go out to the main crossroads where the highways leave town, and invite to the wedding feast every single person you come across!”",
+      "exegetical_note": "Rare compound διέξοδοι τῶν ὁδῶν denotes the busy intersections and thoroughfares leading out of the city into the open countryside, symbolizing the kingdom’s sweeping expansion beyond insiders to outsiders and nations alike. Locked lemma ὁδός (‘road’). Minor textual note: SR-GNT reads ἐάν (ℵ B D L) vs. Byzantine ἄν (C W Θ)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-gone-out, those slaves into the roads, gathered-together all whom they found, both evil and good; and was-filled the wedding-hall with [ones] reclining.",
+      "literary": "So those slaves went out into the roads and gathered all whom they found, both bad and good; and the wedding hall was filled with guests reclining at table.",
+      "dynamic": "So those slaves went out along the roads and brought in everyone they met, both the disreputable and the respectable, until the wedding hall was packed with guests.",
+      "exegetical_note": "Locked lemmas δοῦλος (‘slave’) and ὁδός (‘road’). Gathering ‘both bad and good’ (πονηρούς τε καὶ ἀγαθούς) underscores the unrestricted grace of the gospel call (matching the dragnet of 13:47–48) while setting up the ethical accountability test in vv. 11–13. Minor textual note: SR-GNT reads οὓς (‘whom’, ℵ B* L) vs. Byzantine ὅσους (‘as many as’, B² C D W Θ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-entered, the king to look-upon the [ones] reclining, saw there [a] man not having-put-on [a] garment of [a] wedding;",
+      "literary": "But when the king came in to look over the guests reclining at table, he saw there a man who was not dressed in a wedding garment.",
+      "dynamic": "When the king walked in to greet the dinner guests, he spotted a man who was not wearing wedding attire.",
+      "exegetical_note": "Perfect middle participle ἐνδεδυμένον depicts a settled state of dress. In biblical imagery, festive garments symbolize the righteousness and covenant fidelity fitting God’s presence (Isa 61:10; Zech 3:3–5; Rev 19:8)—grace welcomes everyone indiscriminately, yet requires a transformed life."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he says to him, “Comrade, how did you enter here not having [a] garment of [a] wedding?” And he was-silenced.",
+      "literary": "He said to him, “Friend, how did you get in here without a wedding garment?” And the man was speechless.",
+      "dynamic": "“Friend,” the king asked him, “how did you come in here without putting on wedding clothes?” The man had not a word to say.",
+      "exegetical_note": "Historical present λέγει is kept in OAV and rendered past tense in OLV/ODV. Vocative Ἑταῖρε (‘Comrade / Friend’, matching 20:13; 26:50) strikes an ominous yet dignified note. Verb ἐφιμώθη literally means ‘was muzzled’—the man’s silence proves he had no legitimate excuse."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then the king said to the attendants, “Having-bound his feet and hands, cast-out him into the outer darkness; there will be the weeping and the gnashing of the teeth.”",
+      "literary": "Then the king told the attendants, “Bind him hand and foot and cast him out into the outer darkness; in that place there will be weeping and gnashing of teeth.”",
+      "dynamic": "Then the king ordered his attendants, “Tie him up hand and foot and throw him outside into the darkness, where there will be bitter weeping and grinding of teeth.”",
+      "exegetical_note": "Notice Matthew switches from δοῦλοι (‘slaves’) to διάκονοι (‘attendants’, echoing the angelic reapers of 13:41–42). Locked lemma ἐκβάλλω (‘cast out / throw out’). ‘Outer darkness’ (τὸ σκότος τὸ ἐξώτερον) starkly contrasts the brilliant, warm banquet hall with final exclusion (cf. 8:12; 25:30). Substantive textual variant: SR-GNT reads Δήσαντες αὐτοῦ πόδας καὶ χεῖρας, ἐκβάλετε αὐτόν (ℵ B L Θ), whereas Byzantine 𝔐 expands to ἄρατε αὐτὸν καὶ ἐκβάλετε (‘take him up and cast him out’, C W)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAT-22-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For many are called, yet few [are] chosen.’",
+      "literary": "For many receive the call, yet few are chosen.’",
+      "dynamic": "For many receive the invitation, yet only a few prove to be chosen.’",
+      "exegetical_note": "The original authentic context of Matthew’s memorable epigram (later imported by Byzantine scribes into 20:16), summing up the entire parable: the royal summons (κλητοί) goes out generously to many, yet ultimate belonging (ἐκλεκτοί) belongs to those who respond in faithful obedience."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then having-gone, the Pharisees took counsel how they might-ensnare him in [his] word.",
+      "literary": "Then the Pharisees went off and plotted together how they might trap him in his own words.",
+      "dynamic": "Then the Pharisees walked off and hatched a plot to catch Jesus in something he might say.",
+      "exegetical_note": "Locked lemma Φαρισαῖος (‘Pharisee’). Rare verb παγιδεύω (hapax in the NT, from παγίς ‘bird-snare’) portrays their interrogation as setting a hunter’s trap."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they send-out to him their disciples with the Herodians, saying, ‘Teacher, we know that true you are, and the way of God in truth you teach, and it does not matter to you concerning anyone, for you do not look upon [the] face of humans.",
+      "literary": "They sent their disciples to him along with the Herodians, saying, ‘Teacher, we know that you are truthful and teach the way of God in truth, and you show deference to no one, for you do not judge by outward status.",
+      "dynamic": "They sent their own disciples to him teamed up with supporters of Herod, who opened with, ‘Teacher, we know you are a man of integrity who faithfully teaches God’s way, and that you never cave in to anyone, because you aren’t swayed by human rank or appearance.",
+      "exegetical_note": "Historical present ἀποστέλλουσιν is retained in OAV (‘send-out’) and shifted to past tense in OLV/ODV (‘sent’). Locked lemmas: μαθητής (‘disciple’), διδάσκαλος (‘Teacher’), ὁδός (‘way’), and διδάσκω (‘teach’). The unlikely alliance of Torah-zealous Pharisees with pro-Roman Herodians exposes calculated malice. Semitic idiom βλέπεις εἰς πρόσωπον ἀνθρώπων (‘look upon the face of humans’, Heb. נָשָׂא פָנִים) denotes partiality toward rank; their syrupy flattery aims to goad Jesus into reckless defiance of Rome. Minor textual note: SR-GNT reads accusative λέγοντας (ℵ B L), whereas Byzantine 𝔐 shifts to nominative λέγοντες (D W Θ)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Tell therefore us, what to you seems [right]? Is it lawful to give poll-tax to Caesar or not?’",
+      "literary": "Tell us then what you think: Is it lawful to pay the poll tax to Caesar, or not?’",
+      "dynamic": "So tell us what you think: Is it right under our Law to pay the imperial poll tax to Caesar, or not?’",
+      "exegetical_note": "Latin loanword κῆνσος (census) denotes the hated Roman head tax imposed directly on Judea in 6 CE, sparking the revolt of Judas the Galilean (Acts 5:37). The dilemma looks airtight: saying ‘yes’ alienates nationalistic Passover crowds; saying ‘no’ supplies the Herodians with instant evidence of sedition for Pilate."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-known—Jesus—their malice, he said, ‘Why do you test me, hypocrites [play-actors]?",
+      "literary": "But Jesus, perceiving their malice, said, ‘Why are you testing me, you hypocrites?",
+      "dynamic": "Seeing right through their malicious scheme, Jesus replied, ‘Why are you trying to trap me, you hypocrites?",
+      "exegetical_note": "Locked lemma ὑποκριτής (‘hypocrite’, originally a theatrical mask-wearing actor), exposing the gaping chasm between their reverent flattery (v. 16) and murderous intent."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Show to me the coin of the poll-tax.’ And they brought to him [a] denarius.",
+      "literary": "Show me the coin used for the tax.’ And they brought him a denarius.",
+      "dynamic": "Show me the coin used to pay that tax.’ They handed him a silver denarius.",
+      "exegetical_note": "Because Jesus does not even carry the coin while his challengers readily produce one inside the temple precinct, they silently expose their own complicity with Rome’s monetary order."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he says to them, ‘Whose [is] this image and the inscription?’",
+      "literary": "And he asked them, ‘Whose likeness and inscription is this?’",
+      "dynamic": "Then he asked them, ‘Whose portrait and title are stamped on this coin?’",
+      "exegetical_note": "Historical present λέγει is retained in OAV and shifted to past tense in OLV/ODV. Silver denarii of Tiberius bore his laureate profile (εἰκών) with the Latin legend TI CAESAR DIVI AVG F AVGVSTVS (‘Tiberius Caesar, Augustus, son of the divine Augustus’) and PONTIF MAXIM (‘High Priest’) on the reverse—deeply offensive to strict Jewish monotheists."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They say, ‘Caesar’s.’ Then he says to them, ‘Pay-back therefore the [things] of Caesar to Caesar, and the [things] of God to God.’",
+      "literary": "They answered, ‘Caesar’s.’ Then he said to them, ‘Pay back therefore Caesar’s due to Caesar, and God’s due to God.’",
+      "dynamic": "‘Caesar’s,’ they answered. ‘Then give back to Caesar what belongs to Caesar,’ Jesus told them, ‘and give to God what belongs to God.’",
+      "exegetical_note": "Historical presents Λέγουσιν and λέγει are retained in OAV and shifted to past tense in OLV/ODV. Verb Ἀπόδοτε (‘pay back, return what is owed’) recognizes Caesar’s limited civic claim over his own stamped coinage while setting an absolute limit: while the denarius bears Caesar’s image (εἰκών), human beings themselves bear God’s image (Gen 1:27) and owe their whole lives to God alone. Minor textual note: SR-GNT omits αὐτῷ after Λέγουσιν (ℵ B L Θ), supplied in Byzantine 𝔐 (D W)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MAT-22-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-heard, they marveled, and having-left him, they went-away.",
+      "literary": "When they heard this, they marveled; and leaving him, they went away.",
+      "dynamic": "Hearing his answer, they were left astonished, so they walked away and left him alone.",
+      "exegetical_note": "Locked lemma ἀφίημι (here ‘leave behind’). Minor orthographic diff: SR-GNT preserves Hellenistic first-aorist ending ἀπῆλθαν (ℵ B D L), standardized by Byzantine 𝔐 to classical ἀπῆλθον (W Θ)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On that day came-near to him Sadducees, saying [there] is no resurrection [rising-up], and they questioned him,",
+      "literary": "That same day Sadducees, who say there is no resurrection, came to him and questioned him,",
+      "dynamic": "Later that same day, some Sadducees—who deny that there is any resurrection—came up to Jesus and put a question to him,",
+      "exegetical_note": "Locked lemmas Σαδδουκαῖος (‘Sadducee’, the priestly temple aristocracy who recognized only the written Pentateuch as binding and rejected bodily resurrection, angels, and spirits; cf. Acts 23:8) and ἀνάστασις (‘resurrection’). Minor textual note: SR-GNT reads anarthrous λέγοντες (ℵ B D), whereas Byzantine 𝔐 inserts article οἱ λέγοντες (L W Θ)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "saying, ‘Teacher, Moses said, “If anyone should-die not having children, his brother shall marry-as-brother-in-law his wife and shall raise-up seed for his brother.”",
+      "literary": "saying, ‘Teacher, Moses said, “If a man dies having no children, his brother must marry the widow and raise up offspring for his brother.”",
+      "dynamic": "saying, ‘Teacher, Moses instructed us, “If a man dies without leaving any children, his brother must marry his widow and produce an heir to carry on his brother’s line.”",
+      "exegetical_note": "Locked lemmas διδάσκαλος (‘Teacher’) and singular biological ἀδελφός (‘brother’). Paraphrases the levirate marriage statute of Deut 25:5–6 (combined with Gen 38:8), designed to preserve a deceased Israelite’s family name and tribal land allotment. Rare verb ἐπιγαμβρεύω (NT hapax) specifically denotes fulfilling levirate marriage duty. Minor spelling diff: SR-GNT reads Μωϋσῆς vs. Byzantine Μωσῆς."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there-were among us seven brothers; and the first, having-married, died, and not having seed, he left his wife to his brother;",
+      "literary": "Now there were seven brothers among us. The first married and died, and having no offspring, left his wife to his brother.",
+      "dynamic": "Now there were seven brothers among us. The oldest married and died without children, leaving his wife to the next brother.",
+      "exegetical_note": "Locked lemmas ἀδελφός (biological ‘brothers / brother’) and ἀφίημι (‘left’). The Sadducees construct a satirical reductio ad absurdum assuming resurrection life would merely replicate earthly marital arrangements. Minor morphological diff: SR-GNT reads Attic aorist participle γήμας (ℵ B L Θ) vs. Byzantine Hellenistic γαμήσας (D W)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "likewise also the second and the third, up-to the seven.",
+      "literary": "The same thing happened to the second and the third, down through all seven.",
+      "dynamic": "The exact same thing happened to the second brother, and the third, right on down through all seven.",
+      "exegetical_note": "Terse elliptic syntax accelerates the caricature through all seven brothers without a single surviving child."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And last of all, died the woman.",
+      "literary": "Last of all, the woman died as well.",
+      "dynamic": "Finally, after all of them, the woman died too.",
+      "exegetical_note": "Minor textual note: SR-GNT reads concisely ἀπέθανεν ἡ γυνή (ℵ B L), whereas Byzantine 𝔐 adds καί (‘also’, D W Θ)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In the resurrection [rising-up] therefore, of which of the seven will she be wife? For all had her.’",
+      "literary": "In the resurrection, therefore, whose wife of the seven will she be? For all of them had her as wife.’",
+      "dynamic": "So in the resurrection, which of the seven brothers will she belong to as wife, since every one of them was married to her?’",
+      "exegetical_note": "Locked lemma ἀνάστασις (‘resurrection’). Minor word-order diff: SR-GNT places οὖν after ἀναστάσει (ℵ B D L) vs. Byzantine Ἐν τῇ οὖν ἀναστάσει (W Θ)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-answered, Jesus said to them, ‘You are-being-led-astray, not knowing the Scriptures nor the power of God.",
+      "literary": "Jesus answered them, ‘You are mistaken, because you know neither the Scriptures nor the power of God.",
+      "dynamic": "Jesus answered them directly, ‘You are completely off course, because you understand neither the Scriptures nor the power of God.",
+      "exegetical_note": "Locked lemma δύναμις (‘power’). Jesus diagnoses a twofold blind spot: the Sadducees underestimate God’s creative power (v. 30) and misread their own cherished Pentateuch (vv. 31–32)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For in the resurrection [rising-up] they neither marry nor are-given-in-marriage, but as angels in heaven they are.",
+      "literary": "For in the resurrection people neither marry nor are given in marriage, but are like angels in heaven.",
+      "dynamic": "For in the resurrection, people do not marry and are not given in marriage; instead, they live like the angels in heaven.",
+      "exegetical_note": "Locked lemma ἀνάστασις (‘resurrection’). Active γαμοῦσιν (used of men marrying) paired with passive γαμίζονται (used of women given in marriage) shows that biological procreation to replace mortal generations becomes unnecessary in deathless resurrection life (note ὡς ἄγγελοι means ‘like angels’ in immortality and non-marriage, not transforming into disembodied angels). Textual note: SR-GNT reads γαμίζονται and ὡς ἄγγελοι ἐν τῷ οὐρανῷ (ℵ B D Θ), whereas Byzantine 𝔐 reads ἐκγαμίζονται and expands to ὡς ἄγγελοι τοῦ θεοῦ ἐν οὐρανῷ (‘like angels of God in heaven’, L W)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now concerning the resurrection [rising-up] of the dead, did you not read what was spoken to you by God, saying,",
+      "literary": "And as for the resurrection of the dead, have you not read what was spoken to you by God:",
+      "dynamic": "As for whether the dead truly rise, haven’t you read what God himself spoke directly to you:",
+      "exegetical_note": "Locked lemma ἀνάστασις (‘resurrection’). Deliberately anchoring his proof in Exodus—part of the Pentateuch accepted by the Sadducees—Jesus highlights the living authority of Scripture by saying it was spoken ‘to you’ (ὑμῖν) by God himself."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "“I am the God of Abraham, and the God of Isaac, and the God of Jacob”? He is not [the] God of dead [ones], but of living [ones].’",
+      "literary": "“I am the God of Abraham, and the God of Isaac, and the God of Jacob”? He is not God of the dead, but of the living.’",
+      "dynamic": "“I am the God of Abraham, the God of Isaac, and the God of Jacob”? God is not the God of the dead, but of the living!’",
+      "exegetical_note": "Quotes God’s self-revelation to Moses at the burning bush (Exod 3:6) centuries after the patriarchs had died. Because YHWH’s covenant faithfulness cannot be defeated by death, his enduring identity as ‘the God of Abraham, Isaac, and Jacob’ guarantees their living communion with him and ultimate resurrection. Textual note: SR-GNT reads Οὐκ ἔστιν ὁ Θεὸς νεκρῶν (ℵ B D L Θ), whereas Byzantine 𝔐 repeats θεός (‘God is not a God of the dead’, W)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MAT-22-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-heard, the crowds were-astounded at his teaching.",
+      "literary": "When the crowds heard this, they were astonished at his teaching.",
+      "dynamic": "When the listening crowds heard this reply, they were left amazed at his teaching.",
+      "exegetical_note": "Locked lemma διδαχή (‘teaching’). Imperfect passive ἐξεπλήσσοντο (same verb used at the end of the Sermon on the Mount, 7:28) registers sustained awe rippling through the temple audience."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the Pharisees, having-heard that he silenced the Sadducees, were-gathered-together to the same [place].",
+      "literary": "But when the Pharisees heard that he had silenced the Sadducees, they gathered together in one group.",
+      "dynamic": "When word reached the Pharisees that Jesus had left the Sadducees speechless, they huddled together.",
+      "exegetical_note": "Locked lemmas Φαρισαῖος (‘Pharisee’) and Σαδδουκαῖος (‘Sadducee’). Verb ἐφίμωσεν (‘muzzled / silenced’) echoes 22:12, while ἐπὶ τὸ αὐτό (‘together in one place / in concert’) echoes Ps 2:2 LXX, hinting at the rulers banding together against the Lord’s Anointed."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And questioned [him] one of them, [a] legal-expert, testing him,",
+      "literary": "And one of them, an expert in the Law, asked him a question to test him:",
+      "dynamic": "One of them, an expert in the Law of Moses, stepped forward to test him with a question:",
+      "exegetical_note": "Matthew’s sole occurrence of νομικός (‘legal expert / jurist in Torah’). Unlike Mark 12:28–34’s sympathetic scribe, Matthew frames the inquiry as a probing test (πειράζων) within the polemical sequence. Minor textual note: SR-GNT omits καὶ λέγων at the end of the verse (ℵ B L), supplied in Byzantine 𝔐 (D W Θ)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Teacher, which commandment [is] great in the Law?’",
+      "literary": "‘Teacher, which commandment in the Law is the greatest?’",
+      "dynamic": "‘Teacher, which command is the most important of all in the Law?’",
+      "exegetical_note": "Locked lemmas: διδάσκαλος (‘Teacher’), ἐντολή (‘commandment’), and νόμος (‘the Law’, Mosaic Torah). Positive adjective μεγάλη functions idiomatically as a Semitic superlative (‘greatest’). First-century rabbis actively debated which overarching principle summed up the 613 statutes of Torah."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he said to him, ‘“You shall love [the] Lord your God with all your heart, and with all your soul, and with all your mind.”",
+      "literary": "And he said to him, ‘“You shall love the Lord your God with your whole heart, and with your whole soul, and with your whole mind.”",
+      "dynamic": "Jesus answered him, ‘“Love the Lord your God with all your heart, with all your soul, and with all your mind.”",
+      "exegetical_note": "Cites the foundational Shema of Deut 6:5, uniting locked lemmas Κύριος (‘Lord’), καρδία (‘heart’, center of will and thought), and ψυχή (‘soul’, whole inner devotion), alongside διάνοια (‘mind / understanding’). Together the triad summons total, undivided love of God with every human faculty. Minor textual note: SR-GNT reads Ὁ δὲ ἔφη (ℵ B L Θ), whereas Byzantine 𝔐 supplies explicit subject Ὁ δὲ Ἰησοῦς ἔφη (D W)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This is the great and first commandment.",
+      "literary": "This is the great and foremost commandment.",
+      "dynamic": "That is the greatest and foremost command of all.",
+      "exegetical_note": "Locked lemma ἐντολή (‘commandment’). Textual note: SR-GNT reads articular ἡ μεγάλη καὶ πρώτη ἐντολή (ℵ B D L Z Θ), whereas Byzantine 𝔐 transposes anarthrous πρώτη καὶ μεγάλη ἐντολή (W)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "[A] second [is] like it: “You shall love your neighbor as yourself.”",
+      "literary": "A second resembles it: “You shall love your neighbor as yourself.”",
+      "dynamic": "And a second command stands right beside it: “Love your neighbor as you love yourself.”",
+      "exegetical_note": "Unprompted, Jesus fuses Deut 6:5 with Lev 19:18 (already quoted in 19:19), elevating love of neighbor to an inseparable twin pillar alongside love of God. Minor textual note: SR-GNT opens asyndetically Δευτέρα ὁμοία αὐτῇ (ℵ B D L), whereas Byzantine 𝔐 adds δὲ (W Θ)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MAT-22-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On these two commandments the whole Law hangs, and the Prophets.’",
+      "literary": "Upon these two commandments the whole Law and the Prophets hang.’",
+      "dynamic": "Every single teaching of the Law and the Prophets rests squarely on these two commands.’",
+      "exegetical_note": "Locked lemmas: ἐντολή (‘commandment’), νόμος (‘the Law’), and προφήτης (‘the Prophets’). Verb κρέμαται (‘hangs / is suspended’, echoing rabbinic תָּלוּי tālûy) portrays the entire Hebrew canon as anchored to and interpreted by these twin commands of love (cf. Matt 7:12). Minor textual note: SR-GNT reads singular κρέμαται immediately after ὁ νόμος (ℵ B D L Z Θ), whereas Byzantine 𝔐 shifts to plural κρέμανται at the clause’s end (W)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now while the Pharisees were-gathered-together, Jesus questioned them,",
+      "literary": "While the Pharisees were still gathered together, Jesus asked them a question,",
+      "dynamic": "While the Pharisees were still assembled around him, Jesus turned the tables and asked them,",
+      "exegetical_note": "Locked lemma Φαρισαῖος (‘Pharisee’). Perfect passive participle Συνηγμένων links directly back to v. 34: having answered every trap from Herodians, Sadducees, and Pharisees, Jesus now poses the decisive Christological riddle."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "saying, ‘What to you seems [right] concerning the Christ [Messiah]? Whose son is he?’ They say to him, ‘David’s.’",
+      "literary": "saying, ‘What do you think about the Christ? Whose son is he?’ They answered him, ‘The son of David.’",
+      "dynamic": "‘What is your view of the Messiah? Whose son is he?’ ‘The son of David,’ they answered.",
+      "exegetical_note": "Locked titular lemma ὁ Χριστός (‘the Christ / the Messiah’). Historical present Λέγουσιν is retained in OAV and shifted to past tense in OLV/ODV. Their immediate reply (‘David’s’, Τοῦ Δαυίδ) reflects universal Jewish messianic expectation rooted in 2 Sam 7:12–16 and Isa 11:1."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "He says to them, ‘How then does David in [the] Spirit call him Lord, saying,",
+      "literary": "He said to them, ‘How is it then that David, speaking in the Spirit, calls him Lord, saying,",
+      "dynamic": "Jesus pressed them, ‘Then how is it that David, inspired by the Spirit, addresses him as “Lord” when he writes:",
+      "exegetical_note": "Historical present Λέγει is preserved in OAV and shifted to past tense in OLV/ODV. Phrase ἐν Πνεύματι (‘in the Spirit’) affirms prophetic inspiration of David’s psalm. Locked lemma Κύριος (‘Lord’). Minor word-order diff: SR-GNT reads καλεῖ Κύριον αὐτόν (ℵ B D L Z Θ) vs. Byzantine κύριον αὐτὸν καλεῖ (W)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "“Said [the] Lord to my Lord:\nBe-sitting at my right [hand],\nuntil I place your enemies underneath your feet”?",
+      "literary": "“The Lord said to my Lord:\nSit at my right hand,\nuntil I put your enemies underneath your feet”?",
+      "dynamic": "“The Lord said to my Lord:\nTake your seat at my right hand\nuntil I place your enemies beneath your feet”?",
+      "exegetical_note": "Direct poetic citation of Ps 110:1 (109:1 LXX)—the single most cited OT verse in the entire New Testament—where YHWH (first Κύριος) addresses David’s royal superior (τῷ Κυρίῳ μου, Heb. לַאדֹנִי). Locked lemma Κύριος (‘Lord’). Substantive textual variant: SR-GNT reads anarthrous Κύριος (B D Z) and ὑποκάτω τῶν ποδῶν σου (‘underneath your feet’, ℵ B D G L Z Θ, matching Mark 12:36), whereas Byzantine 𝔐 reads articular ὁ κύριος and ὑποπόδιον τῶν ποδῶν σου (‘a footstool for your feet’, W, assimilating to LXX Ps 109:1)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "If therefore David calls him “Lord,” how is he his son?’",
+      "literary": "If David then calls him “Lord,” how can he be his son?’",
+      "dynamic": "If David himself calls the Messiah “Lord,” how can he merely be David’s son?’",
+      "exegetical_note": "Jesus does not deny Davidic descent (already affirmed from Matt 1:1 through 21:9); rather, he shatters purely earthly, political notions of messiahship: the Messiah is indeed David’s son, yet infinitely greater—David’s transcendent, heavenly Lord."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MAT-22-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And no-one was-able to answer him [a] word, nor did anyone dare from that day to question him any-longer.",
+      "literary": "And no one was able to answer him a word, nor from that day on did anyone dare to question him any more.",
+      "dynamic": "Not a single person could come up with a word in reply, and from that day onward nobody dared to challenge him with another question.",
+      "exegetical_note": "Seals the entire temple controversy cycle (21:23–22:46) in total silence before Jesus delivers his scathing public indictment of the scribes and Pharisees in chapter 23. Imperfect ἐδύνατο conveys ongoing helplessness. Minor word-order diff: SR-GNT reads ἀποκριθῆναι αὐτῷ (ℵ B D L) vs. Byzantine αὐτῷ ἀποκριθῆναι (W Θ)."
+    }
+  ]
+}

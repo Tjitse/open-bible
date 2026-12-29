@@ -1,0 +1,482 @@
+{
+  "book_code": "ACT",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-09-P1",
+      "title": "The Risen Lord Confronts Saul on the Road to Damascus",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "ACT-09-P2",
+      "title": "Ananias Sent to Saul; Saul’s Sight, Baptism, and Proclamation",
+      "start_verse": 10,
+      "end_verse": 22
+    },
+    {
+      "id": "ACT-09-P3",
+      "title": "Saul’s Escape from Damascus in a Basket",
+      "start_verse": 23,
+      "end_verse": 25
+    },
+    {
+      "id": "ACT-09-P4",
+      "title": "Barnabas Introduces Saul in Jerusalem",
+      "start_verse": 26,
+      "end_verse": 30
+    },
+    {
+      "id": "ACT-09-P5",
+      "title": "Peace and Growth Throughout Judea, Galilee, and Samaria",
+      "start_verse": 31,
+      "end_verse": 31
+    },
+    {
+      "id": "ACT-09-P6",
+      "title": "Peter Heals the Paralyzed Aeneas at Lydda",
+      "start_verse": 32,
+      "end_verse": 35
+    },
+    {
+      "id": "ACT-09-P7",
+      "title": "Peter Raises Tabitha (Dorcas) from the Dead at Joppa",
+      "start_verse": 36,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Saul, still breathing of threat and murder against the disciples of the Lord, having-approached the high-priest,",
+      "literary": "Meanwhile Saul, still breathing threats and murder against the disciples of the Lord, went to the high priest",
+      "dynamic": "Meanwhile Saul was still breathing out murderous threats against the Lord’s disciples. He went to the high priest",
+      "exegetical_note": "Resuming Saul’s storyline from 8:3, ἐμπνέων ἀπειλῆς καὶ φόνου uses a vivid partitive genitive—as though threats and slaughter were the very air Saul inhaled and exhaled. Locked glossary terms: μαθητής (‘disciple’), Κύριος (‘Lord’), and singular ἀρχιερεύς (‘high priest’, Caiaphas)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "asked from him letters to Damascus to the synagogues, so-that if he-might-find any being of the Way, both men and women, having-been-bound he-might-lead [them] to Jerusalem.",
+      "literary": "and requested letters from him to the synagogues at Damascus, so that if he found any belonging to the Way, men or women, he might bring them bound to Jerusalem.",
+      "dynamic": "and asked him for official letters to the synagogues in Damascus, authorizing him to arrest any followers of the Way he found there—both men and women—and haul them back in chains to Jerusalem.",
+      "exegetical_note": "Landmark lexical first: articular τῆς ὁδοῦ (‘the Way’, capitalized across all three tiers per locked glossary) makes its inaugural appearance as Luke’s signature absolute title for the early Christian movement (recurring at 19:9, 23; 22:4; 24:14, 22), rooted in Isaiah’s wilderness ‘way of the Lord’ (Isa 40:3) and Jewish halakhah (‘the path to walk in’). Damascus lay roughly 140 miles northeast of Jerusalem and housed a large Jewish community with multiple synagogues (locked συναγωγή). SR-GNT spells Ἰερουσαλήμ vs. Byzantine Ἱερουσαλήμ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in [his] going, it-came-to-be [that] he drew-near to Damascus; and suddenly [a] light from heaven flashed-around him.",
+      "literary": "As he journeyed near Damascus, all at once a brilliant light out of heaven blazed around him.",
+      "dynamic": "As he was traveling along and approaching Damascus, a brilliant light from heaven suddenly flashed all around him.",
+      "exegetical_note": "Semitic-Lukan temporal frame Ἐν δὲ τῷ πορεύεσθαι, ἐγένετο (‘and as he was going, it came to pass’) slows the narrative right before sudden divine epiphany: ἐξαίφνης ... περιήστραψεν (‘suddenly flashed like lightning all around’, cf. Luke 2:9; Acts 22:6; 26:13). SR-GNT reads ἐξαίφνης τε ... ἐκ τοῦ οὐρανοῦ (ℵ A B C) vs. Byzantine καὶ ἐξαίφνης ... ἀπὸ τοῦ οὐρανοῦ (E H P 𝔐)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-fallen upon the ground, he-heard [a] voice saying to him, ‘Saul, Saul, why do-you-persecute me?’",
+      "literary": "Dropping to the ground, he heard a voice address him: ‘Saul, Saul, why are you persecuting me?’",
+      "dynamic": "He collapsed to the ground and heard a voice calling out to him, ‘Saul, Saul, why are you persecuting me?’",
+      "exegetical_note": "The heavenly voice addresses him by his doubled Semitic name Σαούλ, Σαούλ (Aramaic/Hebrew Shaʾul, distinct from Luke’s Greek narrative spelling Σαῦλος—echoing doubled divine callings in Gen 22:11; Exod 3:4; 1 Sam 3:10; Luke 10:41; 22:31; explicitly noted as ‘in the Hebrew language’ in 26:14). Christ’s startling question ‘why do you persecute me?’ reveals profound union between the risen Lord and his suffering church (cf. Matt 25:40, 45)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he-said, ‘Who are you, Lord?’ And he [said], ‘I am Jesus, whom you are-persecuting;",
+      "literary": "‘Who are you, Lord?’ Saul asked. And the answer came, ‘I am Jesus, the one you are persecuting.",
+      "dynamic": "‘Who are you, Lord?’ Saul asked. And the voice answered, ‘I am Jesus, the very one you are persecuting!",
+      "exegetical_note": "Locked Κύριος (‘Lord’, starting as awestruck address to the heavenly voice and instantly revealed as the risen Lord Jesus). Emphatic pronouns Ἐγώ (‘I’) and σύ (‘you’) stand in electric confrontation. Major textual-history note: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C) in reading elliptical Ὁ δέ (‘And he [said]’), while Byzantine 𝔐 expands to Ὁ δὲ κύριος εἶπεν (‘And the Lord said’). Crucially, the full Textus Receptus/KJV expansion across vv. 5–6 (‘It is hard for you to kick against the goads; and trembling and astonished he said, Lord, what do you want me to do?’) is absent from the early Alexandrian witnesses (𝔓⁴⁵, 𝔓⁷⁴, ℵ, A, B, C) and the Byzantine Majority Text (𝔐); Erasmus retro-translated that combined block into Greek from the Latin Vulgate (imported from Acts 26:14 and 22:10), though two later Greek witnesses—Codex Laudianus (E, 6th c.) and minuscule 431 (12th c.)—do preserve ‘it is hard for you to kick against the goads’ in Greek at the end of v. 4 alongside Old Latin and Peshitta witnesses."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but rise-up and enter into the city, and it-will-be-spoken to you what it-is-necessary [for] you to-do.’",
+      "literary": "Rise instead and enter the city; there you will be told what you must do.’",
+      "dynamic": "Now get up and go into the city, and there you will be told what you must do.’",
+      "exegetical_note": "Locked δεῖ (‘it is necessary / must’) signals God’s sovereign, unalterable plan redirecting Saul’s entire life (recurring in v. 16). SR-GNT reads compound indirect interrogative ὅ τί (ℵ A B C) vs. Byzantine simple τί (E 𝔐)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the men traveling-with him had-stood speechless, hearing indeed the voice, yet beholding no-one.",
+      "literary": "The men who were traveling with him stood speechless, hearing the voice yet seeing no one.",
+      "dynamic": "The men traveling with Saul stood frozen and speechless; they heard the sound of the voice, yet they saw no one.",
+      "exegetical_note": "Pluperfect εἱστήκεισαν conveys stunned, fixed posture alongside NT hapax ἐνεοί (‘speechless / struck dumb’). Hearing τῆς φωνῆς (genitive, denoting acoustic sound) while seeing no one harmonizes naturally with Acts 22:9 (where accusative τὴν φωνὴν οὐκ ἤκουσαν denotes not comprehending the distinct spoken words)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Saul was-raised from the ground; and [though] his eyes had-been-opened, he-was-seeing nothing. And leading him by-the-hand, they-brought [him] into Damascus.",
+      "literary": "Saul rose from the ground, and though his eyes were open, he could see nothing. So they led him by the hand and brought him into Damascus.",
+      "dynamic": "Saul got up off the ground, and even with his eyes wide open he could not see a thing. So his companions took him by the hand and led him into Damascus.",
+      "exegetical_note": "Passive Ἠγέρθη (locked ἐγείρω) and the striking irony of the proud inquisitor led helplessly by the hand (Χειραγωγοῦντες) dramatize his utter humbling before the risen Christ. Textual variant: SR-GNT follows 𝔓⁷⁴ ℵ A B in reading neuter οὐδέν (‘nothing’), whereas Byzantine 𝔐 (with C² E) reads masculine οὐδένα (‘no one’) and adds article ὁ before Σαῦλος."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-09-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he-was three days not seeing, and he neither ate nor drank.",
+      "literary": "For three days he was without sight, and he neither ate nor drank.",
+      "dynamic": "For three full days he remained blind and neither ate nor drank anything.",
+      "exegetical_note": "Three days of darkness and complete fasting mark a profound penitential death-and-rebirth transition (evoking Jonah’s three days and Jesus’s three days in the tomb) as the persecutor’s entire theological worldview is dismantled in prayer (cf. v. 11)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there-was [a] certain disciple in Damascus, Ananias by name, and the Lord said to him in [a] vision, ‘Ananias.’ And he said, ‘Behold, I [am here], Lord.’",
+      "literary": "Now there was a disciple in Damascus named Ananias. The Lord called to him in a vision, ‘Ananias.’ And he answered, ‘Here I am, Lord.’",
+      "dynamic": "Now there was a disciple in Damascus named Ananias. The Lord spoke to him in a vision: ‘Ananias!’ ‘Yes, Lord, I am here,’ he replied.",
+      "exegetical_note": "Locked μαθητής (‘disciple’), Κύριος (‘Lord’—the risen Jesus, explicitly identified in v. 17), and ἰδού (Ἰδοὺ ἐγώ, ‘Behold, I [am here]’, translating the classical Hebrew prophetic response הִנֵּנִי hinnēnî of Abraham, Moses, Samuel, and Isaiah: Gen 22:1; Exod 3:4; 1 Sam 3:4; Isa 6:8). SR-GNT prints rough-breathing Ἁνανίας and word order ἐν ὁράματι ὁ Κύριος vs. Byzantine Ἀνανίας and ὁ κύριος ἐν ὁράματι."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the Lord [said] to him, ‘Having-risen-up, go to the street called Straight, and seek in [the] house of Judas [a] Tarsian, Saul by name; for behold, he-is-praying,",
+      "literary": "And the Lord told him, ‘Get up and go to the street called Straight, and at the house of Judas look for a man from Tarsus named Saul. For behold, he is praying,",
+      "dynamic": "The Lord instructed him, ‘Get up and go over to Straight Street, and ask at the house of Judas for a man from Tarsus named Saul. Right now he is praying,",
+      "exegetical_note": "‘The street called Straight’ (τὴν ῥύμην τὴν καλουμένην Εὐθεῖαν, Latin Via Recta) was Damascus’s grand colonnaded east-west thoroughfare (still traceable today as Darb al-Mustaqim); note adjectival Εὐθεῖαν (G2117, ‘Straight’) is distinct from temporal adverb εὐθύς (‘immediately’, G2112). First explicit identification of Saul’s native city: Tarsus, renowned Cilician university center. Locked Κύριος and ἰδού."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he-saw [a] man in [a] vision, Ananias by name, having-entered and having-laid hands on him, so-that he-might-see-again.’",
+      "literary": "and in a vision he has seen a man named Ananias come in and lay his hands on him so that he might regain his sight.’",
+      "dynamic": "and in a vision he has seen a man named Ananias come in and place his hands on him to restore his sight.’",
+      "exegetical_note": "Paired reciprocal visions (Ananias and Saul here, anticipating Peter and Cornelius in ch. 10) underscore divine initiative at every major turning point in Acts. SR-GNT reads word order ἄνδρα ἐν ὁράματι Ἁνανίαν ὀνόματι and plural χεῖρας (ℵ A C E) vs. Byzantine ἐν ὁράματι ἄνδρα ὀνόματι Ἀνανίαν and singular χεῖρα (𝔐; Codex Vaticanus B omits ἐν ὁράματι)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Ananias answered, ‘Lord, I-heard from many concerning this man, how-many evil-things he-did to your saints in Jerusalem;",
+      "literary": "Yet Ananias answered, ‘Lord, I have heard from many about this man, how much harm he has done to your saints in Jerusalem.",
+      "dynamic": "‘Lord,’ Ananias protested, ‘I have heard reports from so many people about this man and all the terrible harm he has done to your holy people in Jerusalem!",
+      "exegetical_note": "τοῖς ἁγίοις σου (‘your saints / holy ones’) marks the FIRST occurrence in Acts of οἱ ἅγιοι as a designation for followers of Jesus (echoed in vv. 32, 41 and throughout Paul’s letters), applying Israel’s covenant title (Exod 19:6; Dan 7:18) directly to the Messiah’s people. Locked Κύριος. SR-GNT reads aorist ἤκουσα and word order τοῖς ἁγίοις σου ἐποίησεν (ℵ A B C) vs. Byzantine perfect ἀκήκοα and ἐποίησεν τοῖς ἁγίοις σου (E 𝔐)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and here he-has authority from the chief-priests to-bind all those calling-upon your name.’",
+      "literary": "And here he has authority from the chief priests to bind all who call upon your name.’",
+      "dynamic": "And now he has arrived here with authority from the leading priests to arrest everyone who calls on your name!’",
+      "exegetical_note": "Locked ἐξουσία (‘authority’) and plural ἀρχιερεῖς (‘chief priests / leading priests’). Describing believers as ‘all who call upon your name’ (πάντας τοὺς ἐπικαλουμένους τὸ ὄνομά σου) transfers Joel 2:32’s worship of YHWH directly to Jesus (cf. 2:21; 7:59; 1 Cor 1:2)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the Lord said to him, ‘Go, because this-one is to me [a] vessel of choice, to-bear my name before both the Gentiles [nations] and kings and sons of Israel;",
+      "literary": "Yet the Lord told him, ‘Go, for this man is a chosen vessel of mine, appointed to bear my name before Gentiles, kings, and the sons of Israel.",
+      "dynamic": "Yet the Lord told him, ‘Go! I have selected this man as my special envoy to bring my name before Gentiles, kings, and the people of Israel.",
+      "exegetical_note": "σκεῦος ἐκλογῆς (Semitic genitive of quality, literally ‘vessel of election/choice’) sketches the exact table of contents for the remainder of Acts: Gentiles (ch. 13–28), kings and governors (Agrippa, Felix, Festus, Caesar, ch. 24–28), and Israel (synagogues in every city). Locked Κύριος (‘Lord’) and ἔθνος (‘Gentiles / nations’). SR-GNT reads articular τῶν ἐθνῶν τε καὶ βασιλέων (ℵ A B C) vs. Byzantine anarthrous ἐθνῶν καὶ βασιλέων (𝔐)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for I will-show to him how-many-things it-is-necessary [for] him to-suffer on-behalf-of my name.’",
+      "literary": "For I will reveal to him all that he must endure for my name.’",
+      "dynamic": "And I myself will show him how much he must suffer for my name.’",
+      "exegetical_note": "Emphatic ἐγώ (‘I myself’) paired with locked δεῖ (‘it is necessary / must’) announces the cruciform paradox of Paul’s apostleship: the persecutor who inflicted suffering on Christ’s name will himself bear suffering for that very name (2 Cor 11:23–28; Acts 14:22; 21:13)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So Ananias departed and entered into the house, and having-laid [his] hands upon him he-said, ‘Saul, brother, the Lord has-sent me—Jesus, the-one who appeared to you on the road by-which you-were-coming—so-that you-may-see-again and be-filled of [the] Holy Spirit.’",
+      "literary": "So Ananias departed and entered the house. Laying his hands on him, he said, ‘Brother Saul, the Lord Jesus, who appeared to you on the road by which you came, has sent me so that you may regain your sight and be filled with the Holy Spirit.’",
+      "dynamic": "So Ananias went and entered the house. Placing his hands on Saul, he said, ‘Brother Saul, the Lord Jesus—who appeared to you on the road as you were coming here—has sent me so that you may see again and be filled with the Holy Spirit.’",
+      "exegetical_note": "Ananias’s first words—Σαοὺλ ἀδελφέ (‘Brother Saul’, singular locked ‘brother’)—embody breathtaking Christian forgiveness and fellowship. Perfect ἀπέσταλκεν (‘has sent [with present commission]’) and locked terms Κύριος (‘Lord’), ὁδός (‘road’, physical highway here), and Πνεῦμα Ἅγιον (‘Holy Spirit’) converge. Textual variant: SR-GNT retains explicit Ἰησοῦς (𝔓⁷⁴ ℵ A B C E), clarifying beyond doubt that ‘the Lord’ of vv. 10–15 is Jesus himself; Byzantine 𝔐 omits Ἰησοῦς."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately there-fell-away from his eyes as-it-were scales, and he-saw-again; and having-risen-up, he-was-baptized,",
+      "literary": "And immediately something like scales fell from his eyes, and he regained his sight. Then he rose and was baptized,",
+      "dynamic": "Instantly something like scales dropped from Saul’s eyes, and his sight returned. He got up right away and was baptized,",
+      "exegetical_note": "Locked εὐθέως (‘immediately / at once’). Medical simile ὡς λεπίδες (‘like scales / flakes’, NT hapax, cf. Tob 11:13) vividly describes the removal of physical—and symbolic spiritual—blindness. SR-GNT reads first-aorist ἀπέπεσαν and ὡς (ℵ A B C) vs. Byzantine second-aorist ἀπέπεσον and ὡσεί (𝔐)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-taken food, he-was-strengthened. Now he-was with the disciples in Damascus some days.",
+      "literary": "and after taking food, he regained his strength. For several days he stayed with the disciples in Damascus.",
+      "dynamic": "and after eating some food, he got his strength back. Saul stayed with the disciples in Damascus for several days.",
+      "exegetical_note": "Locked μαθητής (‘disciple’). Breaking his three-day fast (v. 9) seals Saul’s restoration into table fellowship with the Damascus believers. SR-GNT reads passive ἐνισχύθη (‘was strengthened’, 𝔓⁷⁴ ℵ B C) and omits ὁ Σαῦλος (ℵ A B C) vs. Byzantine active intransitive ἐνίσχυσεν and explicit subject ὁ Σαῦλος (𝔐)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately in the synagogues he-was-proclaiming [heralding] Jesus, that this-one is the Son of God.",
+      "literary": "And immediately in the synagogues he began to proclaim Jesus, declaring, ‘He is the Son of God.’",
+      "dynamic": "Right away he began proclaiming Jesus in the synagogues, declaring that Jesus is the Son of God.",
+      "exegetical_note": "Landmark Christological verse: ὁ Υἱὸς τοῦ Θεοῦ (‘the Son of God’, locked across all tiers) is the SOLE occurrence of this title in Acts within the earliest Greek manuscripts (since 8:37 is absent from both SR-GNT and 𝔐), linking royal messianic sonship (Ps 2:7, cf. 13:33) with Jesus’s unique divine identity. Locked εὐθέως (‘immediately’), συναγωγή (‘synagogue’), and κηρύσσω (imperfect ἐκήρυσσεν, ‘kept proclaiming’). Important variant: SR-GNT follows 𝔓⁷⁴ ℵ A B C E in reading τὸν Ἰησοῦν (‘Jesus’), whereas Byzantine 𝔐 substitutes τὸν χριστόν (‘the Christ’) by assimilation to v. 22."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all those hearing were-astonished and were-saying, ‘Is not this-one the-one who laid-waste in Jerusalem those calling-upon this name, and had-come here for this, so-that having-been-bound he-might-lead them before the chief-priests?’",
+      "literary": "All who heard him were astounded and asked, ‘Is not this the man who wreaked havoc in Jerusalem among those who call upon this name? And did he not come here for this very purpose, to bring them bound before the chief priests?’",
+      "dynamic": "Everyone who heard him was stunned and kept asking, ‘Wait—isn’t this the man who tried to destroy everyone in Jerusalem who calls on this name? Didn’t he come here for the sole purpose of arresting them and dragging them in chains before the leading priests?’",
+      "exegetical_note": "ὁ πορθήσας (‘who laid waste / ravaged’, used classically of sacking a city) is the exact verb Paul himself later uses in Gal 1:13, 23 to describe his former persecution! Locked plural ἀρχιερεῖς (‘chief priests / leading priests’). SR-GNT reads pluperfect ἐληλύθει (ℵ A B C) vs. Byzantine perfect ἐλήλυθεν (E 𝔐)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-09-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Saul was-being-empowered all-the-more and was-confounding [the] Jews dwelling in Damascus, proving that this-one is the Christ.",
+      "literary": "Yet Saul grew even stronger in power and confounded the Jews who lived in Damascus by proving that Jesus is the Christ.",
+      "dynamic": "Yet Saul grew more and more powerful in his message and left the Jews living in Damascus with no answer, conclusively proving from Scripture that Jesus is the Messiah.",
+      "exegetical_note": "συμβιβάζων (literally ‘bringing/knitting together’) describes reasoned Scriptural demonstration aligning Israel’s prophetic promises with Jesus’s death and resurrection to prove οὗτός ἐστιν ὁ Χριστός (‘this one is the Christ / the Messiah’, locked articular royal title). SR-GNT reads double-nu imperfect συνέχυννεν and anarthrous Ἰουδαίους (ℵ B* C) vs. Byzantine συνέχυνεν and articular τοὺς Ἰουδαίους (𝔐)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now as considerable days were-being-fulfilled, the Jews took-counsel-together to-do-away-with him;",
+      "literary": "After many days had passed, the Jews plotted together to kill him,",
+      "dynamic": "After a considerable time had passed, some of the Jewish opponents conspired to kill him,",
+      "exegetical_note": "Locked πληρόω (imperfect ἐπληροῦντο, ‘were being completed’). Luke’s broad chronological phrase ἡμέραι ἱκαναί (‘many / considerable days’) easily accommodates the period in Arabia and return to Damascus that Paul mentions in Gal 1:17–18 (‘three years’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but their plot became-known to Saul. And they-were even watching the gates both day and night so-that they-might-do-away-with him.",
+      "literary": "yet their plot became known to Saul. They were watching the city gates day and night in order to kill him,",
+      "dynamic": "yet Saul found out about their conspiracy. They were even guarding the city gates around the clock, waiting for a chance to murder him.",
+      "exegetical_note": "Parallel to Paul’s own vivid recollection in 2 Cor 11:32–33, where the ethnarch under Nabataean King Aretas IV guarded the city gates of Damascus. SR-GNT reads middle Παρετηροῦντο δὲ καί (ℵ A B C) vs. Byzantine active Παρετήρουν τε (𝔐)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-09-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But his disciples, having-taken [him] by night through the wall, let him down, lowering [him] in [a] large-basket.",
+      "literary": "but his disciples took him by night and lowered him through an opening in the wall, letting him down in a large basket.",
+      "dynamic": "So during the night his own disciples took him to an opening in the city wall and lowered him down in a large woven basket.",
+      "exegetical_note": "Locked μαθητής (‘disciple’). Intriguing textual variant: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁷⁴ ℵ A B C) in reading οἱ μαθηταὶ αὐτοῦ (‘his disciples’—referring to Damascus converts won by Saul’s preaching, v. 20!), whereas Byzantine 𝔐 shifts αὐτοῦ to accusative αὐτόν (‘the disciples took him’), likely because copyists felt uneasy calling believers ‘Saul’s disciples’. σπυρίς denotes a large hamper or rope-mesh provision basket (cf. Mark 8:8; Paul uses σαργάνη in 2 Cor 11:33), lowered from a house built into the city rampart (like Rahab in Josh 2:15)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ACT-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-arrived in Jerusalem, he-was-attempting to-join-himself to the disciples; and all were-fearing him, not believing that he-is [a] disciple.",
+      "literary": "When he arrived in Jerusalem, he tried to join the disciples, yet they were all afraid of him, not believing that he was really a disciple.",
+      "dynamic": "When Saul reached Jerusalem, he tried to join the community of disciples there, yet all of them were terrified of him, refusing to believe he had truly become a follower of Jesus.",
+      "exegetical_note": "Locked μαθητής (‘disciple’) and πιστεύω (‘believe’). Three ongoing imperfects (ἐπείραζεν, ἐφοβοῦντο) plus present indicative ἐστίν in indirect speech highlight the Jerusalem believers’ understandable dread—suspecting a spy or trap by the man who had ravaged their homes (8:3). SR-GNT reads active ἐπείραζεν, εἰς Ἰερουσαλήμ, and omits ὁ Σαῦλος (ℵ A B C) vs. Byzantine middle ἐπειρᾶτο, ἐν Ἱερουσαλήμ, and explicit ὁ Σαῦλος (𝔐)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ACT-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Barnabas, having-taken-hold-of him, led [him] to the apostles and recounted to them how on the road he-saw the Lord, and that he-spoke to him, and how in Damascus he-spoke-boldly in the name of Jesus.",
+      "literary": "Yet Barnabas took hold of him, brought him to the apostles, and described to them how on the road Saul had seen the Lord, who had spoken to him, and how in Damascus he had spoken boldly in the name of Jesus.",
+      "dynamic": "Then Barnabas stepped in, took Saul under his wing, and brought him to the apostles. He told them how Saul had seen the Lord on the road, how the Lord had spoken to him, and how fearlessly Saul had preached in Jesus’s name in Damascus.",
+      "exegetical_note": "True to his apostolic nickname ‘Son of Encouragement’ (4:36), Barnabas courageously vouches for Saul before the apostles (in Gal 1:18–19 Paul specifies Cephas and James the Lord’s brother). Stacks four locked glossary terms: ἀπόστολος (‘apostle’), ὁδός (‘road’), Κύριος (‘Lord’), and παρρησιάζομαι (‘speak boldly / speak fearlessly’—its inaugural occurrence in Acts!). SR-GNT reads anarthrous Ἰησοῦ (ℵ A B C) vs. Byzantine τοῦ Ἰησοῦ (𝔐)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ACT-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he-was with them, going-in and going-out in Jerusalem, speaking-boldly in the name of the Lord;",
+      "literary": "So Saul remained with them, moving freely in and out of Jerusalem and speaking boldly in the name of the Lord.",
+      "dynamic": "So Saul stayed with them, moving about freely throughout Jerusalem and speaking fearlessly in the name of the Lord.",
+      "exegetical_note": "‘Going in and going out’ (εἰσπορευόμενος καὶ ἐκπορευόμενος) is an OT Semitic idiom expressing unrestricted public fellowship and leadership (cf. Deut 31:2; Acts 1:21). Locked παρρησιάζομαι (‘speak boldly’) and Κύριος (‘Lord’). SR-GNT retains καὶ ἐκπορευόμενος and concise τοῦ Κυρίου (𝔓⁷⁴ ℵ A B C) vs. Byzantine omitting καὶ ἐκπορευόμενος and expanding to τοῦ κυρίου Ἰησοῦ (𝔐)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "ACT-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he-was-speaking and disputing with the Hellenists; but they were-attempting to-do-away-with him.",
+      "literary": "He spoke and debated with the Hellenists, yet they were trying to kill him.",
+      "dynamic": "He talked and debated vigorously with the Greek-speaking Jews, who responded by trying to kill him.",
+      "exegetical_note": "Striking dramatic reversal: Saul now debates the very Greek-speaking Diaspora Jews (Ἑλληνισταί, same verb συνεζήτει as 6:9!) against whom Stephen had debated—and faces the exact same lethal hostility! (Cf. Saul’s temple vision commanding his swift departure in Acts 22:17–21.) SR-GNT word order ἀνελεῖν αὐτόν vs. Byzantine αὐτὸν ἀνελεῖν."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "ACT-09-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the brothers, having-learned-[of-it], brought him down to Caesarea and sent him off to Tarsus.",
+      "literary": "When the brothers and sisters learned of this, they escorted him down to Caesarea and sent him off to Tarsus.",
+      "dynamic": "When the brothers and sisters found out about this plot, they escorted him down to the port of Caesarea and sent him away to Tarsus.",
+      "exegetical_note": "Locked congregational plural ἀδελφοί (‘brothers’ in OAV; inclusive ‘brothers and sisters’ in OLV/ODV). Descending from Jerusalem to coastal Caesarea Maritima, Saul sails home to Tarsus in Cilicia (cf. Gal 1:21), where he ministers until Barnabas retrieves him for Antioch in 11:25."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "ACT-09-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So then the assembly [church] throughout all Judea and Galilee and Samaria was-having peace, being-built-up and walking in the fear of the Lord, and in the encouragement [consolation] of the Holy Spirit it-was-being-multiplied.",
+      "literary": "So the church throughout all Judea, Galilee, and Samaria enjoyed peace and was built up; walking in the fear of the Lord and in the comfort of the Holy Spirit, it continued to multiply.",
+      "dynamic": "Meanwhile, the church throughout all Judea, Galilee, and Samaria entered a season of peace and was strengthened. Living in deep reverence for the Lord and buoyed by the encouragement of the Holy Spirit, it kept growing in numbers.",
+      "exegetical_note": "Major ecclesiological progress summary and textual variant: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁷⁴ ℵ A B C) in reading SINGULAR Ἡ ... ἐκκλησία (‘the church’—the unified singular people of God across all three historic regions, including the sole explicit Acts mention of Galilean believers!), with singular verbs εἶχεν ... ἐπληθύνετο; Byzantine 𝔐 (E H L P) pluralizes to Αἱ ... ἐκκλησίαι ... εἶχον ... ἐπληθύνοντο (‘the churches’). Packs four locked glossary terms: ἐκκλησία (‘assembly / church’), Κύριος (‘Lord’), παράκλησις (‘encouragement / comfort’), and Ἅγιον Πνεῦμα (‘Holy Spirit’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "ACT-09-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it-came-to-be [that] Peter, passing-through all [places], came-down also to the saints dwelling-in Lydda.",
+      "literary": "Now as Peter traveled here and there among them all, he came down also to the saints who lived at Lydda.",
+      "dynamic": "Now as Peter traveled around visiting all the believers, he went down to visit God’s holy people living in Lydda.",
+      "exegetical_note": "The spotlight returns to Peter for the crucial coastal tour (Lydda → Joppa → Caesarea) leading to the Gentile breakthrough of ch. 10. διὰ πάντων (‘through all [places/believers]’) can be neuter or masculine; τοὺς ἁγίους (‘the saints / holy ones’) echoes v. 13. Lydda (OT Lod) sat about twenty-five miles northwest of Jerusalem on the road to Joppa. SR-GNT retains indeclinable Λύδδα (ℵ A B) vs. Byzantine declined Λύδδαν (C 𝔐)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "ACT-09-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he-found there [a] certain man, Aeneas by name, lying-down upon [a] mat for eight years, who was paralyzed.",
+      "literary": "There he found a man named Aeneas, who had been bedridden for eight years because he was paralyzed.",
+      "dynamic": "There he met a man named Aeneas, who was paralyzed and had been confined to his sleeping mat for eight years.",
+      "exegetical_note": "Luke’s clinical precision notes the eight-year duration (ἐξ ἐτῶν ὀκτώ) and uses the humble Koine word κράβαττος (‘pallet / sleeping mat’, cf. Mark 2:4–12; Acts 5:15). SR-GNT reads ὀνόματι Αἰνέαν and genitive κραβάττου (ℵ A B C) vs. Byzantine Αἰνέαν ὀνόματι and dative κραββάτῳ (𝔐)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "ACT-09-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Peter said to him, ‘Aeneas, Jesus Christ heals you! Rise-up and spread [your bed] for-yourself.’ And immediately he-rose-up.",
+      "literary": "And Peter said to him, ‘Aeneas, Jesus Christ heals you! Get up and make your bed.’ And immediately he rose up.",
+      "dynamic": "Peter said to him, ‘Aeneas, Jesus Christ is making you well right now! Stand up and roll up your mat.’ Instantly Aeneas stood up.",
+      "exegetical_note": "Present indicative ἰᾶται (locked ἰάομαι, ‘heals / makes well’) emphasizes that the risen Jesus Christ (locked Χριστός) is actively healing in the very moment Peter speaks—not Peter by his own power! στρῶσον σεαυτῷ literally means ‘spread/arrange [your bedding] for yourself’, a tangible sign of restored mobility (echoing Luke 5:24–25). Locked εὐθέως (‘immediately’). SR-GNT reads anarthrous Ἰησοῦς Χριστός (𝔓⁷⁴ ℵ B C) vs. Byzantine articular Ἰησοῦς ὁ χριστός (A 𝔐)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "ACT-09-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all those dwelling-in Lydda and Sharon saw him, who turned to the Lord.",
+      "literary": "And all the residents of Lydda and Sharon saw him, and they turned to the Lord.",
+      "dynamic": "Everyone living in Lydda and across the Plain of Sharon saw him walking about, and they turned to the Lord.",
+      "exegetical_note": "Articular τὸν Σαρῶνα designates the fertile coastal Plain of Sharon stretching north from Lydda and Joppa toward Mount Carmel. Locked Κύριος (‘Lord’); ἐπέστρεψαν (‘turned’) reflects covenantal conversion (Heb. שׁוּב, cf. 11:21; 14:15). SR-GNT reads first-aorist εἶδαν, Λύδδα, and τὸν Σαρῶνα (ℵ A B) vs. Byzantine εἶδον, Λύδδαν, and τὸν Ἀσσάρωνα (𝔐)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now in Joppa there-was [a] certain female-disciple, Tabitha by name, who being-translated is-called Dorcas; this-woman was full of good works and acts-of-charity which she-was-doing.",
+      "literary": "Now in Joppa there was a disciple named Tabitha (which translated means Dorcas). She was full of good works and acts of charity that she continually performed.",
+      "dynamic": "Now in the port city of Joppa there lived a woman disciple named Tabitha—whose name in Greek is Dorcas, meaning ‘Gazelle.’ She was always overflowing with good deeds and generous care for the poor.",
+      "exegetical_note": "μαθήτρια (‘female disciple’) is a celebrated NT hapax legomenon—the sole explicitly feminine counterpart to μαθητής in the New Testament—honoring Tabitha as a beloved pillar of the Joppa congregation. Both Aramaic Tabitha (טַבִיתָא) and Greek Dorcas (Δορκάς) mean ‘Gazelle’. Imperfect ἐποίει captures her lifelong habit of practical mercy (ἐλεημοσυνῶν, anticipating Cornelius’s charity in 10:2, 4). SR-GNT reads Ταβιθά and ἔργων ἀγαθῶν (ℵ A B C) vs. Byzantine Ταβηθά and ἀγαθῶν ἔργων (𝔐)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it-came-to-be in those days [that] she, having-grown-sick, died; and having-washed her, they-laid [her] in [an] upper-room.",
+      "literary": "In those days she fell ill and died; and after washing her body, they laid her in an upper room.",
+      "dynamic": "Around that time she fell sick and died. After washing her body for burial, they laid her in an upstairs room.",
+      "exegetical_note": "Washing the body before burial followed standard Jewish funerary piety (m. Šabb. 23:5); placing her in an upper room (ὑπερῷον) rather than burying her immediately echoes the Shunammite woman laying her dead son in Elisha’s upper chamber (2 Kgs 4:21; cf. 1 Kgs 17:19) and hints at hopeful expectation when they send for Peter."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Lydda being near to Joppa, the disciples, having-heard that Peter is in it, sent-forth two men to him appealing, ‘Do not delay to-come-across unto us.’",
+      "literary": "Since Lydda was near Joppa, the disciples, hearing that Peter was there, sent two men to him, urging, ‘Do not delay in coming to us.’",
+      "dynamic": "Since Lydda was only a short distance from Joppa, the disciples heard that Peter was there and sent two men to plead with him: ‘Please come over to us without delay!’",
+      "exegetical_note": "Joppa (modern Jaffa) lay about twelve miles northwest of Lydda—a brisk three-hour walk. Locked μαθητής (‘disciple’) and παρακαλέω (‘appeal / urge / plead’). Notable textual variant: SR-GNT follows 𝔓⁷⁴ ℵ A B C in retaining δύο ἄνδρας (‘two men’) and vivid direct speech (‘Do not delay to come to us’, Μὴ ὀκνήσῃς ... ἕως ἡμῶν), whereas Byzantine 𝔐 omits δύο ἄνδρας and converts the request to indirect infinitive speech (μὴ ὀκνῆσαι ... ἕως αὐτῶν, ‘not to delay coming to them’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So having-risen-up, Peter went-with them; whom, having-arrived, they-brought-up into the upper-room, and all the widows stood-beside him weeping and showing tunics and outer-garments, as-many-as Dorcas was-making [while] being with them.",
+      "literary": "So Peter rose and went with them. When he arrived, they led him up to the upper room. All the widows stood beside him weeping, showing the tunics and cloaks that Dorcas had made while she was with them.",
+      "dynamic": "Peter got up at once and went with them. As soon as he arrived, they took him up to the upstairs room. All the widows stood around him in tears, holding up the tunics and cloaks that Dorcas had sewn for them while she was still with them.",
+      "exegetical_note": "Middle participle ἐπιδεικνύμεναι (‘displaying for themselves / pointing to what they wore’) suggests the grateful widows were either wearing or holding up the very garments Tabitha had sewn for the poor—a deeply moving portrait of tangible solidarity in the early church."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Peter, having-put all outside and having-placed [his] knees, prayed; and having-turned toward the body he-said, ‘Tabitha, rise-up!’ And she opened her eyes, and having-seen Peter, she-sat-up.",
+      "literary": "Yet Peter put them all outside, knelt down, and prayed. Then, turning toward the body, he said, ‘Tabitha, arise!’ She opened her eyes, and seeing Peter, she sat up.",
+      "dynamic": "Peter sent everyone out of the room, then knelt down and prayed. Turning to the body, he said, ‘Tabitha, get up!’ She opened her eyes, saw Peter, and sat right up.",
+      "exegetical_note": "Closely parallels both Elijah/Elisha (1 Kgs 17:19–22; 2 Kgs 4:33) and Jesus raising Jairus’s daughter (Mark 5:40–42; Luke 8:54–55)—remarkably, Peter’s Aramaic-Greek command Ταβιθά, ἀνάστηθι (‘Tabitha, rise!’) differs by only a single consonant from Jesus’s Ταλιθὰ κούμ (‘Little girl, rise!’ in Mark 5:41), yet unlike Jesus (who spoke with inherent authority), Peter first kneels and prays! Locked ἐκβάλλω (‘put outside’ in non-violent room-clearing context). SR-GNT includes καί before θείς (ℵ A B C, omitted by 𝔐)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-given [her a] hand, he-raised her up; and having-called the saints and the widows, he-presented her living.",
+      "literary": "He gave her his hand and helped her stand; then, calling the saints and the widows, he presented her alive.",
+      "dynamic": "He took her by the hand and helped her to her feet. Then he called the believers and the widows back in and presented her to them alive!",
+      "exegetical_note": "παρέστησεν αὐτὴν ζῶσαν (‘presented her alive’) echoes Jesus presenting himself alive after the resurrection (1:3) and Elijah/Elisha presenting restored sons alive to their mothers (1 Kgs 17:23; 2 Kgs 4:36; Luke 7:15)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it-became known throughout all Joppa, and many believed on the Lord.",
+      "literary": "This became known throughout all Joppa, and many believed in the Lord.",
+      "dynamic": "Word of this spread all across Joppa, and many people put their trust in the Lord.",
+      "exegetical_note": "Locked πιστεύω (‘believe / put one’s trust in’) and Κύριος (‘Lord’). SR-GNT reads anarthrous Ἰόππης and word order ἐπίστευσαν πολλοί (ℵ A B C) vs. Byzantine τῆς Ἰόππης and πολλοὶ ἐπίστευσαν (𝔐)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "ACT-09-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it-came-to-be [that he] remained considerable days in Joppa with [a] certain Simon, [a] tanner.",
+      "literary": "And Peter stayed in Joppa for many days with a certain Simon, a tanner.",
+      "dynamic": "Peter stayed on in Joppa for quite some time at the home of a tanner named Simon.",
+      "exegetical_note": "Deft Lukan foreshadowing for chapter 10: tanners (βυρσεύς) worked continually with animal carcasses and pungent hides, placing them in a state of frequent Levitical uncleanness and social stigma (m. Ketub. 7:10; m. B. Bat. 2:9). Peter’s willingness to lodge with a tanner by the sea in Joppa (the very port from which reluctant Jonah had fled his mission to Gentiles!) signals that God is already softening Peter’s purity boundaries. SR-GNT omits explicit pronoun αὐτόν before ἐν Ἰόππῃ (ℵ A B C) vs. Byzantine μεῖναι αὐτόν (𝔐)."
+    }
+  ]
+}

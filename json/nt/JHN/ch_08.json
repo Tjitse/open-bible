@@ -1,0 +1,636 @@
+{
+  "book_code": "JHN",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "JHN-8-P1",
+      "title": "[[The Woman Caught in Adultery]]",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "JHN-8-P2",
+      "title": "The Light of the World and the Witness of the Father",
+      "start_verse": 12,
+      "end_verse": 20
+    },
+    {
+      "id": "JHN-8-P3",
+      "title": "From Above and From Below: Lifting Up the Son of Man",
+      "start_verse": 21,
+      "end_verse": 30
+    },
+    {
+      "id": "JHN-8-P4",
+      "title": "The Truth That Sets Free: Slave and Son in the Household",
+      "start_verse": 31,
+      "end_verse": 38
+    },
+    {
+      "id": "JHN-8-P5",
+      "title": "Children of Abraham and Children of the Father of Lies",
+      "start_verse": 39,
+      "end_verse": 47
+    },
+    {
+      "id": "JHN-8-P6",
+      "title": "Before Abraham Came Into Being, I Am",
+      "start_verse": 48,
+      "end_verse": 59
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[And Jesus went to the Mount of Olives.]]",
+      "literary": "[[Jesus, meanwhile, went out to the Mount of Olives.]]",
+      "dynamic": "[[Jesus, for his part, went to the Mount of Olives.]]",
+      "exegetical_note": "VAR-7.53-8.11: The Pericope Adulterae (7:53–8:11) is omitted by the earliest and weightiest Greek witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, L, N, T, W, X, Δ, Θ, Ψ, 070, 33, 1241; leaf-space proves omission in lacunose A and C), the earliest Syriac, Coptic, and Gothic versions, and all Greek patristic commentators through Cyril of Alexandria. It first enters Greek manuscripts in 5th-century Codex Bezae (D) and later Byzantine codices (divided into μ5, μ6, and μ7 text-types, often marked with obeli or asterisks), and floats to different locations in several families (after John 21:25 in f1; after Luke 21:38 in f13). Its vocabulary—including ‘Mount of Olives’ (τὸ ὄρος τῶν Ἐλαιῶν, 0× elsewhere in John; cf. Luke 21:37)—is markedly Lukan/Synoptic, though the episode preserves a venerable early Jesus tradition attested by Didymus, Ambrose, and Augustine. All three tiers are enclosed in double brackets [[...]] from the Byzantine text (RP PA.csv reads καὶ ὁ Ἰησοῦς vs. μ5/μ6/μ7 Ἰησοῦς δέ) so traditional verse numbering remains intact while the narrative of SR-GNT flows directly from 7:52 into 8:12."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Now at daybreak again Jesus came into the temple courts, and all the people were coming to him; and having sat-down, he was teaching them.]]",
+      "literary": "[[At daybreak he returned to the temple courts, and all the people gathered to him; taking his seat, he began teaching them.]]",
+      "dynamic": "[[At first light Jesus returned to the temple grounds, where all the people kept gathering around him. He sat down and began to teach them.]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Non-Johannine Lukan markers cluster densely in a single verse: ὄρθρου (‘at early dawn’, cf. Luke 24:1; Acts 5:21; 0× in SR-GNT John) and πᾶς ὁ λαός (‘all the people’, echoing Luke 21:38 verbatim!). Notice the shift from aorist ἦλθεν (‘came’; some μ-subtypes read παρεγένετο) to imperfects ἤρχετο (‘were coming continuously’) and ἐδίδασκεν (‘was teaching’), with aorist participle καθίσας marking the seated posture of an authoritative Jewish teacher."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Now the scribes and the Pharisees bring a woman having been caught in adultery, and having stood her in the midst,]]",
+      "literary": "[[Then the scribes and the Pharisees brought in a woman caught in adultery, and standing her in the center before everyone,]]",
+      "dynamic": "[[While he was teaching, the experts in the Law and the Pharisees brought in a woman who had been caught in adultery. They forced her to stand in the middle of the crowd]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Dramatic historical present Ἄγουσιν (‘bring’) introduces οἱ γραμματεῖς καὶ οἱ Φαρισαῖοι (‘the scribes and the Pharisees’—a Synoptic pairing occurring nowhere else in the Fourth Gospel). Perfect passive participle κατειλημμένην (from καταλαμβάνω, ‘seize/overtake’; cf. 1:5; 12:35) depicts her caught red-handed; μ5/μ6/μ7 vary between ἐπὶ μοιχείᾳ and ἐν μοιχείᾳ. Placing her ἐν τῷ μέσῳ (‘in the midst’) turns a public teaching circle into an impromptu courtroom."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[they said to him, ‘Teacher, this [woman] we found in [the very act] committing adultery.]]",
+      "literary": "[[and said to him, ‘Teacher, we caught this woman in the very act of committing adultery.]]",
+      "dynamic": "[[and said to Jesus, ‘Teacher, we caught this woman red-handed in the very act of adultery.]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). PA.csv DATA NOTE: Robinson-Pierpont’s PA.csv text drops the word αὐτοφώρῳ after ἐπ’ (reading ταύτην εὕρομεν ἐπ’ μοιχευομένην) due to subtype splits across μ5/μ6/μ7; standard Majority Greek completes the idiom as ἐπ’ αὐτοφώρῳ μοιχευομένην (‘caught in the very act [lit. upon the very theft] of committing adultery’, with several witnesses reading λέγουσιν αὐτῷ and αὕτη ἡ γυνὴ κατείληπται ἐπ’ αὐτοφώρῳ μοιχευομένη). Bracketed [the very act] in OAV transparently marks this restoration."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Now in our Law [Moses] commanded to stone such [women]; you therefore, what do you say?’]]",
+      "literary": "[[Now in our Law Moses commanded to stone such women. What, then, do you say?’]]",
+      "dynamic": "[[In our Law Moses commanded that a woman like this be stoned to death. So what is your verdict?’]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). PA.csv DATA NOTE: Robinson-Pierpont’s PA.csv text omits the subject Μωϋσῆς (‘Moses’) and the final Greek question mark (;) due to μ5/μ6/μ7 subtype variation (standard Majority Greek reads Ἐν δὲ τῷ νόμῳ ἡμῖν Μωϋσῆς ἐνετείλατο τὰς τοιαύτας λιθάζειν· σὺ οὖν τί λέγεις; — note ἡμῶν ‘our Law’ in PA.csv vs. dative ἡμῖν ‘commanded us’ in μ5/μ6/μ7). Bracketed [Moses] in OAV marks the restored subject transparently. Under Lev 20:10 and Deut 22:22–24 (with Deut 22:23–24 specifying stoning for a betrothed virgin), both the man and the woman were to be brought to judgment; the man’s conspicuous absence already exposes the accusers’ bad faith."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Now this they were saying testing him, so that they might have an accusation against him. But Jesus, having stooped down, with his finger was writing on the ground.]]",
+      "literary": "[[They said this to trap him, seeking grounds to bring a charge against him. Jesus, however, bent down and began tracing with his finger upon the earth.]]",
+      "dynamic": "[[They asked this as a trap, hoping to find grounds to accuse him. But Jesus simply bent down and started writing on the ground with his finger.]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Imperfect ἔλεγον with πειράζοντες (‘testing/trapping’) reveals a legal dilemma: endorsing execution risked clashing with Roman capital jurisdiction (cf. 18:31) and contradicting his reputation for mercy, while dismissing Torah invited a charge of antinomianism. Only here in the Gospels is Jesus depicted writing (τῷ δακτύλῳ ἔγραφεν εἰς τὴν γῆν, imperfect). Ancient readers noted resonance with Exod 31:18 (God’s finger inscribing the Law) and Jer 17:13 (names of the apostate written in the earth); late μ7/TR copies append an explanatory gloss μὴ προσποιούμενος (‘as though he did not hear’), absent from RP PA.csv and earlier witnesses."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Yet as they were persisting questioning him, having looked-up he said to them, ‘The sinless [one] among you—first a stone let him cast upon her.’]]",
+      "literary": "[[As they persisted in pressing him for an answer, he looked up and said to them, ‘Let whichever one of you is without sin cast the first stone at her.’]]",
+      "dynamic": "[[When they kept pressing him with the question, he looked up and answered them, ‘Whoever among you has no sin, let him be the first to hurl a stone at her.’]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Imperfect ἐπέμενον with present participle ἐπερωτῶντες captures their relentless badgering. NT hapax ἀναμάρτητος (‘without sin / blameless’) turns Deut 17:7—which required the eyewitnesses themselves to throw the first stone—into a devastating moral mirror without setting aside the Law. PA.csv reads ἀναβλέψας (‘having looked up’, μ5/μ7) vs. ἀνακύψας (‘having straightened up’) in other Byzantine witnesses."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[And again having stooped down, he was writing on the ground.]]",
+      "literary": "[[Then he bent down once more and resumed writing upon the earth.]]",
+      "dynamic": "[[Then he stooped down once again and went on writing on the ground.]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Jesus’ deliberate return to silence and writing (imperfect ἔγραφεν) refuses to dramatize the accusers’ shame, leaving their consciences room to act. A handful of late minuscules (such as U, 700, 1071) speculate by adding ἑνὸς ἑκάστου αὐτῶν τὰς ἁμαρτίας (‘the sins of each one of them’), an addition absent from RP PA.csv and the main Byzantine tradition."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[And they, having heard, [were going out] one by one, having begun from the older [ones] unto the last; and [Jesus alone] was left-behind, and the woman being in [the] midst.]]",
+      "literary": "[[Upon hearing this, they began slipping away one by one, starting with the eldest down to the last; and Jesus alone was left behind, with the woman still standing in the center.]]",
+      "dynamic": "[[When they heard his words, they slipped away one after another, starting with the oldest down to the youngest, until only Jesus remained with the woman still standing there in the open.]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). PA.csv DATA NOTE: Robinson-Pierpont’s PA.csv stripped both the main verb ἐξήρχοντο (‘were going out’) and the subject μόνος ὁ Ἰησοῦς (‘Jesus alone’) after κατελείφθη because of μ5/μ6/μ7 subtype variation; standard Majority Greek restores ἐξήρχοντο εἷς καθ’ εἷς ... καὶ κατελείφθη μόνος ὁ Ἰησοῦς, transparently bracketed in OAV. Additionally, μ7/TR expands after ἀκούσαντες with καὶ ὑπὸ τῆς συνειδήσεως ἐλεγχόμενοι (‘and being convicted by their conscience’), which is absent from μ5, μ6, and Codex Bezae (D). Notice οὖσα (‘being’, matching PA.csv; D and some MSS read ἑστῶσα ‘standing’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Now Jesus, having straightened-up, saw her and said, ‘Woman, where [are your accusers]? Did no one condemn you?’]]",
+      "literary": "[[Jesus straightened up, looked at her, and said, ‘Woman, where are those who accused you? Has no one condemned you?’]]",
+      "dynamic": "[[Jesus stood straight up, looked at her, and asked, ‘Woman, where are your accusers? Didn’t anyone condemn you?’]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). PA.csv DATA NOTE: Robinson-Pierpont’s PA.csv dropped the verb and predicate after ποῦ (reading Γύναι, ποῦ Οὐδείς σε κατέκρινεν;) due to subtype divergence between μ5/D/f13 (ποῦ εἰσιν; ‘where are they?’) and μ6/μ7/TR (ποῦ εἰσιν ἐκεῖνοι οἱ κατήγοροί σου; ‘where are those accusers of yours?’; plus μ7 adds καὶ μηδένα θεασάμενος πλὴν τῆς γυναικός). Bracketed [are your accusers] in OAV marks the standard Majority completion transparently. Vocative Γύναι (‘Woman’) is courteous and respectful in Koine Greek (cf. 2:4; 4:21; 19:26; 20:13, 15)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JHN-8-P1",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[And she said, ‘No one, Lord.’ And Jesus said to her, ‘Neither do I condemn you; go, no longer be sinning.’]]",
+      "literary": "[[She answered, ‘No one, Lord.’ And Jesus said to her, ‘Neither do I condemn you. Go, and sin no more.’]]",
+      "dynamic": "[[‘No one, Lord,’ she replied. ‘Then I do not condemn you either,’ Jesus told her. ‘Go on your way, and do not sin anymore.’]]",
+      "exegetical_note": "VAR-7.53-8.11 (omitted in 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B; retained in double brackets from the Byzantine text). Forensic verb κατακρίνω (‘pass judicial sentence / condemn’, 0× in SR-GNT John) pairs mercy with uncompromising holiness: without excusing the adultery, Jesus refuses to pronounce death and issues the present imperative μηκέτι ἁμάρτανε (‘stop sinning / sin no longer’, verbatim to John 5:14!). PA.csv reads concise πορεύου μηκέτι ἁμάρτανε (cf. D, μ5), whereas μ6/μ7 add καὶ ἀπὸ τοῦ νῦν (‘and from now on’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Again therefore to them Jesus spoke, saying, ‘I am the light of the world; the [one] following me will by-no-means walk in the darkness, but will have the light of life.’",
+      "literary": "Then Jesus spoke to them again, saying, ‘I am the light of the world. Whoever follows me shall never walk in darkness, but shall possess the light of life.’",
+      "dynamic": "Jesus addressed the crowd again and declared, ‘I am the light of the world. Anyone who follows me will never wander in darkness, but will have the light of true life.’",
+      "exegetical_note": "In the earliest manuscripts (omitting 7:53–8:11), Πάλιν οὖν (‘Again therefore’) resumes Jesus’ Festival of Tabernacles revelation directly from 7:37–52. Spoken beside the Temple treasury in the Court of Women (8:20)—where four towering golden lampstands blazed nightly illuminating all Jerusalem (m. Sukkah 5:2–4)—the second great predicated Ἐγώ εἰμι declaration proclaims Jesus as the eschatological fulfillment of both Israel’s wilderness Pillar of Fire (Exod 13:21–22) and YHWH’s Servant sent as ‘a light to the nations’ (Isa 42:6; 49:6; cf. John 1:4–9). Notice locked φῶς / σκοτία / κόσμος / ζωή / ἀκολουθέω and emphatic double negation οὐ μὴ περιπατήσῃ. SR-GNT reads ἐλάλησεν ὁ Ἰησοῦς ... μοι (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, W) vs. Byzantine ὁ Ἰησοῦς ἐλάλησεν ... ἐμοί."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the Pharisees said to him, ‘You concerning yourself bear-witness; your witness is not true.’",
+      "literary": "So the Pharisees said to him, ‘You are bearing witness about yourself; your testimony is not true.’",
+      "dynamic": "At this the Pharisees challenged him, ‘You are testifying on your own behalf, so your eyewitness testimony does not hold up as true.’",
+      "exegetical_note": "Forensic courtroom vocabulary (μαρτυρέω / μαρτυρία / ἀληθής) dominates 8:13–18. Appealing to the Torah rule requiring two or three corroborating witnesses (Deut 19:15; cf. m. Ketub. 2:9, ‘no one is believed in his own testimony’, a maxim Jesus himself cited in 5:31), the Pharisees dismiss Jesus’ uncorroborated self-witness as legally invalid (οὐκ ἔστιν ἀληθής)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered and said to them, ‘Even if I bear-witness concerning myself, true is my witness, because I know from-where I came and where I am going-away. Yet you do not know from-where I come or where I am going-away.",
+      "literary": "Jesus answered and said to them, ‘Even if I do bear witness about myself, my testimony is true, for I know where I came from and where I am going; you, however, know neither where I come from nor where I am going.",
+      "dynamic": "Jesus answered them, ‘Even when I testify about myself, my eyewitness testimony is true and trustworthy, because I know both where I came from and where I am going. But you have no idea where I come from or where I am going.",
+      "exegetical_note": "Whereas in 5:31 Jesus conceded the ordinary human courtroom principle, here he transcends it on ontological grounds: light needs no external lamp to verify its radiance, and he alone possesses direct knowledge (οἶδα) of his heavenly origin and destiny. Notice the subtle aspectual shift from historical aorist πόθεν ἦλθον (‘whence I came’, his incarnate descent) to abiding present πόθεν ἔρχομαι (‘whence I come’, his continual heavenly origin). SR-GNT reads disjunctive ἢ ποῦ ὑπάγω (‘or where I am going’, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W) vs. Byzantine καὶ ποῦ ὑπάγω (‘and where I am going’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You according to the flesh judge; I judge no one.",
+      "literary": "You judge according to the flesh; I judge no one.",
+      "dynamic": "You judge strictly by mortal human standards, whereas I judge no one.",
+      "exegetical_note": "In Johannine usage, κατὰ τὴν σάρκα (‘according to the flesh’, glossary #14) denotes superficial judgment governed by outward mortal appearances (cf. 7:24 μὴ κρίνετε κατ’ ὄψιν; 1 Sam 16:7), not Paul’s ethical sense of ‘sinful nature’. Jesus’ emphatic double negation ἐγὼ οὐ κρίνω οὐδένα (‘I judge no one at all’) echoes 3:17 and 12:47: his incarnate mission is not earthly condemnation by fleshly metrics, yet as v. 16 immediately clarifies, whenever he does exercise the Father’s judicial authority (5:22, 27, 30), his verdict is unimpeachably authentic."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And yet if I judge, my judgment is genuine [true], because alone I am not, but I and the Father who sent me.",
+      "literary": "Yet even if I do judge, my judgment is true, for I do not stand alone; rather, it is I and the Father who sent me.",
+      "dynamic": "Yet even when I do judge, my verdict is true and genuine, because I never act alone—I stand together with the Father who sent me.",
+      "exegetical_note": "Significant lexical variant: earliest Alexandrian and Western witnesses (𝔓⁶⁶, 𝔓⁷⁵, B, D, L, T, W; SR-GNT) read ἀληθινή (‘genuine, real, authentic’, glossary #9), contrasting divine ultimate judgment with flawed human verdicts, whereas ℵ, Θ, Ψ, and the Byzantine Majority (𝔐) harmonize to ἀληθής (‘true/truthful’) matching vv. 13, 14, and 17. Because Jesus acts in unbroken communion with ὁ πέμψας με Πατήρ (‘the Father who sent me’), his verdict carries the full weight of divine agency."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And indeed in your own Law it stands-written that of two people the witness is true.",
+      "literary": "Even in your own Law it stands written that the testimony of two people is true.",
+      "dynamic": "In fact, your own Law records that when two people agree, their eyewitness testimony counts as true.",
+      "exegetical_note": "Citing the forensic principle of Deut 17:6 and 19:15 (perfect passive γέγραπται, ‘it stands permanently written’), Jesus calls it τῷ νόμῳ τῷ ὑμετέρῳ (‘your own Law’, as again in 10:34; 15:25)—not distancing himself from Torah, which testifies of him (5:46), but holding his Pharisaic accusers to the very legal code they wield against him."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I am the [one] bearing-witness concerning myself, and the Father who sent me bears-witness concerning me.’",
+      "literary": "I am the one bearing witness concerning myself, and the Father who sent me bears witness concerning me.’",
+      "dynamic": "I am the one testifying on my own behalf, and the Father who sent me also testifies on my behalf.’",
+      "exegetical_note": "A stunning application of Deut 19:15’s two-witness requirement: the two corroborating witnesses are Jesus himself (emphatic Ἐγώ εἰμι ὁ μαρτυρῶν) and the Father who sent him (whose continual witness resounds through Jesus’ signs, works, and Scriptures, 5:36–39). This formulation simultaneously guards personal distinction between Father and Son (two distinct witnesses) and their inseparable divine unity."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they were saying to him, ‘Where is your father?’ Jesus answered, ‘Neither me do you know, nor my Father; if me you knew, my Father also you would know.’",
+      "literary": "So they asked him, ‘Where is this father of yours?’ Jesus answered, ‘You know neither me nor my Father; if you knew me, you would know my Father as well.’",
+      "dynamic": "So they demanded of him, ‘Where is your father?’ Jesus replied, ‘You do not truly know me, and you do not know my Father either. If you really knew me, you would know my Father too.’",
+      "exegetical_note": "Sarcastic and earthbound, the Pharisees demand to produce this second witness in court—assuming a mortal human father (and perhaps already anticipating the birth slur of 8:41). Jesus responds with a crisp second-class counterfactual condition built on pluperfect ᾔδειτε (serving as imperfect of οἶδα): true knowledge of God the Father is inseparable from knowing the Son who makes him known (1:18; 14:7–9). SR-GNT reads word order ἂν ᾔδειτε vs. Byzantine ᾔδειτε ἄν."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JHN-8-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "These words he spoke in the treasury, teaching in the temple courts; and no one seized him, because not yet had his hour come.",
+      "literary": "He spoke these words in the treasury while teaching in the temple courts; yet no one laid hands on him, for his hour had not yet arrived.",
+      "dynamic": "Jesus spoke these words in the treasury area while teaching in the temple courts. Yet no one arrested him, because his appointed hour had not yet come.",
+      "exegetical_note": "The γαζοφυλάκιον (‘treasury’) lay within the Court of Women—lined with thirteen trumpet-shaped offering chests (m. Šeqal. 6:5), directly illuminated by the Tabernacles candelabra (8:12), and just steps from the Sanhedrin’s Chamber of Hewn Stone. That no one arrested him (ἐπίασεν, echoing 7:30, 32, 44) right beside the court’s headquarters underscores the Father’s sovereign timetable (pluperfect οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ, glossary #37). Earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W) omit ὁ Ἰησοῦς after ἐλάλησεν, supplied explicitly by Byzantine manuscripts."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore he said again to them, ‘I am going-away, and you will seek me, and in your sin you will die; where I am going-away, you are not able to come.’",
+      "literary": "Once more he said to them, ‘I am going away, and you will search for me, yet you will die in your sin. Where I am going, you cannot come.’",
+      "dynamic": "Again Jesus told them, ‘I am going away. You will search for me, yet you will die in your sin. Where I am going, you have no way to come.’",
+      "exegetical_note": "Resuming and sharpening 7:33–34, Jesus warns that his departure to the Father (ὑπάγω) leaves unbelieving seekers dying ἐν τῇ ἁμαρτίᾳ ὑμῶν—singular ‘your sin’, diagnosing the foundational condition of willful unbelief toward the Light (cf. 16:9; contrasted with plural ‘your sins’ in v. 24; echoing Ezek 3:18–19; 18:24). SR-GNT omits ὁ Ἰησοῦς after αὐτοῖς (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine manuscripts supply it."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the Judeans [Jewish authorities] were saying, ‘Surely he will not kill himself, because he says, “Where I am going-away, you are not able to come”?’",
+      "literary": "So the Judean authorities said among themselves, ‘Surely he does not intend to kill himself, does he? Is that why he says, “Where I am going, you cannot come”?’",
+      "dynamic": "At this the Jewish religious leaders remarked, ‘He isn’t planning to kill himself, is he? Is that what he means by saying, “Where I am going, you cannot come”?’",
+      "exegetical_note": "Interrogative particle Μήτι expects a dismissive or incredulous ‘No’. Whereas in 7:35 they guessed he might flee to teach the Diaspora Greeks, here the hostile Jerusalem authorities (οἱ Ἰουδαῖοι, glossary #21) darkly insinuate suicide—which in 1st-century Jewish thought consigned a person to the lowest pit of Hades (Josephus, J.W. 3.375), a place where righteous observers certainly would not go! The tragic Johannine irony is piercing: Jesus will indeed lay down his life voluntarily (10:17–18), yet not in despair into Hades, but in sovereign love to ascend to the Father."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was saying to them, ‘You are from the [things] below, I am from the [things] above; you are from this world, I am not from this world.",
+      "literary": "And he told them, ‘You are from below; I am from above. You belong to this world; I do not belong to this world.",
+      "dynamic": "Jesus answered them, ‘You belong to the realm below, while I come from the realm above. You are part of this present world, but I do not belong to this world.",
+      "exegetical_note": "Stark Johannine spatial dualism (ἐκ τῶν κάτω vs. ἐκ τῶν ἄνω, echoing 3:31) explains the unbridgeable misunderstanding of v. 22: earthbound minds interpret heavenly departure solely in mortal categories. SR-GNT preserves imperfect ἔλεγεν and chiastic demonstrative order (τούτου τοῦ κόσμου ... τοῦ κόσμου τούτου, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, W), whereas Byzantine reads aorist εἶπεν and parallel τοῦ κόσμου τούτου twice."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore I said to you that you will die in your sins; for unless you believe that I am, you will die in your sins.’",
+      "literary": "That is why I told you that you will die in your sins; for unless you believe that I am, you will die in your sins.’",
+      "dynamic": "That is why I told you that you will die in your sins. Unless you put your trust in me and believe that “I am,” you will certainly die in your sins.’",
+      "exegetical_note": "First of Chapter 8’s three absolute, predicate-less ἐγώ εἰμι declarations (8:24, 28, 58; glossary #28), echoing YHWH’s sovereign self-identification in Deutero-Isaiah—above all Isa 43:10 LXX (ἵνα γνῶτε καὶ πιστεύσητε καὶ συνῆτε ὅτι ἐγώ εἰμι, ‘so that you may know and believe and understand that I am’; cf. Deut 32:39; Isa 41:4; 43:25). Leaving ἐγώ εἰμι without a supplied predicate (‘he’) preserves both the Isaianic resonance and the abrupt shock that provokes ‘Who are you?’ in v. 25. Notice the shift from singular ‘sin’ (v. 21) to plural ‘your sins’ framed in solemn inclusio."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they were saying to him, ‘You—who are you?’ Jesus said to them, ‘[From] the beginning, that which I also speak to you.",
+      "literary": "So they demanded of him, ‘Who are you?’ Jesus answered them, ‘Precisely what I have been speaking to you from the beginning.",
+      "dynamic": "‘Who are you?’ they demanded. Jesus replied, ‘Exactly what I have been telling you from the very beginning.",
+      "exegetical_note": "A celebrated grammatical crux in New Testament Greek (Τὴν ἀρχὴν ὅ τι καὶ λαλῶ ὑμῖν). Three scholarly construals exist: (1) adverbial accusative τὴν ἀρχήν (‘from the beginning / at the very outset’, glossary #2) + relative ὅ τι (‘just what I have also been speaking to you’, supported by 𝔓⁶⁶’s early marginal correction adding εἶπον ὑμῖν and the Byzantine period); (2) interrogative/exclamatory—taking Hellenistic ὅ τι as ‘why’ and τὴν ἀρχήν as ‘at all’ (LSJ I.1.c): ‘Why do I speak to you at all?’ (reflected in SR-GNT’s editorial question mark); and (3) patristic predicate (‘I am the Beginning, who also speaks to you’, Vulgate principium qui et loquor vobis). All three tiers follow reading (1) in harmony with glossary #2 (‘beginning’) while transparently documenting SR-GNT’s question punctuation and Byzantine Καὶ εἶπεν."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Many [things] I have concerning you to speak and to judge; yet the [One] having sent me is true, and I—the [things] which I heard from him, these [things] I speak into the world.’",
+      "literary": "I have many things to speak and to judge concerning you; yet the One who sent me is true, and what I heard from him, these things I speak to the world.’",
+      "dynamic": "I have much to say about you and many verdicts to pass on you. Yet the One who sent me is completely trustworthy, and everything I heard from him is what I proclaim to the world.’",
+      "exegetical_note": "Jesus refuses to expand his self-defense beyond faithful proclamation of the Father’s message: the One who sent him is ἀληθής (‘true, utterly reliable’, cf. 3:33; 7:28), and Jesus’ entire vocal ministry transmits what he heard directly from the Father (παρ’ αὐτοῦ) out into the world (dynamic εἰς τὸν κόσμον). Earliest manuscripts (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W; SR-GNT) read λαλῶ (‘speak’, matching λαλεῖν earlier in the verse), whereas Byzantine codices read λέγω (‘say’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They did not recognize that it was the Father [of whom] he was telling them.",
+      "literary": "They did not recognize that he was speaking to them about the Father.",
+      "dynamic": "They failed to realize that he was talking to them about the Father.",
+      "exegetical_note": "A terse editorial aside exposes the spiritual blindness of the interlocutors: despite Jesus’ repeated reference to ὁ πέμψας με (‘the One who sent me’), they failed to grasp (οὐκ ἔγνωσαν) that he was referring to God the Father (imperfect ἔλεγεν with direct accusative τὸν Πατέρα, cf. 6:71). Several Old Latin and Syriac witnesses add ‘God’ (τὸν πατέρα τὸν θεόν) as an explanatory gloss absent from Greek manuscripts."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore Jesus said to them, ‘Whenever you lift-up the Son of Man, then you will know that I am, and from myself I do nothing, but just-as the Father taught me, these [things] I speak.",
+      "literary": "So Jesus said to them, ‘When you have lifted up the Son of Man, then you will recognize that I am, and that I do nothing on my own initiative, but speak these very things just as the Father taught me.",
+      "dynamic": "So Jesus told them, ‘When you lift up the Son of Man, then you will truly recognize that “I am,” and that I never act on my own authority, but speak only what the Father has taught me.",
+      "exegetical_note": "Second of John’s three ‘lifting up’ sayings (3:14; 8:28; 12:32, 34; glossary #36) and second absolute ἐγώ εἰμι in Ch. 8 (echoing Isa 43:10; 52:13 LXX). Verb ὑψόω (corresponding to Aramaic zĕqap, both ‘impale on a cross’ and ‘elevate/exalt’) fuses physical crucifixion at the hands of his opponents (2nd-person plural ὑψώσητε, ‘when YOU lift up’) with royal enthronement: precisely on the cross, the Son of Man’s divine identity (‘that I am’) and complete obedience to the Father are unveiled. Earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, T, W; SR-GNT) read absolute ὁ Πατήρ (‘the Father’), whereas Byzantine manuscripts add μου (‘my Father’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [One] having sent me is with me; he did not leave me alone, because I the [things] pleasing to him do always.’",
+      "literary": "And the One who sent me is with me; he has not left me alone, because I always do what pleases him.’",
+      "dynamic": "And the One who sent me remains right beside me; he has never abandoned me to stand alone, because I always do what delights him.’",
+      "exegetical_note": "Even in the face of coming crucifixion (v. 28) and his disciples’ scattering (16:32, ‘yet I am not alone, because the Father is with me’), Jesus rests in unbroken filial fellowship grounded in continual obedience (emphatic ἐγὼ ... ποιῶ πάντοτε). Earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, T, W; SR-GNT) omit ὁ πατήρ after μόνον; Byzantine manuscripts supply ὁ πατήρ (‘the Father has not left me alone’) to clarify the subject."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JHN-8-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "While he was speaking these [things], many believed into him.",
+      "literary": "As he spoke these things, many came to believe in him.",
+      "dynamic": "As Jesus spoke these words, many in the crowd put their trust in him.",
+      "exegetical_note": "Genitive absolute Ταῦτα αὐτοῦ λαλοῦντος marks an immediate response of faith (aorist ἐπίστευσαν εἰς αὐτόν, John’s signature construction for personal allegiance, glossary #8). Yet as 2:23–25 already warned and 8:31–59 dramatically tests, initial openness to Jesus’ words must still pass through the crucible of enduring discipleship."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore Jesus was saying to the Judeans having believed him, ‘If you remain [abide] in my word, truly my disciples you are,",
+      "literary": "So Jesus said to the Judeans who had believed him, ‘If you remain in my word, you are truly my disciples;",
+      "dynamic": "So Jesus told the Jewish people who had believed him, ‘If you remain steadfast in my message, you truly are my disciples.",
+      "exegetical_note": "Notice two crucial Johannine nuances: (1) here τοὺς πεπιστευκότας αὐτῷ Ἰουδαίους designates ordinary Jewish hearers who had given credence to Jesus (glossary #21, register 1), shifting subtly from εἰς αὐτόν (v. 30, relational trust into him) to perfect participle + bare dative πεπιστευκότας αὐτῷ (‘having believed him’—intellectual assent not yet proven by endurance); and (2) genuine discipleship (μαθητής, glossary #41) is defined by covenantal permanence—μένω (‘remain/abide’, glossary #23) in Jesus’ word (τῷ λόγῳ τῷ ἐμῷ, lowercase per glossary #1)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and you will know the truth, and the truth will make you free.’",
+      "literary": "and you shall come to know the truth, and the truth shall set you free.’",
+      "dynamic": "Then you will truly know the truth, and the truth will liberate you.’",
+      "exegetical_note": "In Johannine theology, ἀλήθεια (‘truth’, glossary #33) is never mere philosophical abstraction—it is God’s liberating self-revelation embodied in the Son (1:14, 17; 14:6), known experientially (γνώσεσθε) only by abiding in his word (v. 31). Liberation (ἐλευθερόω, only here and v. 36 in John) echoes both Stoic ideals of moral freedom and, far more deeply, Israel’s Exodus redemption and Jubilee release (Lev 25:10; Isa 61:1)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They answered to him, ‘Seed of Abraham we are, and to no one have we ever been-enslaved; how do you say, “Free you will become”?’",
+      "literary": "They answered him, ‘We are Abraham’s offspring and have never been enslaved to anyone. How can you say, “You shall become free”?’",
+      "dynamic": "They shot back at him, ‘We are descendants of Abraham and have never been slaves to anyone! How can you tell us, “You will become free”?’",
+      "exegetical_note": "The proud claim ‘we have never been enslaved to anyone’ (perfect δεδουλεύκαμεν πώποτε) appears startling in light of Egypt, Babylon, Persia, Syria, and contemporary Roman rule, yet reflects fierce 1st-century Jewish spiritual dignity: as Abraham’s covenant offspring (σπέρμα Ἀβραάμ; cf. m. B. Qam. 8:6, ‘all Israelites are children of kings’), they regarded themselves as inwardly free before God alone. Ironically, their offense at needing liberation exposes their deeper spiritual bondage (v. 34). SR-GNT reads πρὸς αὐτόν (𝔓⁶⁶, 𝔓⁷⁵, B, D, L, W) vs. Byzantine dative αὐτῷ."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered them, ‘Amen, amen, I say to you that everyone doing [the] sin is a slave of sin.",
+      "literary": "Jesus answered them, ‘Truly, truly, I say to you: everyone who practices sin is a slave to sin.",
+      "dynamic": "Jesus answered them, ‘I tell you the solemn truth: everyone who goes on sinning is a slave to sin.",
+      "exegetical_note": "First of three solemn Ἀμὴν ἀμὴν λέγω ὑμῖν pronouncements in Ch. 8 (vv. 34, 51, 58; glossary #42). Continuous present participle ὁ ποιῶν τὴν ἁμαρτίαν (‘everyone habitually practicing sin’, cf. 1 John 3:4, 8–9) diagnoses spiritual bondage: sin is not merely an isolated slip, but a tyrannical master holding the will captive (δοῦλος τῆς ἁμαρτίας, glossary #56–57; cf. Rom 6:16–20; 2 Pet 2:19). Western witnesses (D, it^b, syr^s, Clement) omit τῆς ἁμαρτίας (‘of sin’), leaving a shorter general maxim (‘is a slave’) that smoothly sets up v. 35, but overwhelming Alexandrian and Byzantine attestation (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, W, 𝔐) secures τῆς ἁμαρτίας."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the slave does not remain in the house unto the age [forever]; the Son remains unto the age [forever].",
+      "literary": "Now a slave does not remain in the household forever, whereas the Son remains forever.",
+      "dynamic": "A slave does not remain part of the family household forever, but the Son remains there forever.",
+      "exegetical_note": "A miniature household parable layered with Christological and scriptural depth: within an ancient household (οἰκία), a slave holds no permanent legal right and may be sold or dismissed—recalling Ishmael, the slave woman’s son cast out of Abraham’s house in Gen 21:10 (cf. Gal 4:30)—whereas the legitimate heir belongs permanently. Immediately, ὁ Υἱός (‘the Son’, glossary #63) pivots from parabolic son to Jesus himself, who remains (μένω) forever (εἰς τὸν αἰῶνα, glossary #29) in the Father’s house (14:2) with sovereign right to grant lasting freedom (v. 36)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "If therefore the Son makes you free, really free you will be.",
+      "literary": "If, therefore, the Son sets you free, you shall be free indeed.",
+      "dynamic": "So if the Son liberates you, you will genuinely be free.",
+      "exegetical_note": "As the permanent heir in the Father’s house (v. 35), the Son alone possesses authority to manumit slaves of sin. Adverb ὄντως (from the participle of εἰμί, ‘truly, in reality, genuinely’; NT only 10×, hapax in John) contrasts authentic ontological liberation in Christ against the illusion of merely ancestral autonomy (v. 33)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I know that seed of Abraham you are; yet you are seeking to kill me, because my word makes no room [headway] in you.",
+      "literary": "I know that you are Abraham’s offspring; yet you seek to kill me, because my word finds no place within you.",
+      "dynamic": "I know full well that you are physical descendants of Abraham. Even so, you are looking for a way to kill me, because my message finds no room in your hearts.",
+      "exegetical_note": "Jesus concedes their biological descent (σπέρμα Ἀβραάμ), only to expose its fatal contradiction: murderous hostility (ζητεῖτέ με ἀποκτεῖναι, echoing 5:18; 7:1, 19, 25) proves that his word (ὁ λόγος ὁ ἐμός) fails to penetrate or find room within them (οὐ χωρεῖ ἐν ὑμῖν; Abbott-Smith p. 487 notes χωρέω means both ‘make headway/advance’ and ‘find space/contain’, cf. 2:6; 21:25)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JHN-8-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [things] which I have seen beside the Father, I speak; and you therefore—the [things] which you heard from the father, you do.’",
+      "literary": "I speak the things I have seen in the presence of the Father; and you, likewise, practice what you heard from your father.’",
+      "dynamic": "I speak about what I have seen firsthand in the Father’s presence, while you carry out what you heard from your own father.’",
+      "exegetical_note": "Major textual contrast sharpening Johannine irony: earliest Alexandrian witnesses (𝔓⁶⁶, 𝔓⁷⁵, B, C, L, W; SR-GNT) read plural Ἃ ... ἃ, omit both possessives (‘the Father ... the father’, withholding identification of their father until v. 44!), and sharply contrast Jesus’ direct eyewitness vision in the Father’s presence (ἑώρακα παρὰ τῷ Πατρί, dative of close intimacy) against his opponents’ secondhand compliance with their father (ἠκούσατε παρὰ τοῦ πατρός, genitive of source). Byzantine manuscripts (Θ, Ψ, 𝔐; A is lacunose in John 6:50–8:52) smooth the verse into strict symmetry: singular ὃ, explicit πατρί μου / πατρὶ ὑμῶν, and repeated ἑωράκατε (‘what you have seen from your father’). Verb ποιεῖτε is grammatically indicative (‘you do’, balancing λαλῶ ‘I speak’), though an ironic imperative sense (‘go ahead and do!’) is also grammatically possible."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They answered and said to him, ‘Our father is Abraham.’ Jesus says to them, ‘If children of Abraham you are, the works of Abraham you would be doing.",
+      "literary": "They answered him, ‘Abraham is our father.’ Jesus said to them, ‘If you truly are Abraham’s children, you would be carrying out the works of Abraham.",
+      "dynamic": "‘Abraham is our father!’ they insisted. Jesus replied, ‘If you really are Abraham’s children, you would be doing the kinds of deeds Abraham did.",
+      "exegetical_note": "Notice the strict lexical distinction between biological ‘seed/offspring’ (σπέρμα, v. 37) and moral-covenantal ‘children’ (τέκνα, glossary #63): true kinship with Abraham is proved by replicating his works (τὰ ἔργα τοῦ Ἀβραάμ, faith, obedience, and hospitality to God’s messengers, Gen 15:6; 18:1–8; cf. Matt 3:9; Rom 9:6–8). Dramatic historical present Λέγει introduces a striking mixed conditional sentence in SR-GNT (𝔓⁶⁶*, 𝔓⁷⁵, ℵ, B*, D, L, W): present indicative protasis Εἰ τέκνα τοῦ Ἀβραάμ ἐστε (‘If you are children of Abraham’) paired with imperfect apodosis ἐποιεῖτε (‘you would be doing’, omitting ἄν; a few witnesses read imperative ποιεῖτε ‘do!’), whereas Byzantine manuscripts regularize the protasis to counterfactual imperfect ἦτε (‘If you were...’) and read εἶπον for SR-GNT aorist εἶπαν."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But now you seek to kill me, a man who has spoken to you the truth which I heard from God; this Abraham did not do.",
+      "literary": "As it is, you seek to kill me—a man who has spoken to you the truth I heard from God. Abraham never did such a thing.",
+      "dynamic": "Instead, you are determined to kill me—a man who has simply told you the truth I heard directly from God. Abraham never behaved like that.",
+      "exegetical_note": "Only here in the Gospels does Jesus call himself simply ἄνθρωπον (‘a man / human being’), underscoring the sheer moral atrocity of plotting to murder a truthful witness of God (perfect λελάληκα, ‘I have spoken and it stands before you’). Litotes τοῦτο Ἀβραὰμ οὐκ ἐποίησεν (‘this Abraham did not do’) contrasts their lethal hostility with Abraham’s eager welcome of the LORD and his messengers at the oaks of Mamre (Gen 18:1–8)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You do the works of your father.’ Therefore they said to him, ‘We out of sexual-immorality have not been born; one Father we have, God.’",
+      "literary": "You are carrying out the works of your own father.’ So they retorted, ‘We were not born out of fornication! We have one Father—God himself.’",
+      "dynamic": "No, you are doing the deeds of your own father.’ They fired back, ‘We weren’t born out of wedlock from sexual immorality! We have only one Father, and that is God himself.’",
+      "exegetical_note": "Emphatic fronted Ἡμεῖς (‘WE were not born out of sexual immorality’, perfect passive γεγεννήμεθα) carries a sharp double edge: (1) covenantally, rejecting any suggestion of Israel’s spiritual harlotry/idolatry (Hos 1–2; Isa 1:21) by claiming Israel’s confession in Mal 2:10 (‘Have we not all one Father?’; cf. Deut 32:6; Exod 4:22); and (2) personally, slinging a malicious innuendo at the rumored irregular circumstances of Jesus’ own conception (cf. Mark 6:3; Matt 1:18–19; later echoed in Celsus’s polemic, Origen, Contra Celsum 1.28)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus said to them, ‘If God were your Father, you would be loving me, for I out of God came-forth and am-here; for neither from myself have I come, but that [One] sent-forth me.",
+      "literary": "Jesus said to them, ‘If God were indeed your Father, you would love me, for I came forth from God and stand here now. Nor have I come on my own initiative; rather, he himself commissioned and sent me.",
+      "dynamic": "Jesus told them, ‘If God truly were your Father, you would love me, because I came directly from God and now stand before you. I did not arrive on my own initiative—he is the One who sent me.",
+      "exegetical_note": "Counterfactual condition (Εἰ ... ἦν, ἠγαπᾶτε ἄν) sets love for the Son as the infallible test of God’s paternity (cf. 1 John 5:1). Four distinct verbs trace Jesus’ mission from eternity into history: aorist ἐξῆλθον (‘came forth out of God’s own being’, cf. 16:28), present ἥκω (‘have arrived and am present here’), perfect ἐλήλυθα (‘have come and remain on mission’), and aorist ἀπέστειλεν (‘commissioned/sent forth’, glossary #48). SR-GNT omits οὖν after Εἶπεν (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine manuscripts add it."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Why do you not recognize my speech? Because you are not able to hear my word.",
+      "literary": "Why do you fail to recognize my manner of speech? Because you cannot bear to hear my word.",
+      "dynamic": "Why can’t you understand what I am saying? Because you are completely unable to listen to my message.",
+      "exegetical_note": "Deliberate lexical interplay between λαλιά (‘outward manner of speech / idiom / talking’, cf. 4:42) and λόγος (‘revelatory word / message’, glossary #1): their inability to grasp his language (οὐ γινώσκετε) is not linguistic confusion, but moral and spiritual incapacity (οὐ δύνασθε ἀκούειν) to receive and submit to the word he brings."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You are out of your father, the devil, and the desires of your father you will to do. That [one] was a murderer from [the] beginning, and in the truth has not stood, because there is no truth in him. Whenever he speaks the lie, out of his own [resources] he speaks, because a liar he is, and the father of it.",
+      "literary": "You belong to your father, the devil, and it is your father’s desires that you choose to carry out. From the beginning he was a murderer, and he has never held his footing in the truth, because there is no truth within him. Whenever he speaks a lie, he speaks out of his own nature, for he is a liar and the father of lies.",
+      "dynamic": "You are children of your true father, the devil, and you want to carry out your father’s desires. From the very beginning he was a killer, and he has never stood in the truth, because no truth exists in him. Whenever he speaks falsehood, it pours straight from who he is, because he is a liar and the father of lies.",
+      "exegetical_note": "Crucial historical-hermeneutical note: this fierce indictment belongs squarely within intra-Jewish prophetic and Second Temple apocalyptic polemic (cf. Isa 1:10; Jer 9:26; Qumran’s ‘Sons of Light’ vs. ‘Sons of Belial/Darkness’, 1QS 3–4) and targets solely those actively plotting murder (vv. 37, 40)—never the Jewish people as an ethnicity (indeed, Jesus affirms ‘salvation is from the Jews’, 4:22). Appositional genitive ἐκ τοῦ πατρὸς τοῦ διαβόλου means ‘from your father, the devil’ (confirmed by τοῦ πατρὸς ὑμῶν). Calling him ἀνθρωποκτόνος ἀπ’ ἀρχῆς (‘a human-killer from the beginning’, cf. 1 John 3:8, 12, 15) evokes the serpent bringing death into Eden (Gen 3; Wis 2:24) and Cain’s murder of Abel (Gen 4). SR-GNT reads smooth breathing οὐκ ἔστηκεν (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B*, D, L, W; parsed as perfect of ἵστημι, ‘has not stood / does not stand’, though some take ἔστηκεν as imperfect of στήκω, ‘did not stand’) vs. Byzantine rough breathing οὐχ ἕστηκεν. Final pronoun αὐτοῦ refers back to neuter τὸ ψεῦδος (‘the lie/falsehood’—‘the father of it’, i.e., of lying)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet I—because the truth I say, you do not believe me!",
+      "literary": "Yet because I tell you the truth, you refuse to believe me!",
+      "dynamic": "Yet precisely because I tell you the truth, you will not believe me!",
+      "exegetical_note": "Devastating paradox anchored by causal ὅτι: their unbelief is not in spite of Jesus’ truthfulness, but precisely BECAUSE he speaks the truth (τὴν ἀλήθειαν λέγω)—since those aligned with the father of lies (v. 44) instinctively recoil from the Light (3:19–20)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Who out of you convicts me concerning sin? If truth I say, why do you not believe me?",
+      "literary": "Which one of you can convict me of sin? If I am speaking the truth, why do you not believe me?",
+      "dynamic": "Can any of you prove me guilty of a single sin? If what I am telling you is the truth, why do you refuse to trust me?",
+      "exegetical_note": "Forensic verb ἐλέγχει (‘expose, convict in court’, cf. 3:20; 16:8) issues an extraordinary public challenge of Jesus’ sinlessness (cf. 7:18; 14:30; 1 John 3:5; 2 Cor 5:21; Heb 4:15): no hostile investigator in the Temple can substantiate any charge of sin or falsehood against him. SR-GNT omits transitional δέ after Εἰ (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine manuscripts supply Εἰ δέ."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "JHN-8-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] being out of God hears the words of God; because of this you do not hear, because out of God you are not.’",
+      "literary": "Whoever is from God hears the words of God; the reason you do not hear them is that you are not from God.’",
+      "dynamic": "Anyone who belongs to God listens to God’s words. The real reason you refuse to listen is that you do not belong to God.’",
+      "exegetical_note": "A razor-sharp syllogism closes the argument (cf. 18:37; 1 John 4:6): spiritual kinship produces recognition of the family voice—just as the Good Shepherd’s sheep know his voice (10:3–4, 27), everyone who belongs to God (ὁ ὢν ἐκ τοῦ Θεοῦ) heeds God’s utterances (τὰ ῥήματα τοῦ Θεοῦ, cf. 3:34; 6:63, 68)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Judeans [Jewish authorities] answered and said to him, ‘Do we not rightly say that a Samaritan you are, and a demon you have?’",
+      "literary": "The Judean authorities answered him, ‘Are we not right in saying that you are a Samaritan and have a demon?’",
+      "dynamic": "The Jewish religious leaders retorted, ‘Haven’t we been right all along in saying that you are a Samaritan and are possessed by a demon?’",
+      "exegetical_note": "Unable to answer Jesus’ challenge of sinlessness (v. 46), the hostile Judean authorities (οἱ Ἰουδαῖοι) resort to twin slurs: ‘Samaritan’ (Σαμαρείτης—branded by strict Jerusalemites as a schismatic heretic and ethnic outsider, cf. 4:9; Sir 50:25–26, perhaps also echoing their birth slur in v. 41) and ‘you have a demon’ (δαιμόνιον ἔχεις, repeating 7:20; cf. 10:20). SR-GNT omits οὖν and reads aorist εἶπαν (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, W) vs. Byzantine Ἀπεκρίθησαν οὖν ... εἶπον."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered, ‘I do not have a demon, but I honor my Father, and you dishonor me.",
+      "literary": "Jesus answered, ‘I do not have a demon; rather, I honor my Father, while you dishonor me.",
+      "dynamic": "Jesus replied, ‘I am not possessed by a demon. On the contrary, I honor my Father, while you treat me with dishonor.",
+      "exegetical_note": "With striking dignity, Jesus declines to treat ‘Samaritan’ as an insult—remembering the Samaritans who welcomed him as Savior of the world in Ch. 4—and refutes only the charge of demon possession through a sharp lexical antithesis: τιμῶ τὸν Πατέρα μου (‘I honor my Father’) versus ὑμεῖς ἀτιμάζετέ με (‘you dishonor me’, recalling 5:23, where dishonoring the Son dishonors the Father who sent him)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet I do not seek my glory; there is the [One] seeking and judging.",
+      "literary": "Yet I do not seek my own glory; there is One who seeks it and who passes judgment.",
+      "dynamic": "Yet I am not seeking glory for myself. There is One who seeks it for me, and he is the one who judges.",
+      "exegetical_note": "Echoing 5:41, 44 and 7:18, Jesus renounces self-promotion (τὴν δόξαν μου, glossary #16) and entrusts his vindication entirely to the Father—the unseen Judge (ὁ ζητῶν καὶ κρίνων, substantival present participles) who will glorify the Son through the cross and resurrection (v. 54; 12:28; 17:1, 5)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Amen, amen, I say to you, if anyone keeps my word, death he will by-no-means behold unto the age.’",
+      "literary": "Truly, truly, I say to you: if anyone keeps my word, he shall never behold death—not for all eternity.’",
+      "dynamic": "I tell you the solemn truth: anyone who obeys my message will never see death—not for all eternity.’",
+      "exegetical_note": "Second solemn Ἀμὴν ἀμὴν λέγω ὑμῖν pronouncement of Ch. 8 (glossary #42), crowning the locked vocabulary cluster λόγος / τηρέω / θεωρέω / αἰών. Keeping Jesus’ word (τηρήσῃ, ‘guard, treasure, obey’, glossary #47) grants immunity from spiritual/eternal death: θάνατον οὐ μὴ θεωρήσῃ εἰς τὸν αἰῶνα (‘will by no means behold death unto the age / never forever’, echoing Ps 88:49 [89:48] LXX and anticipating 11:25–26). SR-GNT reads word order τὸν ἐμὸν λόγον (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, W) vs. Byzantine τὸν λόγον τὸν ἐμόν."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Judeans [Jewish authorities] said to him, ‘Now we have come-to-know that a demon you have! Abraham died, and the prophets, and you say, “If anyone keeps my word, he will by-no-means taste of death unto the age.”",
+      "literary": "The Judean authorities said to him, ‘Now we know for certain that you have a demon! Abraham died, and so did the prophets; yet you say, “If anyone keeps my word, he shall never taste death—not for all eternity.”",
+      "dynamic": "The Jewish religious leaders exclaimed, ‘Now we know beyond any doubt that you are possessed by a demon! Abraham died, and the prophets died too, yet here you are claiming, “Anyone who obeys my word will never taste death—not for all eternity.”",
+      "exegetical_note": "Construing Jesus’ promise purely in terms of physical mortality, the authorities triumphantly cite Abraham and the prophets (cf. Zech 1:5)—ironically paraphrasing Jesus’ ‘behold death’ (θεωρήσῃ θάνατον, v. 51) into the vivid Semitic idiom ‘taste death’ (γεύσηται θανάτου, cf. Mark 9:1; Heb 2:9; note Byzantine and a few MSS vary slightly on genitive/accusative and verb forms). SR-GNT omits οὖν after Εἶπον (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, W), whereas Byzantine manuscripts supply it."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Surely you are not greater than our father Abraham, who died? And the prophets died! Whom do you make yourself?’",
+      "literary": "Are you greater than our father Abraham, who died? The prophets died as well! Who do you make yourself out to be?’",
+      "dynamic": "Surely you aren’t greater than our father Abraham, who died—and the prophets died too! Just who do you claim to be?’",
+      "exegetical_note": "Directly echoing the Samaritan woman’s incredulous question in 4:12 (‘Surely you are not greater than our father Jacob?’, Μὴ σὺ μείζων εἶ...), the authorities demand Τίνα σεαυτὸν ποιεῖς; (‘Whom do you make yourself out to be?’—anticipating the blasphemy charge of 10:33, ‘you, being a man, make yourself God’, and 19:7). SR-GNT omits emphatic σύ before ποιεῖς (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, W), whereas Byzantine manuscripts insert it; Codex Bezae (D) and several Old Latin witnesses also omit τοῦ πατρὸς ἡμῶν."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered, ‘If I glorify myself, my glory is nothing; it is my Father who is glorifying me, whom you say, “He is our God,”",
+      "literary": "Jesus answered, ‘If I glorify myself, my glory amounts to nothing. It is my Father who glorifies me—the One of whom you say, “He is our God”—",
+      "dynamic": "Jesus answered, ‘If I were to glorify myself, that glory would be worthless. The One who glorifies me is my Father—the very One you claim, “He is our God”—",
+      "exegetical_note": "Resuming v. 50, Jesus identifies the Father who glorifies him (δοξάζων, glossary #38) as none other than the God of Israel whom his opponents claim as ‘our God’. Two textual variants occur here: (1) SR-GNT reads aorist subjunctive δοξάσω (𝔓⁶⁶*, 𝔓⁷⁵, ℵ*, B, C*, D, W) vs. Byzantine present subjunctive δοξάζω; and (2) SR-GNT and Byzantine (𝔓⁶⁶, 𝔓⁷⁵, B*, D, 𝔐) read direct-speech ἡμῶν (‘He is our God’), whereas ℵ, A, B^2, C, L, and W read indirect-speech ὑμῶν (‘He is your God’)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and you have not known [recognized] him, yet I know him; and even if I should say that I do not know him, I will be a liar like you. But I know him, and his word I keep.",
+      "literary": "yet you have not come to know him. I, however, know him; and were I to say that I do not know him, I would be a liar just like you. But I do know him, and I keep his word.",
+      "dynamic": "yet you have never truly known him. I, on the other hand, know him intimately. If I were to claim I didn’t know him, I would be just as much a liar as you are! No, I truly know him, and I obey his word.",
+      "exegetical_note": "Textbook Johannine contrast between γινώσκω and οἶδα (glossary #11): they have not even begun to recognize or experience God (perfect οὐκ ἐγνώκατε), whereas Jesus thrice affirms direct, intuitive, eternal knowledge of the Father (οἶδα αὐτόν), sealed by unswerving obedience (τὸν λόγον αὐτοῦ τηρῶ, mirroring v. 51). SR-GNT reads crasis κἂν and dative ὅμοιος ὑμῖν (𝔓⁶⁶, 𝔓⁷⁵, B, C, D, L, W) vs. Byzantine καὶ ἐὰν and genitive ὅμοιος ὑμῶν."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Abraham your father exulted in-order-that he might see my day, and he saw [it] and rejoiced.’",
+      "literary": "Your father Abraham exulted at the prospect of seeing my day; and he saw it and was glad.’",
+      "dynamic": "Your father Abraham rejoiced with deep gladness at the thought of seeing my day—and he did see it, and was filled with joy.’",
+      "exegetical_note": "Answering v. 53 (‘Are you greater than our father Abraham?’), Jesus declares that Abraham himself exulted (ἠγαλλιάσατο) in eager anticipation (epexegetic ἵνα ἴδῃ) of beholding ‘my day’ (τὴν ἡμέραν τὴν ἐμήν—the eschatological Day of Messianic salvation, echoing OT ‘Day of the LORD’). Both Scripture (Abraham’s laughter of joy at the promise and birth of Isaac, Gen 17:17; 21:6; his covenant vision in Gen 15:12–18) and Second Temple Jewish exegesis (Jub. 16:19–27; 2 Bar. 4:4; 4 Ezra 3:14; cf. Heb 11:13) celebrated Abraham’s prophetic glimpse of the Messianic age."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the Judeans [Jewish authorities] said to him, ‘Fifty years not yet do you have, and Abraham you have seen?’",
+      "literary": "So the Judean authorities said to him, ‘Not yet fifty years old, and have you seen Abraham?’",
+      "dynamic": "The Jewish religious leaders shot back, ‘You aren’t even fifty years old, and you claim you have seen Abraham?’",
+      "exegetical_note": "Fifty years marked the traditional biblical milestone of full seniority and completion of Levitical service (Num 4:3; 8:24–25; m. Avot 5:21); Jesus was in his thirties (Luke 3:23), making the gap of nearly two millennia absurd to earthbound ears. Notably, the authorities invert Jesus’ statement (‘Abraham saw my day’) into ‘Have you seen Abraham?’ (perfect ἑώρακας, 𝔓⁶⁶, ℵ^2, A, B, C, D, L, W, 𝔐; SR-GNT); an intriguing early Alexandrian minority (𝔓⁷⁵, ℵ*, 070, syr^s, cop^sa) reads Ἀβραὰμ ἑώρακέν σε (‘Has Abraham seen you?’), likely conforming back to v. 56."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus said to them, ‘Amen, amen, I say to you, before Abraham came-to-be, I am.’",
+      "literary": "Jesus said to them, ‘Truly, truly, I say to you: before Abraham came into being, I am.’",
+      "dynamic": "Jesus answered them, ‘I tell you the solemn truth: before Abraham ever came into existence, I am.’",
+      "exegetical_note": "The Christological summit of Chapter 8, prefaced by the third solemn Ἀμὴν ἀμὴν λέγω ὑμῖν (glossary #42). John unleashes the full grammatical antithesis of glossary #3 (εἰμί / γίνομαι) and glossary #28 (ἐγώ εἰμι): aorist infinitive γενέσθαι places Abraham inside created time (‘before Abraham came into being’, echoing 1:3, 6), whereas timeless present ἐγὼ εἰμί (deliberately NOT imperfect ἤμην ‘I was’!) proclaims eternal, unoriginated divine existence—echoing YHWH’s burning-bush Name in Exod 3:14 LXX (Ἐγώ εἰμι ὁ ὤν), Ps 89:2 [90:2] LXX (‘before the mountains came to be ... you are’), and Deutero-Isaiah (Isa 41:4; 43:10, 13; 46:4). SR-GNT omits article ὁ before Ἰησοῦς (𝔓⁶⁶, 𝔓⁷⁵, B, C, D, W), supplied by Byzantine manuscripts."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "JHN-8-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they took-up stones in-order-that they might cast [them] upon him; but Jesus was hidden, and went-out from the temple courts.",
+      "literary": "At this they picked up stones to hurl at him; but Jesus concealed himself and went out from the temple courts.",
+      "dynamic": "At those words they picked up stones to stone him, but Jesus slipped out of sight and left the temple grounds.",
+      "exegetical_note": "VAR-8.59: Grabbing construction stones lying ready around Herod’s ongoing Temple renovations (cf. 2:20) to execute the Torah penalty for blasphemy (Lev 24:16; cf. John 10:31–33) proves beyond doubt that the hearers recognized ἐγὼ εἰμι (v. 58) as an explicit claim to YHWH’s own divine Name and eternal being. Passive/middle ἐκρύβη (‘was hidden / concealed himself’, cf. 12:36) may carry divine-passive overtones of the Father’s protection because Jesus’ hour had not yet come (v. 20). Following the earliest and strongest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ*, B, D, W, Old Latin, syr^s, cop^sa,ly; SR-GNT), all three tiers conclude concisely at ἐξῆλθεν ἐκ τοῦ ἱεροῦ; later witnesses (ℵ^ca, A, C, L, Θ, Ψ, f1, f13, 33, 𝔐, Clementine Vulgate, syr^p,h, cop^bo) append διελθὼν διὰ μέσου αὐτῶν· καὶ παρῆγεν οὕτως (‘having passed through the midst of them; and so he was passing by’), importing Luke 4:30 verbatim to manufacture a smooth narrative bridge into Καὶ παράγων (‘And as he was passing by’) at John 9:1."
+    }
+  ]
+}

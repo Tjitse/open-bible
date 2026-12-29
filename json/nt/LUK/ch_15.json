@@ -1,0 +1,354 @@
+{
+  "book_code": "LUK",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-15-P1",
+      "title": "The Parable of the Lost Sheep",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "LUK-15-P2",
+      "title": "The Parable of the Lost Silver Coin",
+      "start_verse": 8,
+      "end_verse": 10
+    },
+    {
+      "id": "LUK-15-P3",
+      "title": "The Parable of the Prodigal Son and the Compassionate Father",
+      "start_verse": 11,
+      "end_verse": 24
+    },
+    {
+      "id": "LUK-15-P4",
+      "title": "The Older Brother’s Resentment and the Father’s Appeal",
+      "start_verse": 25,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now all the tax-collectors and the sinners were drawing-near to him to hear him.",
+      "literary": "Now all the tax collectors and sinners were drawing near to listen to him.",
+      "dynamic": "Meanwhile, tax collectors and notorious sinners kept crowding close around Jesus to hear what he had to say.",
+      "exegetical_note": "Locks the iconic Synoptic social pair τελώνης (‘tax collector’) and ἁμαρτωλός (‘sinner’). Periphrastic imperfect Ἦσαν ... ἐγγίζοντες (‘were habitually drawing near’) portrays a sustained, eager gathering of marginalized outsiders drawn to Jesus’s voice. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) orders αὐτῷ ἐγγίζοντες, whereas 𝔐 reverses to ἐγγίζοντες αὐτῷ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And both the Pharisees and the scribes were muttering-aloud, saying, ‘This [man] welcomes sinners and eats-together with them.’",
+      "literary": "And both the Pharisees and the scribes kept grumbling, saying, ‘This fellow welcomes sinners and shares meals with them.’",
+      "dynamic": "The Pharisees and the teachers of the Law began muttering in disgust, ‘Look at this man—he welcomes sinners with open arms and even sits down to eat with them!’",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’), γραμματεύς (‘scribe / teacher of the Law’), and ἁμαρτωλός (‘sinner’). Intensive imperfect διεγόγγυζον (‘kept grumbling among themselves’, echoing Israel’s wilderness murmuring in the LXX) paired with scornful demonstrative Οὗτος (‘this fellow’) condemns Jesus’s table fellowship (συνεσθίει), which in Mediterranean culture signaled full acceptance and reconciliation. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) retains correlative τε (‘both ... and’), omitted in 𝔐."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So he spoke to them this parable [comparison], saying,",
+      "literary": "So he spoke this parable to them:",
+      "dynamic": "In response, Jesus told them this parable:",
+      "exegetical_note": "Locks παραβολή (‘parable / comparison’). Strikingly singular τὴν παραβολὴν ταύτην (‘this parable’) binds the Lost Sheep, Lost Coin, and Two Sons into one single escalating triptych answering the Pharisees’ complaint."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘What man among you, having a hundred sheep and having lost one of them, does not leave the ninety-nine in the wilderness and go after the [one] having-been-lost until he finds it?",
+      "literary": "‘Which man among you, owning a hundred sheep and losing one of them, does not leave the ninety-nine in the open pasture and go searching for the lost one until he finds it?",
+      "dynamic": "‘Suppose one of you owns a hundred sheep and loses just one of them. Would you not leave the ninety-nine out in the open country and go searching for that lost sheep until you find it?",
+      "exegetical_note": "The ἔρημος (‘wilderness / uncultivated open pastureland’) is the flock’s normal grazing range (not a barren wasteland), where fellow shepherds or enclosures watched the flock while the owner tracked the stray (perfect participle τὸ ἀπολωλός, ‘the one standing lost’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) places ἐξ αὐτῶν before ἕν, whereas 𝔐 writes ἓν ἐξ αὐτῶν."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having found [it], he lays [it] upon his shoulders, rejoicing.",
+      "literary": "And when he finds it, he lifts it onto his shoulders in delight.",
+      "dynamic": "When you finally find it, you hoist it gladly onto your shoulders!",
+      "exegetical_note": "Carrying a weary or frightened full-grown sheep draped across the shepherd’s shoulders (cf. Isa 40:11; Ezek 34:11–16) turns hard physical rescue into pure gladness (χαίρων, ‘rejoicing’). Textual note: SR-GNT reads personal αὐτοῦ (𝔓⁷⁵, ℵ, B, L) vs. 𝔐 reflexive ἑαυτοῦ."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having come into the house, he calls-together the friends and the neighbors, saying to them, “Rejoice-with me, because I found my sheep, the [one] having-been-lost!”",
+      "literary": "Returning home, he gathers his friends and neighbors and says to them, “Rejoice with me, for I have found my sheep that was lost!”",
+      "dynamic": "Then, arriving home, you call your friends and neighbors together and shout, “Come celebrate with me—I found my lost sheep!”",
+      "exegetical_note": "Joy in Luke 15 is never solitary: compound συγκαλεῖ (‘summons together’) and Συγχάρητέ μοι (‘rejoice alongside me!’) invite the whole village—implicitly challenging the grumbling Pharisees to join heaven’s celebration instead of standing outside."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-15-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I say to you that in-this-way joy in heaven will be over one sinner repenting [changing-mind], [more] than over ninety-nine righteous [ones] who have no need of repentance.",
+      "literary": "I tell you, in just this way there will be more joy in heaven over one sinner who repents than over ninety-nine righteous people who need no repentance.",
+      "dynamic": "I tell you, in just the same way heaven bursts with far greater joy over one sinner who repents and turns back to God than over ninety-nine upright people who think they need no repentance.",
+      "exegetical_note": "Locks ἁμαρτωλός (‘sinner’) and μετανοέω / μετάνοια (‘repent / repentance’). Greek idiom omits μᾶλλον (‘more’) before comparative ἤ (a Semiticism). ‘Ninety-nine righteous people who have no need of repentance’ carries keen prophetic irony aimed at the self-assured critics of v. 2. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) places ἐν τῷ οὐρανῷ before ἔσται, whereas 𝔐 reverses the order."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Or what woman having ten drachmas, if she loses one drachma, does not light a lamp and sweep the house and seek diligently until she finds [it]?",
+      "literary": "Or suppose a woman has ten silver coins and loses one of them—does she not light a lamp, sweep the house, and search carefully until she finds it?",
+      "dynamic": "Or picture a woman who owns ten silver coins and misplaces one. Does she not light an oil lamp, sweep every corner of the house, and search carefully until she recovers it?",
+      "exegetical_note": "A silver δραχμή equaled roughly a day’s wage (equivalent to a Roman denarius); ten drachmas could represent a modest household savings or bridal headdress ornament. Windowless Palestinian stone houses had dark, beaten-earth or flagstone floors where a dropped coin vanished instantly without an oil lamp and broom. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads ἕως οὗ, whereas 𝔐 reads ἕως ὅτου."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having found [it], she calls-together [her] female-friends and neighbors, saying, “Rejoice-with me, because I found the drachma which I lost.”",
+      "literary": "And when she finds it, she gathers her women friends and neighbors and says, “Rejoice with me, for I have found the silver coin that I lost!”",
+      "dynamic": "The moment she spots it, she calls her women friends and neighbors together and says, “Celebrate with me—I found the silver coin I had lost!”",
+      "exegetical_note": "Feminine τὰς φίλας καὶ γείτονας (‘female friends and neighbors’) forms a deliberate gender-balanced pair with the shepherd’s male circle in v. 6—one of Luke’s hallmark literary devices highlighting women as full images of God’s searching grace. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads active συγκαλεῖ with one shared article, whereas 𝔐 reads middle συγκαλεῖται and repeats τάς before γείτονας."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-15-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In-this-way, I say to you, joy comes-to-be before the angels of God over one sinner repenting [changing-mind].’",
+      "literary": "In the same way, I tell you, there is joy in the presence of God’s angels over a single sinner who repents.’",
+      "dynamic": "In the exact same way, I tell you, joy erupts right in front of God’s angels over even one sinner who repents and turns back to God.’",
+      "exegetical_note": "Locks ἁμαρτωλός (‘sinner’) and μετανοέω (‘repent’). Reverential Jewish circumlocution ἐνώπιον τῶν ἀγγέλων τοῦ Θεοῦ (‘in the presence of God’s angels’) refers to God himself rejoicing amidst his heavenly court whenever a single lost person turns homeward. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) places verb γίνεται before χαρά, whereas 𝔐 orders χαρὰ γίνεται."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, ‘A certain man had two sons.",
+      "literary": "Then he said, ‘A man had two sons.",
+      "dynamic": "Jesus went on to tell them: ‘There was a man who had two sons.",
+      "exegetical_note": "Escalating from one in a hundred (v. 4) and one in ten (v. 8) to one of two, the opening words ‘a man had two sons’ announce from the first breath that the parable is equally about both brothers and the heart of their father."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the younger of them said to the father, “Father, give me the falling-due share of the estate [property].” And he divided to them [his] livelihood.",
+      "literary": "The younger of them said to his father, “Father, give me the portion of the property coming to me.” So the father divided his livelihood between them.",
+      "dynamic": "The younger son said to his father, “Father, hand over my portion of the family estate right now.” So the father split his whole livelihood between his two sons.",
+      "exegetical_note": "Under Deuteronomy 21:17, the elder son received a double portion (two-thirds) and the younger one-third. Demanding liquid payout while a father still lived amounted in ancient Jewish village culture to wishing the patriarch dead (cf. Sir 33:20–24). Notice Luke’s poignant shift from the son’s cold legal noun οὐσία (‘assets / property’) to τὸν βίον (‘his very life / livelihood’), which the father divides between both sons (αὐτοῖς). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads ὁ δὲ διεῖλεν, whereas 𝔐 reads Καὶ διεῖλεν."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after not many days, having gathered-together all-things, the younger son journeyed-abroad into a distant country, and there he scattered-abroad his estate, living unsavingly [wastefully].",
+      "literary": "Not many days later, the younger son gathered all he had, set out for a far-off land, and there scattered his fortune to the winds in wasteful excess.",
+      "dynamic": "Only a few days later, the younger son turned everything into cash, packed up, and traveled to a distant foreign land. There he blew through his entire fortune in unchecked indulgence.",
+      "exegetical_note": "Participle συναγαγὼν πάντα (‘converting everything into portable cash’) underscores his haste to sever ties with home. Verb διεσκόρπισεν (‘scattered / dispersed’) paired with NT hapax adverb ἀσώτως (literally ‘unsavingly / thriftlessly / in dissolute waste’) gave rise to the traditional English title ‘prodigal’ (wasteful). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads πάντα, whereas 𝔐 reads strengthened ἅπαντα."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now after he spent all-things, a severe famine came-to-be throughout that country, and he himself began to be-in-want.",
+      "literary": "Once he had spent everything, a fierce famine struck that entire region, and he himself began to fall into dire need.",
+      "dynamic": "Right after his money ran out completely, a brutal famine swept across that whole region, and he began to go hungry and destitute.",
+      "exegetical_note": "Genitive absolute Δαπανήσαντος δὲ αὐτοῦ πάντα (‘once he had spent every last coin’) highlights total bankruptcy colliding with regional disaster. Emphatic αὐτός (‘he himself’) marks his sudden plunge from wealthy spender to beggar. Textual note: SR-GNT (𝔓⁷⁵, ℵ, A, B, D, L) preserves Doric/Koine feminine λιμὸς ἰσχυρά (as in Luke 4:25; Acts 11:28), corrected to classical masculine ἰσχυρός in 𝔐."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having gone, he attached-himself to one of the citizens of that country, and he sent him into his fields to feed pigs.",
+      "literary": "So he went and attached himself to one of the citizens of that land, who sent him out into his fields to tend pigs.",
+      "dynamic": "Desperate, he went and latched onto one of the local landowners, who packed him off to his fields to feed hogs.",
+      "exegetical_note": "Passive ἐκολλήθη (‘glued / attached himself to’) conveys desperate clinging to an indifferent foreign citizen (πολίτης) who treats him as disposable labor. Tending swine—ritually unclean animals under Leviticus 11:7—would have horrified Jesus’s Jewish hearers as the nadir of covenantal exile and degradation."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was longing to be-filled from the carob-pods which the pigs were eating, and no one was giving [anything] to him.",
+      "literary": "He longed to fill himself with the carob pods the pigs were eating, yet no one gave him anything.",
+      "dynamic": "He was so famished that he wished he could eat the carob pods tossed to the hogs, yet nobody gave him a single scrap.",
+      "exegetical_note": "Carob pods (κεράτια, literally ‘little horns’ from Ceratonia siliqua) were tough, leathery seedpods fed to swine and eaten by humans only in extreme famine. Imperfects ἐπεθύμει (‘kept longing’) and ἐδίδου (‘kept giving’) depict grinding daily hunger and total isolation. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads χορτασθῆναι ἐκ (‘to be satisfied from’), whereas 𝔐 (A, W, 𝔐) amplifies colloquially to γεμίσαι τὴν κοιλίαν αὐτοῦ ἀπό (‘to fill his belly with’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet having come into himself, he said, “How many hired-workers of my father have-an-abundance of loaves, yet I here by famine am-perishing!",
+      "literary": "When he came to his senses, he said, “How many of my father’s hired workers have loaves to spare, while I am dying of hunger right here!",
+      "dynamic": "At last clarity broke in on him, and he thought, “How many of my father’s hired day-laborers have more food than they can eat, while I am starving to death out here!",
+      "exegetical_note": "Idiom Εἰς ἑαυτὸν ἐλθών (‘coming into himself’) signifies waking from folly to sober self-awareness. Hired day-laborers (μίσθιοι) ranked below household slaves in security, yet even they enjoyed overflowing bread (περισσεύονται ἄρτων) at his father’s estate. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads literary ἔφη, middle περισσεύονται, and adverb ὧδε (‘here’), whereas 𝔐 reads εἶπεν, active περισσεύουσιν, and omits ὧδε."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Having risen, I will journey to my father and will say to him, ‘Father, I sinned against heaven and before you;",
+      "literary": "I will get up and go back to my father, and tell him, ‘Father, I have sinned against heaven and in your presence;",
+      "dynamic": "I will get up, go home to my father, and tell him, ‘Father, I have sinned against heaven and against you.",
+      "exegetical_note": "‘Against heaven’ (εἰς τὸν οὐρανόν) is a classic Jewish reverential circumlocution for God (cf. 15:7), paired with ἐνώπιόν σου (‘in your sight’). The son’s confession echoes Pharaoh’s words in Exod 10:16 LXX while signaling sincere ownership of his guilt."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "no-longer am I worthy to be-called your son. Make me as one of your hired-workers.’”",
+      "literary": "I am no longer deserving to be called your son; treat me like one of your hired workers.’”",
+      "dynamic": "I no longer deserve to be called your son. Please just take me on as one of your hired workers.’”",
+      "exegetical_note": "By asking to become a paid day-laborer (μίσθιος) who lives off-estate and earns wages, the son hopes to work off his shame and perhaps gradually repay what he destroyed—still imagining grace through transactional merit. Textual note: SR-GNT (𝔓⁷⁵, ℵ, A, B, L) opens asyndetically with οὐκέτι, whereas 𝔐 prefixes καί."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having risen, he came toward his own father. Yet while he was still holding-away at-a-distance, his father saw him and was moved-with-compassion, and having run, he fell upon his neck and kissed him fervently.",
+      "literary": "So he got up and headed toward his father. While he was still far off, his father caught sight of him and was moved with compassion; he broke into a run, flung his arms around his neck, and covered him with kisses.",
+      "dynamic": "So he got up and made the journey home to his father. While he was still a long way down the road, his father spotted him, and his heart surged with deep compassion. He ran straight to him, threw his arms around his neck, and kissed him again and again.",
+      "exegetical_note": "Locks visceral σπλαγχνίζομαι (‘be moved with deep inward compassion’, Heb. rāḥam—occurring only 3× in Luke: 7:13, 10:33, and here!). Every action shatters ancient Mediterranean patriarchal dignity: scanning the horizon, hiking up his robes to sprint (δραμών) in public sight before villagers could jeer, embracing a filthy swineherd (echoing Jacob and Esau, Gen 33:4; Joseph and Jacob, Gen 46:29), and showering him with kisses (intensive compound κατεφίλησεν). Textual note: SR-GNT reads reflexive ἑαυτοῦ (𝔓⁷⁵, ℵ, B) vs. 𝔐 personal αὐτοῦ."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the son said to him, “Father, I sinned against heaven and before you; no-longer am I worthy to be-called your son.”",
+      "literary": "Then the son said to him, “Father, I have sinned against heaven and in your presence; I am no longer deserving to be called your son.”",
+      "dynamic": "The son began his speech: “Father, I have sinned against heaven and against you. I no longer deserve to be called your son—”",
+      "exegetical_note": "Dramatic textual crux: both SR-GNT (𝔓⁷⁵, A, L, W) and 𝔐 halt the son’s confession right here—the father’s overflowing love cuts him off before he can utter ‘make me like one of your hired workers’! Early codices ℵ, B, and D supply the closing plea from v. 19 (ποίησόν με ὡς ἕνα τῶν μισθίων σου), smoothing the speech into verbatim repetition. Separately, SR-GNT orders ὁ υἱὸς αὐτῷ without καί before οὐκέτι, whereas 𝔐 reads αὐτῷ ὁ υἱός and inserts καί."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the father said to his slaves, “Quickly bring-out a robe—the foremost [finest]—and clothe him, and put a ring on his hand and sandals on [his] feet;",
+      "literary": "But the father called to his slaves, “Quickly! Fetch the very best robe and dress him in it; put a ring on his hand and sandals on his feet.",
+      "dynamic": "Before he could say another word, his father ordered his slaves, “Hurry! Bring out the very finest robe in the house and put it on him! Slip a ring on his finger and put sandals on his feet!",
+      "exegetical_note": "Locks δοῦλος (‘slave’, parabolic household context—contrasted with hired day-laborers μίσθιοι in v. 19 and household boys παῖδες in v. 26). Every item restores full filial status: the foremost festive robe (στολὴν τὴν πρώτην, likely the father’s own best garment), a signet ring (δακτύλιον, symbol of family authority, cf. Gen 41:42), and sandals (distinguishing a free son from barefoot household slaves). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) preserves urgent adverb Ταχύ (‘Quickly!’) and anarthrous στολήν, whereas 𝔐 omits Ταχύ and reads τὴν στολήν."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and bring the grain-fed [fatted] calf, slaughter [it], and having eaten, let us celebrate;",
+      "literary": "Bring the grain-fed calf and slaughter it, and let us feast and celebrate!",
+      "dynamic": "Bring out the prize grain-fed calf and butcher it, so we can throw a grand feast and celebrate!",
+      "exegetical_note": "Meat was rarely eaten in first-century Galilee; a specially stalled, grain-fed calf (τὸν μόσχον τὸν σιτευτόν, from σῖτος ‘grain’) was kept for major weddings or village-wide banquets, signaling joyful community restoration. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) uses vivid twin imperatives φέρετε ... θύσατε (‘bring ... slaughter!’), smoothed in 𝔐 to participle ἐνέγκαντες ... θύσατε."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-15-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "because this son of mine was dead and came-back-to-life; he was having-been-lost and was found.” And they began to celebrate.",
+      "literary": "For this son of mine was dead and has returned to life; he had been lost, and now is found.” And they began to celebrate.",
+      "dynamic": "Because this son of mine was dead and has come back to life; he was lost and now he is found!” So the celebration got underway.",
+      "exegetical_note": "The father’s jubilant couplet links this third story directly back to the lost-and-found refrains of the sheep (v. 6) and silver coin (v. 9), deepening ‘lost and found’ into spiritual death and resurrection (νεκρὸς ἦν καὶ ἀνέζησεν). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads asyndetic ἦν ἀπολωλώς, whereas 𝔐 adds καί and transposes to ἀπολωλὼς ἦν."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now his older [elder] son was in [the] field; and as, coming, he drew-near to the house, he heard music [symphony] and dances.",
+      "literary": "Meanwhile his older son was out in the field. As he came back and drew near the house, he heard music and dancing.",
+      "dynamic": "Now the older son had been out working in the fields. As he walked back and neared the house, he heard lively music and the sound of dancing.",
+      "exegetical_note": "Locks πρεσβύτερος in its chronological age sense (‘older son’, strictly distinguished from institutional ‘elder’). Noun συμφωνία denotes an ensemble of instruments (or resonant festive piping) paired with χοροί (‘ring-dances’), confirming an exuberant village-wide feast already in full swing."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having summoned one of the household-servants [boys], he was inquiring what these-things might be.",
+      "literary": "Summoning one of the household servants, he asked what all this meant.",
+      "dynamic": "Calling over one of the young servants, he asked what on earth was going on.",
+      "exegetical_note": "Locks παῖς (‘household servant / boy’—distinct from δοῦλος ‘slave’ in v. 22 and μίσθιος ‘hired worker’ in v. 19). Imperfect ἐπυνθάνετο (‘kept asking’) paired with Luke’s refined classical potential optative τί ἂν εἴη ταῦτα (‘what these things could possibly mean’, 𝔓⁷⁵, ℵ, B, L; 𝔐 omits ἄν) captures the elder son’s puzzled suspicion."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to him, “Your brother has arrived, and your father slaughtered the grain-fed [fatted] calf because he received him back in-sound-health.”",
+      "literary": "The servant told him, “Your brother has come home, and your father has slaughtered the grain-fed calf because he has welcomed him back whole and unharmed.”",
+      "dynamic": "The servant replied, “Your brother has come back! And your father had the prize grain-fed calf butchered because he got him back alive and well.”",
+      "exegetical_note": "Locks literal singular ἀδελφός (‘brother’). Present ἥκει carries perfective force (‘has arrived and is here’), and participle ὑγιαίνοντα (‘healthy / safe / sound’, echoing Hebrew šālôm) celebrates the younger brother’s safe return—a joy that immediately triggers the older brother’s fury."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he became-angry and was not willing to go-in. So his father, having come-out, was appealing-to [urging] him.",
+      "literary": "Anger seized him, and he would not step inside; so his father went out and pleaded with him.",
+      "dynamic": "The older brother exploded with anger and refused to step inside. So his father walked right out of the party and pleaded with him.",
+      "exegetical_note": "Locks παρακαλέω (‘appeal to / urge / plead with’). Imperfect οὐκ ἤθελεν (‘kept refusing’) mirrors the Pharisees grumbling outside Jesus’s table fellowship (v. 2), while the father once again humbles himself—leaving his own banquet to go outside (ἐξελθών) and gently plead (imperfect παρεκάλει) with the resentful older son! Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads Ὁ δὲ πατήρ, whereas 𝔐 reads ὁ οὖν πατήρ."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet answering, he said to his father, “Behold, so many years I slave-for you, and never a commandment of yours did I bypass, and to me you never gave a young-goat so that with my friends I might celebrate!",
+      "literary": "But he answered his father, “Look! For all these years I have been slaving for you and never once transgressed a command of yours; yet to me you never gave even a young goat to celebrate with my friends.",
+      "dynamic": "Yet he snapped back at his father, “Look at all these years I have slaved away for you! I have never once ignored a single command of yours, and you have never even given me a young goat so I could throw a feast with my friends!",
+      "exegetical_note": "Locks ἰδού (‘behold / look’) and ἐντολή (‘commandment / command’). Notice the glaring absence of ‘Father!’ in his outburst—and his tragic choice of verb δουλεύω (‘I work like a slave for you’): though living in the father’s house, he views obedience as joyless servitude owed a wage (a mere kid goat, ἔριφος, far cheaper than a calf!). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) retains αὐτοῦ after πατρί, omitted by 𝔐."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet when this son of yours—the [one] having devoured your livelihood with prostitutes—came, you slaughtered for him the grain-fed [fatted] calf!”",
+      "literary": "Yet the moment this son of yours came home—the one who devoured your livelihood with prostitutes—you slaughtered the grain-fed calf for him!”",
+      "dynamic": "Yet the second this son of yours shows up—after devouring your entire livelihood on prostitutes—you go and butcher the prize grain-fed calf for him!”",
+      "exegetical_note": "With stinging contempt, the elder brother refuses to call him ‘my brother’, spitting out ὁ υἱός σου οὗτος (‘this son of yours’) and inventing a lurid accusation (μετὰ πορνῶν, ‘with prostitutes’—unmentioned in v. 13!) to blacken his return. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads τὸν σιτευτὸν μόσχον, whereas 𝔐 harmonizes word order to vv. 23 and 27 (τὸν μόσχον τὸν σιτευτόν)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to him, “Child, you are always with me, and all the [things] that [are] mine are yours.",
+      "literary": "The father said to him, “My child, you are always by my side, and all that belongs to me is yours.",
+      "dynamic": "His father answered gently, “My dear child, you are always here with me, and everything I own already belongs to you.",
+      "exegetical_note": "Responding to harsh anger with tender affection, the father addresses him as Τέκνον (‘My child / dear son’)—reassuring him that grace lavished on the prodigal diminishes nothing of his own secure inheritance (after the division of v. 12, the remaining estate already belonged legally to the elder son)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-15-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet to celebrate and to rejoice it-was-necessary [we had-to], because this brother of yours was dead and came-to-life, and [having-been] lost, was indeed found.”’",
+      "literary": "Yet it was necessary to celebrate and rejoice, because this brother of yours was dead and came to life; he had been lost, and now is found.”’",
+      "dynamic": "Yet we simply had to celebrate and burst with joy! This brother of yours was dead and has come back to life; he was lost, and now he is found!”’",
+      "exegetical_note": "Locks δεῖ (imperfect ἔδει, ‘it was necessary / had to be’—Luke’s signature word for God’s sovereign saving purpose!) and literal singular ἀδελφός (‘brother’): the father tenderly corrects ‘this son of yours’ (v. 30) to ὁ ἀδελφός σου οὗτος (‘this brother of yours’). Jesus leaves the parable deliberately open-ended, inviting the grumbling Pharisees and scribes (v. 2) to decide whether they will step inside the banquet. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads simple ἔζησεν and elliptical καὶ ἀπολωλὼς καὶ εὑρέθη, whereas 𝔐 harmonizes to v. 24 with ἀνέζησεν and ἀπολωλὼς ἦν."
+    }
+  ]
+}

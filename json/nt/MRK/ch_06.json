@@ -1,0 +1,606 @@
+{
+  "book_code": "MRK",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MRK-06-P1",
+      "title": "Rejection at Nazareth",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "MRK-06-P2",
+      "title": "The Sending Out of the Twelve",
+      "start_verse": 7,
+      "end_verse": 13
+    },
+    {
+      "id": "MRK-06-P3",
+      "title": "Herod’s Alarm and the Execution of John the Baptist",
+      "start_verse": 14,
+      "end_verse": 29
+    },
+    {
+      "id": "MRK-06-P4",
+      "title": "Return of the Apostles and the Feeding of the Five Thousand",
+      "start_verse": 30,
+      "end_verse": 44
+    },
+    {
+      "id": "MRK-06-P5",
+      "title": "Jesus Walks on the Sea",
+      "start_verse": 45,
+      "end_verse": 52
+    },
+    {
+      "id": "MRK-06-P6",
+      "title": "Healings in the Region of Gennesaret",
+      "start_verse": 53,
+      "end_verse": 56
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he went-out from-there, and he comes into his hometown [fatherland], and his disciples follow him.",
+      "literary": "He departed from there and returned to his own hometown, and his disciples followed him.",
+      "dynamic": "Jesus left that area and went back to his hometown, with his disciples following along.",
+      "exegetical_note": "Leaving the lakeside town of Capernaum, Jesus travels inland to τὴν πατρίδα αὐτοῦ (‘his hometown / native place’, Nazareth). Paired historical presents ἔρχεται and ἀκολουθοῦσιν are preserved in OAV and shifted to past tense in OLV/ODV. VAR-6.1: SR-GNT retains vivid historical present ἔρχεται (ℵ, B, C, L, Δ), smoothed to aorist ἦλθεν in 𝔐 (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Sabbath having come, he began to teach in the synagogue; and many, hearing, were being astounded, saying, ‘From-where to this-man [are] these [things]? And what [is] the wisdom given to this-man, and such powers [mighty-deeds] coming-to-be through his hands?",
+      "literary": "When the Sabbath came, he began to teach in the synagogue; and many who heard him were astounded, asking, ‘Where did this man get all this? What wisdom has been given to him, that such mighty works are wrought by his hands?",
+      "dynamic": "When the Sabbath arrived, he began teaching in the synagogue. Many of those listening were stunned and asked, ‘Where did this man get all this? What kind of wisdom has been given to him, and how are miracles like these happening through his hands?",
+      "exegetical_note": "The townspeople’s contemptuous demonstrative τούτῳ (‘to this fellow’) reveals suspicion rather than wonder: they cannot deny his wisdom (σοφία) or mighty works (δυνάμεις, locked glossary), yet they question their source. Imperfect passive ἐξεπλήσσοντο expresses growing, unsettled shock. VAR-6.2: SR-GNT reads διδάσκειν ἐν τῇ συναγωγῇ, repeated τούτῳ, and participial καὶ αἱ δυνάμεις τοιαῦται ... γινόμεναι (ℵ, B, L, Δ; 𝔓⁴⁵ extant at 6:2–3), whereas 𝔐 reorders ἐν τῇ συναγωγῇ διδάσκειν, substitutes αὐτῷ, and simplifies to finite καὶ δυνάμεις τοιαῦται ... γίνονται (A, C, W, 𝔐)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Is not this-man the artisan [carpenter], the son of Mary, and brother of James and Joses and Judas and Simon? And are not his sisters here with us?’ And they were taking-offense [being stumbled] at him.",
+      "literary": "Is this not the carpenter, the son of Mary and brother of James, Joses, Judas, and Simon? And are not his sisters here among us?’ And they took offense at him.",
+      "dynamic": "Isn’t this just the local craftsman, the son of Mary and the brother of James, Joses, Judas, and Simon? And don’t his sisters live right here among us?’ So they were deeply offended by him.",
+      "exegetical_note": "Noun ὁ τέκτων denotes a skilled artisan working in wood, stone, or construction—here Mark’s sole direct application of the trade to Jesus himself (compare Matt 13:55 ‘the carpenter’s son’). Naming him ‘the son of Mary’ (ὁ υἱὸς τῆς Μαρίας) without mentioning Joseph reflects either Joseph’s prior death or a subtle village slight, while listing four biological brothers (ἀδελφός, locked glossary) and unnamed sisters underscores his ordinary village familiarity. Imperfect passive ἐσκανδαλίζοντο (‘were being stumbled/offended’) marks mounting rejection. VAR-6.3: SR-GNT reads ὁ τέκτων, ὁ υἱὸς τῆς Μαρίας, καὶ ἀδελφὸς ... Ἰωσῆτος (B, D, L, Δ), whereas 𝔐 omits τῆς, reads ἀδελφὸς δὲ, and shortens to Ἰωσῆ (A, C, 𝔐); notably, 𝔓⁴⁵ (partly lacunose here, alongside f¹³) assimilates to Matt 13:55 with ὁ τοῦ τέκτονος υἱὸς καὶ Μαρίας (‘the son of the carpenter and of Mary’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus was saying to them, ‘A prophet is not without-honor, except in his hometown, and among his relatives, and in his own household.’",
+      "literary": "Then Jesus said to them, ‘A prophet is never without honor except in his own hometown, among his own kin, and in his own house.’",
+      "dynamic": "Jesus told them, ‘A prophet receives honor everywhere except in his own hometown, among his own relatives, and in his own family.’",
+      "exegetical_note": "Jesus’s proverb narrows in three tightening concentric circles—hometown (πατρίδι), extended kin (συγγενέσιν), and immediate household (οἰκίᾳ)—echoing the alienation of 3:21, 31–35 while claiming the mantle of Israel’s rejected prophets (προφήτης, locked glossary). VAR-6.4: SR-GNT opens with Καὶ ἔλεγεν and retains αὐτοῦ after συγγενέσιν (ℵ, B, C, L, Δ), whereas 𝔐 opens with Ἔλεγεν δὲ and omits the second αὐτοῦ (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was not able there to do not-even-one power [mighty-deed], except on a few sick-people, having laid [his] hands, he healed [them].",
+      "literary": "And he could perform no mighty work there, except that he laid his hands on a few sick people and healed them.",
+      "dynamic": "He could not perform any miracles there, other than placing his hands on a few sick people and healing them.",
+      "exegetical_note": "Mark’s strikingly candid statement οὐκ ἐδύνατο ... ποιῆσαι οὐδεμίαν δύναμιν (‘he was unable to do a single mighty work’, softened in Matt 13:58 to ‘did not do many’) reveals not a lack of divine power but that Jesus’s kingdom miracles are relational covenant acts rather than coerced spectacles forced upon defiant unbelief. Locked lemmas δύναμις (‘mighty work’) and θεραπεύω (‘healed’) govern the clause. VAR-6.5: SR-GNT reads unaugmented ἐδύνατο and word order ποιῆσαι οὐδεμίαν δύναμιν (ℵ, B, L, Δ), whereas 𝔐 reads augmented ἠδύνατο and οὐδεμίαν δύναμιν ποιῆσαι (A, C, D, W, 𝔐)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MRK-06-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he marveled because-of their unbelief. And he was going-around the villages in-a-circle, teaching.",
+      "literary": "And he marveled at their unbelief. Then he went round through the surrounding villages, teaching.",
+      "dynamic": "He was amazed at their stubborn unbelief. Then he made a circuit through the surrounding villages, teaching as he went.",
+      "exegetical_note": "Only twice in the Gospels is Jesus said to marvel (θαυμάζω)—at a Gentile centurion’s faith (Matt 8:10; Luke 7:9) and here at his own townspeople’s unbelief (ἀπιστία). Imperfect περιῆγεν (‘kept making a circuit’) launches an expanding rural teaching ministry. VAR-6.6: SR-GNT reads aorist ἐθαύμασεν (ℵ*, B, W), whereas 𝔐 reads imperfect ἐθαύμαζεν (A, C, D, L, 𝔐)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he summons the Twelve, and he began to send them out two [by] two, and he was giving to them authority [over] the unclean spirits.",
+      "literary": "He summoned the Twelve and began to send them out two by two, granting them authority over the unclean spirits.",
+      "dynamic": "Jesus called the Twelve together and began sending them out in pairs, giving them authority over impure spirits.",
+      "exegetical_note": "Distributive Semitism δύο δύο (‘two by two’) reflects the biblical requirement of two witnesses (Deut 19:15) as well as mutual support on the road. Imperfect ἐδίδου (‘kept bestowing’) delegates Jesus’s own ἐξουσία (‘authority’, locked glossary) over τῶν πνευμάτων τῶν ἀκαθάρτων (‘unclean spirits’, locked glossary). Narrative historical present προσκαλεῖται is preserved in OAV and shifted to past tense in OLV/ODV."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he commanded them so-that nothing they might take for [the] road except a staff only—no bread, no traveler’s-bag, no copper [coin] in the belt—",
+      "literary": "He instructed them to take nothing for the road except a walking staff alone—no bread, no satchel, no copper coins in their belts—",
+      "dynamic": "He instructed them to take nothing for the journey except a walking staff—no bread, no pack, and no money tucked into their belts—",
+      "exegetical_note": "The spare travel gear—staff (ῥάβδος) and sandals (v. 9), with no provisions—deliberately recalls Israel’s hasty Passover departure (Exod 12:11) and strips away self-sufficiency so the heralds rely wholly on God’s hospitality through receptive homes. Notice Mark permits a staff and sandals (unlike Matt 10:10; Luke 9:3). Noun πήρα denotes a beggar’s or traveler’s leather haversack; χαλκός (‘bronze/copper’) signifies small everyday coinage. VAR-6.8: SR-GNT orders μὴ ἄρτον, μὴ πήραν (‘no bread, no bag’, ℵ, B, C*, D, L, Δ), whereas 𝔐 reverses to μὴ πήραν, μὴ ἄρτον (A, W, 𝔐)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but having bound-on sandals, and ‘Do not put-on two tunics.’",
+      "literary": "but to wear sandals and not put on two tunics.",
+      "dynamic": "wearing only sandals on their feet and not taking an extra tunic.",
+      "exegetical_note": "Mark’s lively spoken syntax shifts abruptly mid-sentence from indirect discourse (accusative perfect participle ὑποδεδεμένους, ‘having strapped sandals beneath their feet’) into direct second-person imperative prohibition (μὴ ἐνδύσησθε δύο χιτῶνας, ‘do not wear two undergarments/tunics’, refusing an extra garment for warmth or status). VAR-6.9: SR-GNT writes unelided ἀλλά vs. 𝔐 elided ἀλλʼ."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was saying to them, ‘Wherever you may enter into a house, there be remaining until you go-out from-there.",
+      "literary": "He also told them, ‘Whenever you enter a house, stay there until you leave that place.",
+      "dynamic": "He went on to tell them, ‘Whenever you are welcomed into a home, stay in that same house until you leave that town.",
+      "exegetical_note": "Remaining with one host household (present imperative μένετε) prevents missionaries from trading up to wealthier patrons—preserving humility and gratitude in the village mission."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And whatever place may not welcome you nor hear you, going-out from-there, shake-off the dust underneath your feet as a testimony to them.’",
+      "literary": "And if any place will not welcome you or listen to you, as you depart from there, shake the dust off the soles of your feet as a testimony against them.’",
+      "dynamic": "And if any town refuses to welcome you or listen to your message, shake the dust from your feet as you leave, as a warning witness against them.’",
+      "exegetical_note": "Shaking dust off one’s feet (ἐκτινάξατε τὸν χοῦν) enacted a solemn prophetic gesture—analogous to devout Jews brushing Gentile soil from their shoes upon re-entering Israel—declaring that a town rejecting God’s heralds forfeits covenant privilege (εἰς μαρτύριον αὐτοῖς, ‘as a witness against/to them’). VAR-6.11: SR-GNT reads ὃς ἂν τόπος μὴ δέξηται (‘whatever place does not receive’) and ends concisely at αὐτοῖς (ℵ, B, C, D, L, W, Δ), whereas 𝔐 reads ὅσοι ἂν μὴ δέξωνται (‘whoever does not receive’) and appends a lengthy judgment clause harmonized from Matt 10:15: Ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως, ἢ τῇ πόλει ἐκείνῃ (‘Truly I say to you, it will be more bearable for Sodom or Gomorrah on the day of judgment than for that city’, A, 𝔐)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having gone-out, they proclaimed [heralded] so-that [people] should be repenting.",
+      "literary": "So they went out and proclaimed that people should repent.",
+      "dynamic": "So they set out and publicly announced that people should repent.",
+      "exegetical_note": "The apostles mirror Jesus’s own inaugural proclamation (1:14–15), pairing locked lemmas κηρύσσω (‘proclaim / herald’) and μετανοέω (‘repent’). VAR-6.12: SR-GNT reads aorist ἐκήρυξαν and present subjunctive μετανοῶσιν (ℵ, B, L, Δ), whereas 𝔐 reads imperfect ἐκήρυσσον and aorist subjunctive μετανοήσωσιν (A, C, D, W, 𝔐)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MRK-06-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And many demons they were casting-out, and they were anointing with olive-oil many sick-people and were healing [them].",
+      "literary": "They cast out many demons, and anointed with oil many who were sick and healed them.",
+      "dynamic": "They drove out many demons and anointed many sick people with olive oil, healing them.",
+      "exegetical_note": "Three coordinated descriptive imperfects (ἐξέβαλλον ... ἤλειφον ... ἐθεράπευον) summarize an active, repeated ministry of liberation and healing across Galilee. Anointing the sick with olive oil (ἤλειφον ἐλαίῳ, unique in the Gospels to Mark; cf. Jas 5:14) served both as a familiar Mediterranean restorative remedy and as a tangible sign of divine consecration and healing. Locked lemmas δαιμόνιον, ἐκβάλλω, and θεραπεύω are strictly observed."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And King Herod heard—for his name became well-known—and he was saying, ‘John the [one] baptizing has been raised from [the] dead, and because-of this the powers are at-work in him.’",
+      "literary": "King Herod heard of it, for Jesus’s name had become widely known; and he said, ‘John the Baptizer has been raised from the dead, and for this reason these powers are at work in him.’",
+      "dynamic": "King Herod caught wind of all this, because Jesus’s name had become famous everywhere. Herod declared, ‘John the Baptizer has been raised back to life—that is why these miraculous powers are working through him!’",
+      "exegetical_note": "Herod Antipas—technically tetrarch of Galilee and Perea (4 BCE–39 CE), though popularly styled ‘king’ (ὁ βασιλεύς) as his father Herod the Great had been—reacts with haunted dread to Jesus’s surging fame (φανερὸν ... τὸ ὄνομα αὐτοῦ). Notice Mark’s participial title Ἰωάννης ὁ βαπτίζων (‘John the Baptizer / the one baptizing’) and locked lemmas ἐγείρω (divine passive) and δύναμις (‘powers’). VAR-6.14: SR-GNT reads singular ἔλεγεν (A, C, L, W, 𝔐; note B and D read plural ἔλεγον ‘people were saying’) and perfect passive ἐγήγερται (‘has been raised [and lives]’, ℵ, B, L, Δ), whereas 𝔐 reads aorist passive ἐκ νεκρῶν ἠγέρθη (A, C, 𝔐)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But others were saying, ‘Elijah he is’; and others were saying, ‘A prophet, like one of the prophets.’",
+      "literary": "Others, however, said, ‘He is Elijah.’ Still others said, ‘He is a prophet, like one of the prophets of old.’",
+      "dynamic": "Others claimed, ‘He is Elijah!’ Still others said, ‘He is a prophet, just like one of the prophets of ancient times.’",
+      "exegetical_note": "Popular estimates foreshadow the Caesarea Philippi survey in 8:28: some identify Jesus with returning Elijah promised in Mal 4:5 (3:23 LXX), while others see an authentic prophet (προφήτης, locked glossary) standing in the classical line of Israel’s messengers. VAR-6.15: SR-GNT includes δέ after the first Ἄλλοι and omits ἐστίν after Προφήτης (ℵ, B, C, L, Δ), whereas 𝔐 omits the first δέ and supplies ἐστίν (‘He is a prophet’, A, 𝔐)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But having heard, Herod was saying, ‘Whom I myself beheaded, John—this-one was raised!’",
+      "literary": "Yet when Herod heard this, he insisted, ‘John, whom I beheaded, has been raised!’",
+      "dynamic": "Yet when Herod heard those rumors, he kept insisting, ‘It is John, the very man I had beheaded—he has been raised to life!’",
+      "exegetical_note": "Guilt-stricken emphatic pronoun ἐγώ (‘whom I myself beheaded’) paired with imperfect ἔλεγεν (‘kept saying / insisting’) exposes Herod’s tormented conscience, launching Mark’s sole extended flashback (vv. 17–29) that dramatically prefigures Jesus’s own passion and burial. VAR-6.16: SR-GNT preserves terse, breathless phrasing ὁ Ἡρῴδης ἔλεγεν ... οὗτος ἠγέρθη (ℵ, B, L, Δ; 𝔓⁴⁵ extant at 6:16–25), whereas 𝔐 reads Ἡρῴδης εἶπεν and expands to οὗτός ἐστιν· αὐτὸς ἠγέρθη ἐκ νεκρῶν (‘it is he; he himself has been raised from the dead’, A, C, 𝔐)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For Herod himself, having sent, seized John and bound him in prison on-account-of Herodias, the wife of Philip his brother, because her he married.",
+      "literary": "For Herod himself had sent men to arrest John and bind him in prison on account of Herodias, the wife of his brother Philip, because he had married her.",
+      "dynamic": "For Herod himself had ordered John arrested and thrown in chains into prison because of Herodias, his brother Philip’s wife, whom Herod had married.",
+      "exegetical_note": "Herod Antipas had divorced the daughter of Nabataean king Aretas IV to marry his niece Herodias, who left her husband—Antipas’s half-brother Herod (called Philip in Mark and Matthew; Josephus, Ant. 18.109–110, 136 notes that Herod the Great had multiple sons, including this private citizen in Rome). Josephus (Ant. 18.119) locates John’s imprisonment at the desert fortress of Machaerus east of the Dead Sea."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For John was saying to Herod, ‘It is not lawful for you to have the wife of your brother.’",
+      "literary": "For John had repeatedly told Herod, ‘It is not lawful for you to have your brother’s wife.’",
+      "dynamic": "John had been telling Herod directly, ‘Under God’s Law, it is unlawful for you to take your brother’s wife as your own.’",
+      "exegetical_note": "Imperfect Ἔλεγεν indicates John’s fearless, repeated prophetic confrontation—recalling Elijah rebuking Ahab and Jezebel (1 Kgs 21)—grounded in Lev 18:16 and 20:21, which strictly forbade marrying a living brother’s wife."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Herodias was holding-a-grudge against him and was wanting to kill him, and she was not able;",
+      "literary": "So Herodias nursed a bitter grudge against him and longed to have him put to death, yet she could not;",
+      "dynamic": "Herodias carried a fierce grudge against John and wanted him dead, yet she could not find a way to do it,",
+      "exegetical_note": "Rare idiom ἐνεῖχεν αὐτῷ (literally ‘held it in against him’, cf. Gen 49:23 LXX; Luke 11:53) expresses entrenched vindictive malice; three imperfects (ἐνεῖχεν ... ἤθελεν ... οὐκ ἠδύνατο) portray a simmering stalemate awaiting an opportune trap."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for Herod was fearing John, knowing him [to be] a righteous and holy man, and he was keeping him safe; and having heard him, he was greatly perplexed, and gladly he was hearing him.",
+      "literary": "for Herod stood in awe of John, knowing him to be a righteous and holy man, and kept him under protection. Whenever he listened to him, he was deeply perplexed, yet he listened to him gladly.",
+      "dynamic": "because Herod stood in awe of John, recognizing him as an upright and holy man, and kept him safely guarded. Listening to John left Herod deeply conflicted, yet he still loved to hear him speak.",
+      "exegetical_note": "VAR-6.20: A major Markan textual crux! SR-GNT follows ℵ, B, L, W, and Θ in reading πολλὰ ἠπόρει (‘was greatly perplexed / torn at a loss’), vividly depicting Antipas’s psychological conflict between moral admiration and compromise. The Byzantine Majority (A, C, D, 𝔐) reads πολλὰ ἐποίει (‘did many things [heeding him]’), an easy transcription shift (ΗΠΟΡΕΙ → ΕΠΟΙΕΙ) that flattens Mark’s razor-sharp irony. Notice the cluster of imperfects (ἐφοβεῖτο, συνετήρει, ἠπόρει, ἤκουεν) portraying an ongoing uneasy relationship."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And an opportune day having come, when Herod on his birthday-feast made a banquet for his high-officials and the military-tribunes and the foremost [men] of Galilee,",
+      "literary": "At last an opportune day arrived, when Herod held a birthday banquet for his courtiers, his military commanders, and the leading men of Galilee.",
+      "dynamic": "Finally the ideal moment came: on his birthday, Herod threw a lavish banquet for his top officials, military commanders, and the leading figures of Galilee.",
+      "exegetical_note": "Adjective εὔκαιρος (‘opportune’) is charged with irony—opportune for Herodias’s lethal vengeance! Hellenistic birthday banquets (γενέσια, originally pagan royal celebrations) gather three elite tiers: civic magnates (μεγιστᾶνες), senior commanders (χιλίαρχοι, ‘commanders of a thousand’ / tribunes), and Galilean notables (πρῶτοι). VAR-6.21: SR-GNT reads aorist ἐποίησεν (ℵ, B, C*, L, Δ), whereas 𝔐 reads imperfect ἐποίει (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and his daughter Herodias having come-in and having danced, she pleased Herod and the [ones] reclining-with [him]. And the king said to the little-girl, ‘Ask me whatever you may wish, and I shall give [it] to you.’",
+      "literary": "When his daughter Herodias came in and danced, she delighted Herod and his dinner guests. Then the king said to the girl, ‘Ask me for whatever you wish, and I will give it to you.’",
+      "dynamic": "When his daughter Herodias came in and danced, she charmed Herod and all his banquet guests. So the king told the girl, ‘Ask me for anything you want, and I will give it to you!’",
+      "exegetical_note": "VAR-6.22: A famous and difficult Markan text-critical crux! SR-GNT follows the earliest Alexandrian and Western witnesses (ℵ, B, D, L, Δ) in reading τῆς θυγατρὸς αὐτοῦ Ἡρῳδιάδος (‘his daughter Herodias’), whereas the Byzantine Majority (A, C, W, Θ, 𝔐) reads τῆς θυγατρὸς αὐτῆς τῆς Ἡρῳδιάδος (‘the daughter of Herodias herself’, matching the family genealogy recorded by Josephus, Ant. 18.136, where Herodias’s daughter by Philip—thus Antipas’s stepdaughter and grandniece—is named Salome). Textual critics weigh two possibilities for the harder reading αὐτοῦ Ἡρῳδιάδος: either Antipas’s stepdaughter also bore her mother’s dynastic name Herodias and was loosely styled ‘his daughter’, or an early copyist shifted αὐτῆς τῆς to αὐτοῦ; SR-GNT preserves the harder earliest reading faithfully, while 𝔐 also turns finite ἤρεσεν ... Ὁ δὲ βασιλεὺς εἶπεν (ℵ, B, C*, L) into participial καὶ ἀρεσάσης ... εἶπεν ὁ βασιλεύς (A, W, 𝔐). Noun κοράσιον (‘young girl’, the same word used of Jairus’s twelve-year-old daughter in 5:41–42) highlights her youth."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he swore to her, ‘Whatever you may ask me, I shall give to you, up-to half of my kingdom.’",
+      "literary": "And he swore an oath to her, ‘Whatever you ask of me I will give you, even up to half of my kingdom.’",
+      "dynamic": "He even sealed his promise with an oath: ‘Whatever you ask of me, I will give it to you—even half of my kingdom!’",
+      "exegetical_note": "Herod’s drunken boast ‘up to half of my kingdom’ (ἕως ἡμίσους τῆς βασιλείας μου, locked glossary βασιλεία) consciously echoes King Ahasuerus’s grand gesture to Esther (Esth 5:3, 6; 7:2)—with bitter irony, since Esther used the offer to save God’s people whereas Herodias exploits it to murder a prophet. VAR-6.23: SR-GNT orders αἰτήσῃς με (B, L, Δ) vs. 𝔐 με αἰτήσῃς (ℵ, A, C, D, W, 𝔐); some early witnesses (ℵ, B, C, L) also add πολλά (‘solemnly/repeatedly’) after ὤμοσεν αὐτῇ, absent in SR-GNT and 𝔐."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having gone-out, she said to her mother, ‘What shall I ask?’ And she said, ‘The head of John the [one] baptizing.’",
+      "literary": "Going out, she asked her mother, ‘What should I ask for?’ And she answered, ‘The head of John the Baptizer.’",
+      "dynamic": "She stepped outside and asked her mother, ‘What should I ask for?’ Her mother answered, ‘The head of John the Baptizer.’",
+      "exegetical_note": "Herodias wastes not a second—demanding no gold or estates, only John’s severed head. VAR-6.24: SR-GNT reads Καὶ ἐξελθοῦσα, deliberative aorist subjunctive αἰτήσωμαι, and Mark’s participial epithet τοῦ βαπτίζοντος (‘the one baptizing’, matching 6:14; ℵ, B, L, Δ), whereas 𝔐 reads Ἡ δὲ ἐξελθοῦσα, future indicative αἰτήσομαι, and τοῦ βαπτιστοῦ (‘the Baptist’, A, C, D, W, 𝔐, harmonizing with v. 25)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having come-in immediately with haste to the king, she asked, saying, ‘I will that right-now you give to me on a platter the head of John the Baptist.’",
+      "literary": "At once she hurried back in to the king and made her request, saying, ‘I want you to give me right now, on a platter, the head of John the Baptist.’",
+      "dynamic": "Immediately she rushed back in to the king and demanded, ‘I want you to bring me the head of John the Baptist on a platter—right now!’",
+      "exegetical_note": "Her frantic urgency piles up three rapid markers—εὐθύς (‘immediately’, locked glossary), μετὰ σπουδῆς (‘with haste’), and ἐξαυτῆς (‘at this very hour / right now’)—while adding the macabre touch ἐπὶ πίνακι (‘on a banquet serving dish’) so Herod has no time to reconsider. VAR-6.25: SR-GNT reads εὐθύς and word order ἐξαυτῆς δῷς μοι (ℵ, B, L, Δ; 𝔓⁴⁵ extant here), whereas 𝔐 reads εὐθέως and μοι δῷς ἐξαυτῆς (A, C, D, W, 𝔐)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having become deeply-grieved, the king, because-of the oaths and the [ones] reclining-with [him], did not will to refuse her.",
+      "literary": "The king was deeply distressed, yet because of his oaths and his dinner guests, he was unwilling to refuse her.",
+      "dynamic": "The king was sick with grief, yet because of the oaths he had sworn in front of his guests, he refused to turn her down.",
+      "exegetical_note": "Adjective περίλυπος (‘encompassed with grief’, recurring in Mark only of Jesus’s anguish in Gethsemane, 14:34!) exposes the hollow tragedy of honor-shame cowardice: Antipas values saving face before his elite guests (τοὺς συνανακειμένους) above a righteous man’s life. Verb ἀθετέω means ‘set aside, nullify, break faith with’. VAR-6.26: Minor word-order diff ἀθετῆσαι αὐτήν (SR-GNT: ℵ, B, C, L, Δ) vs. αὐτὴν ἀθετῆσαι (𝔐: A, D, W, 𝔐)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately, having sent an executioner [guardsman], the king commanded [him] to bring his head. And having gone-off, he beheaded him in the prison,",
+      "literary": "At once the king dispatched an executioner with orders to bring John’s head. The soldier went and beheaded him in the prison,",
+      "dynamic": "Immediately the king sent an executioner with orders to bring back John’s head. The guard went to the prison, beheaded John,",
+      "exegetical_note": "Latin military loanword σπεκουλάτωρ (speculator, originally a Roman scout/courier who also served monarchs as an armed bodyguard and executioner) underscores Mark’s Roman provenance. VAR-6.27–28: SR-GNT reads εὐθύς, active infinitive ἐνέγκαι (‘to bring’), and includes Καὶ ἀπελθών, ἀπεκεφάλισεν αὐτὸν ἐν τῇ φυλακῇ inside v. 27 (ℵ, B, C, L, Δ), whereas 𝔐 reads εὐθέως, passive infinitive ἐνεχθῆναι (‘to be brought’), and shifts Ὁ δὲ ἀπελθὼν ἀπεκεφάλισεν αὐτὸν ἐν τῇ φυλακῇ to open v. 28 (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he brought his head on a platter and gave it to the little-girl, and the little-girl gave it to her mother.",
+      "literary": "and brought his head on a platter and handed it to the girl, and the girl gave it to her mother.",
+      "dynamic": "and carried his head back on a serving platter. He handed it to the girl, and she presented it to her mother.",
+      "exegetical_note": "Mark’s restrained, unadorned paratactic cadence—passing the gruesome trophy from executioner to girl to mother—lets the moral horror speak for itself without commentary. VAR-6.28: As noted in v. 27, 𝔐 begins v. 28 with Ὁ δὲ ἀπελθὼν ἀπεκεφάλισεν αὐτὸν ἐν τῇ φυλακῇ (placed at the close of v. 27 in SR-GNT)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MRK-06-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having heard, his disciples came and took-up his corpse and laid it in a tomb.",
+      "literary": "When his disciples heard of it, they came, took away his body, and laid it in a tomb.",
+      "dynamic": "When John’s disciples learned what had happened, they came, collected his body, and laid it in a tomb.",
+      "exegetical_note": "Both noun πτῶμα (‘fallen body / corpse’) and the reverent burial (ἦραν ... καὶ ἔθηκαν αὐτὸ ἐν μνημείῳ) closely mirror Joseph of Arimathea’s burial of Jesus in 15:45–46—marking John’s martyrdom as the dark forerunner of the Messiah’s own rejection."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the apostles gather-together to Jesus, and they reported to him all [things], whatever they did and whatever they taught.",
+      "literary": "The apostles gathered back to Jesus and reported to him all that they had done and all that they had taught.",
+      "dynamic": "The apostles returned to Jesus and told him everything they had done and taught.",
+      "exegetical_note": "Returning from the mission launched in 6:7–13 (closing the Markan intercalation around John’s execution), the Twelve are designated οἱ ἀπόστολοι (‘the apostles / commissioned envoys’, locked glossary—occurring in Mark only here and 3:14). Narrative historical present συνάγονται is preserved in OAV and shifted to past tense in OLV/ODV. VAR-6.30: SR-GNT omits καί before the first ὅσα (ℵ, B, C*, L, Δ), whereas 𝔐 reads πάντα, καὶ ὅσα ἐποίησαν καὶ ὅσα ἐδίδαξαν (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he says to them, ‘Come, you yourselves privately into a desolate place, and rest a little.’ For the [ones] coming and the [ones] going were many, and not-even to eat were they having-opportunity.",
+      "literary": "He said to them, ‘Come away by yourselves to a desolate place and rest awhile.’ For many were coming and going, and they did not even have leisure to eat.",
+      "dynamic": "Jesus said to them, ‘Come away with me by yourselves to a quiet, deserted place and get some rest.’ So many people were constantly coming and going that they did not even have a chance to eat.",
+      "exegetical_note": "Emphatic ὑμεῖς αὐτοὶ κατʼ ἰδίαν (‘you yourselves privately’) expresses Jesus’s tender pastoral concern for his exhausted emissaries. Note ἔρημον τόπον (‘desolate / wilderness place’) evokes Israel’s Exodus wilderness where God fed his people with manna (Exod 16). Historical present λέγει is kept in OAV and converted to past tense in OLV/ODV. VAR-6.31: SR-GNT preserves historical present λέγει and aorist imperative ἀναπαύσασθε (ℵ, B, D, L, Δ), whereas 𝔐 reads aorist εἶπεν and present imperative ἀναπαύεσθε (A, W, 𝔐)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they went-away in the boat into a desolate place privately.",
+      "literary": "So they departed by boat to a desolate place by themselves.",
+      "dynamic": "So they set out alone in the boat for a secluded spot.",
+      "exegetical_note": "VAR-6.32: SR-GNT reads ἐν τῷ πλοίῳ εἰς ἔρημον τόπον (ℵ, B, D, L, Δ), whereas 𝔐 reorders and omits ἐν: εἰς ἔρημον τόπον τῷ πλοίῳ (A, W, 𝔐)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they saw them going-away, and many recognized [them], and on-foot from all the towns they ran-together there and arrived-ahead-of them.",
+      "literary": "Yet many saw them departing and recognized them; and they ran there on foot from all the towns and arrived ahead of them.",
+      "dynamic": "Many people, however, saw them leaving and recognized who they were. Running on foot along the shore from all the surrounding towns, they actually got there ahead of them.",
+      "exegetical_note": "Rounding the northern curve of the Sea of Galilee on foot (πεζῇ), eager crowds outpace the boat sailing close to shore and greet Jesus before he even steps out. VAR-6.33: SR-GNT concisely reads ἐπέγνωσαν πολλοί and ends at προῆλθον αὐτούς (ℵ, B, L, Δ), whereas 𝔐 supplies explicit object αὐτόν (‘recognized him’) and appends καὶ συνῆλθον πρὸς αὐτόν (‘and came together to him’, A, 𝔐)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having stepped-out, he saw a great crowd and was moved-with-compassion upon them, because they were like sheep not having a shepherd; and he began to teach them many [things].",
+      "literary": "When he stepped ashore, he saw a vast crowd, and he was moved with compassion for them, for they were as sheep lacking a shepherd; and he began teaching them many things.",
+      "dynamic": "When Jesus stepped out of the boat and saw the huge crowd waiting, he felt deep compassion for them, because they were like sheep without a shepherd. So he began teaching them many things.",
+      "exegetical_note": "Visceral verb ἐσπλαγχνίσθη (σπλαγχνίζομαι, locked glossary—literally stirred in one’s deepest inward being) transforms an interrupted retreat into messianic shepherding. The phrase ὡς πρόβατα μὴ ἔχοντα ποιμένα (‘like sheep without a shepherd’) directly recalls Num 27:17 (Moses praying for Joshua as Israel’s shepherd), 1 Kgs 22:17, and Ezek 34:5–23 (God promising to shepherd Israel himself through his Davidic Shepherd)—a deliberate foil to the decadent, bloodstained king Herod Antipas in vv. 14–29! VAR-6.34: SR-GNT omits ὁ Ἰησοῦς and reads ἐπʼ αὐτούς (ℵ, B, L, Δ), whereas 𝔐 inserts ὁ Ἰησοῦς and reads dative ἐπʼ αὐτοῖς (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And already a late [much] hour having come, his disciples having approached him were saying, ‘Desolate is the place, and already [the] hour [is] late;",
+      "literary": "When the hour had already grown late, his disciples came up to him and said, ‘This is a desolate place, and the day is already far spent;",
+      "dynamic": "By now it was getting quite late, so his disciples came to him and said, ‘This is a remote place, and the hour is already late.",
+      "exegetical_note": "Idiomatic Greek ὥρα πολλή (literally ‘much hour’, meaning late afternoon advancing toward sunset) heightens the practical crisis. VAR-6.35: SR-GNT reads imperfect ἔλεγον (ℵ, B, L, Δ), whereas 𝔐 reads historical present λέγουσιν (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "dismiss them, so-that having gone-away into the surrounding farms and villages, they may buy for themselves something to eat.’",
+      "literary": "send them away so that they may go into the surrounding countryside and villages and buy themselves something to eat.’",
+      "dynamic": "Send the crowd away so they can go to the nearby farms and villages and buy themselves something to eat.’",
+      "exegetical_note": "VAR-6.36: SR-GNT preserves concise τί φάγωσιν (‘something to eat’, ℵ, B, D, L, Δ; 𝔓⁴⁵ extant at 6:36–50), whereas 𝔐 expands to ἄρτους· τί γὰρ φάγωσιν οὐκ ἔχουσιν (‘bread, for they have nothing to eat’, A, W, 𝔐)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he, answering, said to them, ‘Give to them you yourselves to eat.’ And they say to him, ‘Having gone-away, should we buy two-hundred denarii [worth] of loaves and shall we give to them to eat?’",
+      "literary": "Yet he answered them, ‘Give them something to eat yourselves.’ And they asked him, ‘Should we go and spend two hundred denarii on loaves to give them to eat?’",
+      "dynamic": "Jesus answered them, ‘You give them something to eat.’ They protested, ‘Do you expect us to go and spend two hundred silver coins—nearly eight months’ wages—on bread to feed all these people?’",
+      "exegetical_note": "Emphatic pronoun ὑμεῖς (‘you yourselves give them to eat’) echoes Elisha’s command in 2 Kgs 4:42–44 (‘Give it to the people and let them eat’). One denarius was a standard day’s wage for a rural laborer (Matt 20:2), making two hundred denarii roughly seven to eight months’ earnings—an impossibly staggering sum for the disciples’ purse. Historical present λέγουσιν is preserved in OAV and shifted to past tense in OLV/ODV. VAR-6.37: SR-GNT reads future indicative δώσομεν (ℵ, B, L, Δ), whereas 𝔐 reads parallel aorist subjunctive δῶμεν (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he says to them, ‘How-many loaves do you have? Go, see.’ And having found-out, they say, ‘Five, and two fish.’",
+      "literary": "He asked them, ‘How many loaves do you have? Go and see.’ When they had found out, they answered, ‘Five, and two fish.’",
+      "dynamic": "‘How many loaves do you have?’ he asked. ‘Go and check.’ After checking, they reported back, ‘Five loaves, and two fish.’",
+      "exegetical_note": "Asyndetic imperatives Ὑπάγετε, ἴδετε (‘Go, see!’) capture Mark’s clipped, urgent dialogue, and dual historical presents λέγει ... λέγουσιν are kept in OAV and rendered past tense in OLV/ODV. VAR-6.38: SR-GNT omits καί between Ὑπάγετε and ἴδετε (ℵ, B, D, L, Δ), whereas 𝔐 inserts καί (A, W, 𝔐)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he commanded them to seat-down all [in] banquet-groups [by] banquet-groups upon the green grass.",
+      "literary": "Then he directed them to have everyone sit down in dining companies upon the green grass.",
+      "dynamic": "Then Jesus instructed them to have all the people sit down in dining groups on the fresh green grass.",
+      "exegetical_note": "Distributive συμπόσια συμπόσια (literally ‘drinking/banquet parties by banquet parties’) transforms the desolate wilderness into a joyful messianic feast, while the eyewitness detail ἐπὶ τῷ χλωρῷ χόρτῳ (‘upon the green grass’) locates the scene in Galilean springtime (near Passover, cf. John 6:4) and subtly evokes Ps 23:2 (‘he makes me lie down in green pastures’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they reclined [in] garden-beds [by] garden-beds, by hundreds and by fifties.",
+      "literary": "So they sat down in ordered rows like garden beds, by hundreds and by fifties.",
+      "dynamic": "So the people arranged themselves in neat groups of hundreds and fifties, looking like colorful garden beds.",
+      "exegetical_note": "Vivid pictorial noun πρασιαὶ πρασιαί (literally ‘garden plots / vegetable beds’—an unforgettable visual metaphor of bright cloaks grouped across green hillside grass!) combines with the arrangement by hundreds and fifties (κατὰ ἑκατὸν καὶ κατὰ πεντήκοντα) to echo Moses’s wilderness organization of Israel in Exod 18:21, 25 and Deut 1:15 (and the Qumran messianic banquet order, 1QSa 2:11–22). VAR-6.40: SR-GNT reads preposition κατά twice (ℵ, B, D), whereas 𝔐 reads distributive ἀνά twice (A, L, W, 𝔐)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having taken the five loaves and the two fish, having looked-up into heaven, he blessed and broke-in-pieces the loaves, and he was giving [them] to his disciples so-that they might set-[them]-before them; and the two fish he divided for all.",
+      "literary": "Taking the five loaves and the two fish, he looked up to heaven, blessed them, broke the loaves, and kept giving them to his disciples to set before the people; and he divided the two fish among them all.",
+      "dynamic": "Taking the five loaves and the two fish, Jesus looked up toward heaven, spoke a blessing, broke the loaves, and kept handing them to his disciples to distribute to the crowd. He also divided the two fish among everyone.",
+      "exegetical_note": "Four classic Jewish table verbs—λαβών (‘took’), εὐλόγησεν (‘blessed [God]’, reciting the standard Hebrew bĕrākâ: ‘Blessed are You, LORD our God, King of the universe, who brings forth bread from the earth’), κατέκλασεν (‘broke’), and imperfect ἐδίδου (‘kept giving’, capturing continuous miraculous supply!)—explicitly anticipate the Last Supper sequence in Mark 14:22. VAR-6.41: SR-GNT reads present subjunctive παρατιθῶσιν (continuous serving, ℵ, B, L, Δ), whereas 𝔐 reads aorist subjunctive παραθῶσιν (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all ate and were fully-satisfied.",
+      "literary": "All of them ate and were completely satisfied.",
+      "dynamic": "Everyone ate until they had all they wanted.",
+      "exegetical_note": "Verb χορτάζω (originally ‘feed to the full with fodder’, in Koine ‘eat one’s fill / be thoroughly satisfied’, cf. 7:27; 8:4, 8) emphasizes abundant messianic fullness rather than meager scraps."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they took-up broken-pieces, twelve basketfuls, and [some] from the fish.",
+      "literary": "And they gathered up twelve basketfuls of broken pieces of bread, as well as leftovers from the fish.",
+      "dynamic": "Afterward they collected twelve baskets full of leftover pieces of bread and fish.",
+      "exegetical_note": "Twelve wicker travel baskets (κόφινοι—specifically the smaller Jewish hand-baskets distinguished by Mark in 8:19–20 from the seven large Gentile hampers σπυρίδες of 8:8!) symbolize Israel’s twelve tribes nourished anew in the wilderness. VAR-6.43: SR-GNT reads accusative κλάσματα δώδεκα κοφίνων πληρώματα (‘broken pieces, the full contents of twelve baskets’, ℵ, B, L, Δ), whereas 𝔐 smooths to genitive κλασμάτων δώδεκα κοφίνους πλήρεις (‘twelve baskets full of broken pieces’, A, D, W, 𝔐)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MRK-06-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [ones] having eaten the loaves were five-thousand men.",
+      "literary": "Those who had eaten the loaves numbered five thousand men.",
+      "dynamic": "Five thousand men had eaten from those loaves.",
+      "exegetical_note": "Specifically counting πεντακισχίλιοι ἄνδρες (‘five thousand adult men’, without counting women and children as Matt 14:21 explicitly notes) emphasizes the sheer magnitude of the messianic wilderness host."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And immediately he compelled his disciples to step-into the boat and to go-ahead to the other-side toward Bethsaida, while he himself dismisses the crowd.",
+      "literary": "Immediately he compelled his disciples to get into the boat and go ahead of him to the far shore, toward Bethsaida, while he dismissed the crowd.",
+      "dynamic": "Right away Jesus insisted that his disciples climb into the boat and cross ahead of him toward Bethsaida, while he sent the crowd home.",
+      "exegetical_note": "Strong verb ἠνάγκασεν (‘compelled / forcefully urged’) paired with locked adverb εὐθύς (‘immediately’) hints at urgent pressure (compare John 6:15, where the fed crowd seeks to make Jesus king by force!). Retained present ἀπολύει (‘while he himself dismisses’) is kept in OAV and shifted to past tense in OLV/ODV. VAR-6.45: SR-GNT reads εὐθύς and present indicative ἀπολύει (ℵ, B, D, L, Δ; 𝔓⁴⁵ extant here), whereas 𝔐 reads εὐθέως and aorist subjunctive ἀπολύσῃ (A, W, 𝔐)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having taken-leave-of them, he went-away into the mountain to pray.",
+      "literary": "After taking leave of them, he went up on the mountain to pray.",
+      "dynamic": "Once he had said farewell to them, he climbed up into the hills to pray.",
+      "exegetical_note": "At every turning point of Mark’s Gospel—after Capernaum’s crowds (1:35), here after the wilderness feeding (6:46), and in Gethsemane (14:32–39)—Jesus withdraws alone in darkness to pray."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And evening having come, the boat was in [the] middle of the sea, and he alone [was] upon the land.",
+      "literary": "When evening fell, the boat was out in the middle of the sea, while he was alone on the land.",
+      "dynamic": "When night fell, the boat was far out in the middle of the lake, while Jesus remained alone on the shore.",
+      "exegetical_note": "Stark spatial contrast—the boat marooned ἐν μέσῳ τῆς θαλάσσης (‘in the middle of the sea’) while Jesus stands alone on solid ground—sets the stage for the night theophany."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having seen them being tormented in the rowing—for the wind was contrary to them—about [the] fourth watch of the night he comes toward them, walking upon the sea, and he was intending to pass-by them.",
+      "literary": "Seeing them straining hard at the oars—for the wind was dead against them—around the fourth watch of the night he came toward them, walking on the sea, and he meant to pass by them.",
+      "dynamic": "From where he was, he saw them fighting exhaustion at the oars against a fierce headwind. Around three in the morning, he came toward them walking across the water, intending to pass right by them.",
+      "exegetical_note": "Multiple rich Old Testament theophanic resonances converge here: (1) verb βασανίζω (‘tormented / severely strained’) depicts relentless toil into the Roman fourth watch (3:00–6:00 a.m.); (2) walking on the sea (περιπατῶν ἐπὶ τῆς θαλάσσης) echoes Job 9:8 LXX, where YHWH alone ‘walks upon the sea as upon dry ground’ (περιπατῶν ὡς ἐπʼ ἐδάφους ἐπὶ θαλάσσης; cf. Ps 77:19; Isa 43:16); and (3) the enigmatic clause ἤθελεν παρελθεῖν αὐτούς (‘he intended to pass by them’) directly evokes YHWH ‘passing by’ (παρέρχομαι, Heb. עָבַר ʿābar) Moses on Sinai (Exod 33:19, 22; 34:6 LXX) and Elijah on Horeb (1 Kgs 19:11 LXX) in majestic self-disclosure! Historical present ἔρχεται is kept in OAV and shifted to past tense in OLV/ODV. VAR-6.48: SR-GNT reads participial ἰδών without καί before περί (ℵ, B, L, Δ; 𝔓⁴⁵ extant here), whereas 𝔐 reads finite εἶδεν and inserts καί (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But they, having seen him upon the sea walking, supposed that a ghost [apparition] it is, and they cried-out;",
+      "literary": "When they saw him walking on the sea, they thought he was a ghost and cried out in terror;",
+      "dynamic": "When they spotted him walking across the lake, they were convinced he was a ghost and screamed in terror,",
+      "exegetical_note": "Noun φάντασμα denotes an uncanny apparition or phantom, confirming that the disciples did not expect even their Master to tread the waves. Retained present ἐστιν is kept in OAV and shifted naturally to past tense in OLV/ODV. VAR-6.49: SR-GNT orders ἐπὶ τῆς θαλάσσης περιπατοῦντα and reads ὅτι φάντασμά ἐστιν (ℵ, B, L, Δ), whereas 𝔐 reverses to περιπατοῦντα ἐπὶ τῆς θαλάσσης and uses infinitive φάντασμα εἶναι (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for all saw him and were terrified [troubled]. But he immediately spoke with them, and he says to them, ‘Take-courage, I am [it is I]; stop fearing.’",
+      "literary": "for they all saw him and were terrified. Immediately he spoke with them and said, ‘Take courage! It is I; stop being afraid.’",
+      "dynamic": "because every one of them saw him and panicked. Right away Jesus spoke to them and said, ‘Take courage! It is I—stop being afraid.’",
+      "exegetical_note": "Jesus’s reassuring cry unites everyday self-identification (‘It is I’) with the resonant LXX divine self-revelation formula ἐγώ εἰμι (‘I AM’, Heb. אֲנִי הוּא ʾănî hûʾ, Exod 3:14; Isa 41:4; 43:10; 51:12), flanked by ‘Take courage’ (Θαρσεῖτε) and ‘Stop fearing’ (μὴ φοβεῖσθε). Historical present λέγει is kept in OAV and rendered past tense in OLV/ODV. VAR-6.50: SR-GNT reads Ὁ δὲ εὐθύς (ℵ, B, L, Δ; 𝔓⁴⁵ extant here), whereas 𝔐 reads Καὶ εὐθέως (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he went-up to them into the boat, and the wind ceased. And exceedingly within themselves they were astounded,",
+      "literary": "Then he climbed into the boat with them, and the wind died down. And they were utterly astounded within themselves,",
+      "dynamic": "Then he climbed into the boat with them, and the wind dropped completely. They were totally stunned within themselves,",
+      "exegetical_note": "Unlike 4:39, Jesus utters no rebuke to the gale; his sheer boarding of the boat stills the wind (ἐκόπασεν). Imperfect ἐξίσταντο (‘were standing beside themselves in shock’) leads directly into Mark’s sober diagnosis in v. 52. VAR-6.51: SR-GNT reads concise λίαν ἐν ἑαυτοῖς ἐξίσταντο (ℵ, B, L, Δ), whereas 𝔐 expands with emphatic adverbial and verbal additions: λίαν ἐκπερισσοῦ ἐν ἑαυτοῖς ἐξίσταντο, καὶ ἐθαύμαζον (‘beyond measure they were astounded and marveled’, A, D, W, Θ, 𝔐)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "MRK-06-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for they did not understand concerning the loaves, rather their heart was having-been-hardened.",
+      "literary": "for they had not understood about the loaves; rather, their heart was hardened.",
+      "dynamic": "because they had failed to grasp what the loaves meant—their hearts were hardened.",
+      "exegetical_note": "A stark theological indictment: the disciples’ shock is not praiseworthy awe but spiritual dullness! Because they failed to grasp (συνῆκαν) who Jesus truly was in multiplying the loaves in the wilderness, they could not recognize YHWH’s presence treading the waves. Periphrastic pluperfect ἦν ... πεπωρωμένη (‘had become calloused/petrified’, from πωρόω, locked glossary καρδία) applies to the Twelve the very hardening previously diagnosed in Jesus’s opponents (3:5; cf. 8:17). VAR-6.52: SR-GNT reads adversative ἀλλʼ ἦν (ℵ, B, L, Δ), whereas 𝔐 reads explanatory ἦν γάρ (A, D, W, 𝔐)."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "MRK-06-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having crossed-over to the land, they came to Gennesaret and moored-to-shore.",
+      "literary": "When they had crossed over to land, they came to Gennesaret and moored the boat.",
+      "dynamic": "Once they crossed over and reached the shore, they landed at Gennesaret and anchored the boat.",
+      "exegetical_note": "Instead of Bethsaida (v. 45), the adverse wind brings them ashore at the fertile northwestern lakeside plain of Gennesaret, south of Capernaum. Nautical hapax προσωρμίσθησαν (‘came to moorings / anchored’) appears only here in the NT. VAR-6.53: SR-GNT orders διαπεράσαντες ἐπὶ τὴν γῆν ἦλθον εἰς Γεννησαρέτ (ℵ, B, L, Δ), whereas 𝔐 reads διαπεράσαντες ἦλθον ἐπὶ τὴν γῆν Γεννησαρέτ (‘came to the land of Gennesaret’, A, D, W, 𝔐)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "MRK-06-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as they stepped-out from the boat, immediately having recognized him,",
+      "literary": "As soon as they stepped out of the boat, the people recognized him at once;",
+      "dynamic": "The moment they got out of the boat, people recognized Jesus right away.",
+      "exegetical_note": "VAR-6.54: SR-GNT preserves Mark’s hallmark εὐθύς (ℵ, B, L, Δ), regularized to εὐθέως in 𝔐 (A, C, D, W, 𝔐)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "MRK-06-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "they ran-around that whole region and began upon the pallets to carry-about those having [themselves] badly, wherever they were hearing that he is.",
+      "literary": "they ran throughout that entire region and began carrying the sick about on their pallets to wherever they heard he was.",
+      "dynamic": "They rushed across the whole district, carrying sick people on sleeping mats to wherever they heard Jesus was.",
+      "exegetical_note": "Latin loanword κράβαττος (‘lightweight sleeping mat / camp pallet’, cf. 2:4) and iterative imperfect ἤκουον with retained present ἐστίν (‘wherever they kept hearing that he is’, shifted to past tense in OLV/ODV) vividly evoke bustling, breathless urgency. VAR-6.55: SR-GNT reads finite περιέδραμον ... χώραν ... καὶ ἤρξαντο and concise ὅτι ἐστίν (ℵ, B, L, Δ), whereas 𝔐 reads participial περιδραμόντες ... περίχωρον ... ἤρξαντο (omitting καί) and adds ἐκεῖ (‘that he was there’, A, D, W, 𝔐)."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "MRK-06-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And wherever he was entering into villages or into towns or into farms, in the marketplaces they were laying the [ones] being-sick, and they were appealing-to him so-that even-just the fringe of his garment they might touch; and as-many-as touched it [or: him] were being saved [made-well].",
+      "literary": "And wherever he entered—villages, towns, or countryside—they laid the sick in the open marketplaces and implored him that they might touch even the fringe of his cloak; and all who touched it were made well.",
+      "dynamic": "Wherever he went—into villages, towns, or rural settlements—people laid the sick out in the marketplaces and pleaded with him just to let them touch the edge of his cloak. And every single person who touched it was healed.",
+      "exegetical_note": "Echoing the hemorrhaging woman’s touch in 5:27–34, petitioners now seek to touch even τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ (‘the fringe/tassel of his cloak’, the ritual tzitzit prescribed in Num 15:38–39; Deut 22:12). Pronoun αὐτοῦ at the close can refer either to the fringe/cloak (‘it’) or personally to Jesus (‘him’); iterative imperfect passive ἐσῴζοντο (σῴζω, locked glossary) celebrates continuous, unfailing restoration across Galilee. VAR-6.56: SR-GNT repeats εἰς before each location, uses late Koine imperfect ἐτίθεσαν, and reads aorist ἥψαντο (ℵ, B, L, Δ), whereas 𝔐 omits the repeated εἰς, uses classical imperfect ἐτίθουν, and reads imperfect ἥπτοντο (A, D, W, 𝔐)."
+    }
+  ]
+}
