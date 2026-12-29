@@ -1,0 +1,344 @@
+{
+  "book_code": "LUK",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-16-P1",
+      "title": "The Parable of the Shrewd Estate Manager",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LUK-16-P2",
+      "title": "Faithfulness with Wealth and Serving One Master",
+      "start_verse": 10,
+      "end_verse": 13
+    },
+    {
+      "id": "LUK-16-P3",
+      "title": "God’s Kingdom, the Enduring Law, and Marriage",
+      "start_verse": 14,
+      "end_verse": 18
+    },
+    {
+      "id": "LUK-16-P4",
+      "title": "The Rich Man and Lazarus",
+      "start_verse": 19,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he was also saying to the disciples, ‘There was a certain rich man who had a steward [estate-manager], and this [man] was accused to him as scattering-abroad [squandering] his possessions.",
+      "literary": "He also said to the disciples, ‘There was a rich man who had an estate manager, and charges were brought to him that this manager was squandering his property.",
+      "dynamic": "Jesus also told his disciples this parable: ‘A wealthy landowner employed an estate manager, and word reached him that the manager was wasting his assets.",
+      "exegetical_note": "Locks μαθητής (‘disciple’). Notice the exact verb διασκορπίζων (‘scattering / squandering’) directly echoes the prodigal son scattering his estate in 15:13! Verb διεβλήθη (‘was informed against / accused’) leaves open whether the informants spoke maliciously, though the manager never denies the charge. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads τοὺς μαθητάς without pronoun, whereas 𝔐 adds αὐτοῦ (‘his disciples’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having summoned him, he said to him, “What [is] this I hear concerning you? Give-back the account of your stewardship, for you are no-longer able to be-steward.”",
+      "literary": "Summoning him, he said, “What is this I hear about you? Turn in the account of your management, for you can no longer manage my estate.”",
+      "dynamic": "So the owner called him in and said, “What is this report I am hearing about you? Hand over the ledger books for my estate, because you are done working as my manager.”",
+      "exegetical_note": "Wordplay weaves through οἰκονόμος (‘manager’), οἰκονομία (‘stewardship / management’), and οἰκονομεῖν (‘manage’). Before turning over the account ledgers (τὸν λόγον), the dismissed agent still holds legal authority to settle debts in his master’s name—creating a brief crisis window. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads present indicative δύνῃ (‘you cannot’), whereas 𝔐 shifts to future δυνήσῃ (‘you will not be able’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the steward said within himself, “What shall I do, because my master is taking-away the stewardship from me? To dig I have-no-strength; to beg I am-ashamed.",
+      "literary": "The manager said to himself, “What shall I do now that my master is taking my post away from me? I am not strong enough to dig, and I am ashamed to beg.",
+      "dynamic": "The manager thought to himself, “What am I going to do now that my boss is firing me from this job? I am not strong enough for heavy ditch-digging, and I have too much pride to beg!",
+      "exegetical_note": "Locks κύριος in its parabolic earthly sense (‘master’). Like the rich fool (12:17) and the prodigal (15:17), the steward conducts a crisp interior monologue marked by crisp assonance (σκάπτειν οὐκ ἰσχύω, ἐπαιτεῖν αἰσχύνομαι), recognizing he faces imminent ruin unless he acts decisively."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I know [have-figured-out] what I shall do, so that whenever I am-removed from the stewardship, they may welcome me into their houses.”",
+      "literary": "I know what I will do, so that once I am dismissed from my post, people will welcome me into their homes.”",
+      "dynamic": "Wait—I have got it! I know exactly what to do so that when I lose this position, people will gladly welcome me into their homes.”",
+      "exegetical_note": "Ingressive aorist Ἔγνων (‘Aha! I have just figured it out!’) captures the sudden flash of resourcefulness. Third-person plural δέξωνται (‘they will welcome me’) anticipates the grateful debtors he is about to cultivate—foreshadowing the eschatological ‘they’ of v. 9. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) retains ἐκ before τῆς οἰκονομίας, omitted in 𝔐."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having summoned each one of his own master’s debtors, he was saying to the first, “How much do you owe my master?”",
+      "literary": "Calling in each one of his master’s debtors, he asked the first, “How much do you owe my master?”",
+      "dynamic": "So he called in his master’s debtors one by one. To the first he asked, “How much do you owe my master?”",
+      "exegetical_note": "Locks κύριος (parabolic lowercase ‘master’, 2×). Calling each tenant or wholesale merchant privately (ἕνα ἕκαστον) before news of his firing spreads lets the manager renegotiate contracts quickly while his signature still binds the estate."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, “A hundred baths [measures] of olive-oil.” And he said to him, “Take your documents [bills] and, having sat-down, quickly write fifty.”",
+      "literary": "He answered, “A hundred measures of olive oil.” The manager said to him, “Take your bill, sit down quickly, and write fifty.”",
+      "dynamic": "“A hundred large jars of olive oil,” the man replied. The manager told him, “Here, take your contract, sit down fast, and rewrite it for fifty!”",
+      "exegetical_note": "A Hebrew bath (βάτος, ~35 liters) makes a hundred baths roughly 800–900 gallons of olive oil—the yield of around 150 olive trees, worth perhaps 1,000 denarii. Slashing the bill by fifty percent either waives inflated hidden interest/commissions or brazenly undercuts the master’s revenue to win lifelong gratitude. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads Ὁ δὲ and plural τὰ γράμματα (‘documents / promissory notes’), whereas 𝔐 reads Καὶ and singular τὸ γράμμα."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Next to another he said, “And you, how much do you owe?” And he said, “A hundred kors [measures] of wheat.” He says to him, “Take your documents [bills] and write eighty.”",
+      "literary": "Next he asked another, “And how much do you owe?” He answered, “A hundred measures of wheat.” He told him, “Take your bill and write eighty.”",
+      "dynamic": "Then he asked a second debtor, “And how much do you owe?” “A thousand bushels of wheat,” the man answered. The manager told him, “Take your contract and change it to eight hundred!”",
+      "exegetical_note": "A Hebrew kor (κόρος, ~360–400 liters) equals ten baths; a hundred kors was roughly 1,000 bushels of wheat—the harvest of a hundred acres. Strikingly, reducing wheat by twenty kors saved roughly 500 denarii—almost identical in market value to the fifty-bath oil reduction in v. 6! Narrative historical present Λέγει (‘says’) is kept in OAV and rendered past tense in OLV and ODV. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads asyndetic Λέγει and plural τὰ γράμματα, whereas 𝔐 adds Καί and reads singular τὸ γράμμα."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the master praised the steward of unrighteousness because he acted shrewdly; for the sons of this age are shrewder than the sons of the light toward their own generation.",
+      "literary": "And the master commended the dishonest manager because he had acted shrewdly; for the children of this age are more shrewd in dealing with their own generation than are the children of light.",
+      "dynamic": "To everyone’s surprise, the master commended the crooked manager for his sheer shrewdness! For people of this present world show far more street-smart foresight in handling their own affairs than the children of light do.",
+      "exegetical_note": "Locks κύριος: here ὁ κύριος is the parabolic ‘master’ (the estate owner, NOT Jesus, who speaks in the first person in v. 9). The master never commends dishonesty—he specifically brands him ‘the steward of unrighteousness’ (τῆς ἀδικίας)—yet grudgingly admires his decisive crisis foresight (φρονίμως): having backed his employer into a corner where revoking the discounts would ruin the landowner’s newfound public acclaim as a generous benefactor, the steward secured his future. ‘Sons of light’ (υἱοὶ τοῦ φωτός) echoes Qumran and biblical idiom for God’s faithful people."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-16-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And I say to you, make for yourselves friends from the mammon [wealth] of unrighteousness, so that whenever it fails, they may welcome you into the eternal dwellings [tents].",
+      "literary": "And I tell you: use the wealth of injustice to make friends for yourselves, so that when it fails, you may be welcomed into the eternal dwellings.",
+      "dynamic": "Here is my lesson for you: put tainted worldly wealth to work generously to make friends among the needy, so that when money runs out for good, they will welcome you into God’s eternal home.",
+      "exegetical_note": "Aramaic transliteration μαμωνᾶς (māmônāʾ, ‘wealth / material possessions’, coupled with genitive τῆς ἀδικίας ‘of unrighteousness / worldly taint’) is never praised for itself, yet disciples must deploy transient wealth with urgent kingdom shrewdness—giving generously to the poor so those blessed recipients (and God himself, implied by plural δέξωνται) welcome them into eternal tabernacles (αἰωνίους σκηνάς). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L, W) reads 3rd-person singular ἐκλίπῃ (‘when it [wealth] fails’), whereas 𝔐 (A, 𝔐) reads 2nd-person plural ἐκλίπητε (‘when you fail / pass away’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-16-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] faithful in [a] very-little [thing] is also faithful in much, and the [one] unrighteous in [a] very-little [thing] is also unrighteous in much.",
+      "literary": "The one trustworthy in a very small matter is trustworthy in much as well; and the one unjust in a very small matter is unjust in much as well.",
+      "dynamic": "Anyone who proves trustworthy in the smallest matters will prove trustworthy with great responsibilities too, and anyone who cuts corners in small things will be dishonest in big things as well.",
+      "exegetical_note": "To prevent anyone from misreading v. 8 as endorsing fraud, Jesus immediately anchors the parable in three crisp maxims of stewardship (vv. 10–12): how one handles ‘very little’ (ἐλάχιστον, earthly money) reveals character for eternal trust."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-16-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "If therefore in the unrighteous mammon [wealth] you did not become faithful, who will entrust to you the true [wealth]?",
+      "literary": "If, then, you have not proved faithful with unjust wealth, who will entrust true riches to you?",
+      "dynamic": "So if you cannot be trusted to handle ordinary worldly money faithfully, who is going to entrust you with true spiritual riches?",
+      "exegetical_note": "Verb πιστεύσει (cognate of locked πιστεύω, used here with accusative + dative in its commercial sense ‘entrust / commit to one’s charge’, Abbott-Smith G4100 II) contrasts fleeting ‘unrighteous mammon’ (τῷ ἀδίκῳ μαμωνᾷ) with ‘the genuine [wealth]’ (τὸ ἀληθινόν)—the enduring treasures of God’s kingdom."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-16-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And if in what belongs-to-another you did not become faithful, who will give to you what [is] your-own?",
+      "literary": "And if you have not proved faithful with what belongs to another, who will give you what is your own?",
+      "dynamic": "And if you have not been faithful managing property that belongs to someone else, who will ever hand over an inheritance of your own?",
+      "exegetical_note": "Earthly possessions are merely ‘another’s’ (τῷ ἀλλοτρίῳ—entrusted temporarily by God as true owner); faithful stewardship prepares disciples to receive their lasting kingdom inheritance (τὸ ὑμέτερον, ‘what is truly yours’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-16-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "No household-servant is able to serve-as-slave to two masters; for either the one he will hate and the other he will love, or to one he will hold-fast and the other he will despise. You are not able to serve-as-slave to God and to mammon [wealth].’",
+      "literary": "No household servant can be enslaved to two masters; for either he will hate the first and love the second, or cling to one and look down on the other. You cannot serve God and wealth together.’",
+      "dynamic": "No household servant can be enslaved to two rival masters at once. Either you will hate the first and love the second, or you will stay loyal to one and hold the other in contempt. You cannot serve both God and money.’",
+      "exegetical_note": "Locks κύριος (‘masters’) paired with οἰκέτης (‘household servant / domestic slave’) and δουλεύειν (‘render exclusive slave-service’). Personifying Aramaic μαμωνᾶς (‘Wealth / Mammon’) as a rival deity beside God forces an uncompromising choice of ultimate loyalty (parallel Matt 6:24)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-16-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the Pharisees, being lovers-of-money, were hearing all these-things and were sneering-at him.",
+      "literary": "The Pharisees, who were lovers of money, heard all of this and began to sneer at him.",
+      "dynamic": "The Pharisees, who loved money, overheard every word of this and openly sneered at Jesus.",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’). Vivid imperfect ἐξεμυκτήριζον (literally ‘turned up their noses at / derided’, echoing Ps 2:4 and Ps 22:7 LXX, and recurring at the cross in Luke 23:35) reflects scorn from those who viewed material prosperity as proof of divine favor. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits καί before οἱ Φαρισαῖοι, added in 𝔐."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-16-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘You are the [ones] justifying yourselves before people, yet God knows your hearts; because what [is] exalted among people [is] an abomination before God.",
+      "literary": "He said to them, ‘You are those who declare yourselves righteous before human eyes, yet God knows your hearts; for what stands exalted among people is an abomination before God.",
+      "dynamic": "So Jesus confronted them: ‘You put on a show of righteousness to win human approval, yet God sees straight into your hearts. The very things human society exalts are detestable in God’s sight!",
+      "exegetical_note": "Locks καρδία (‘heart’, seat of moral will and motive, echoing 1 Sam 16:7). Present participle οἱ δικαιοῦντες ἑαυτούς (‘those declaring yourselves righteous’) collides with βδέλυγμα (‘detestable abomination’, strong OT covenant term for idolatry and injustice, e.g., Deut 7:25; Prov 16:5): turning wealth into a badge of piety is idolatry before God."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-16-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Law and the Prophets [were] until John; from then the kingdom [reign] of God is being-proclaimed-as-good-news, and everyone presses-forcefully into it.",
+      "literary": "The Law and the Prophets lasted until John; since that time the good news of the kingdom of God is being proclaimed, and everyone forces a way into it.",
+      "dynamic": "The era of the Law and the Prophets stretched up to John the Baptist. Since then, the good news of the kingdom of God is being announced, and everyone is urgently pushing their way into it.",
+      "exegetical_note": "Locks νόμος (‘Law’), προφήτης (‘Prophets’), βασιλεία τοῦ Θεοῦ (‘kingdom of God’), and εὐαγγελίζομαι (‘proclaim good news’, Luke’s signature Isaiah-rooted verb). Pivotal salvation-history crux: John the Baptist marks the hinge between the era of promise and the arrival of kingdom proclamation. Verb βιάζεται is best taken as middle deponent (‘everyone presses forcefully / strives eagerly into it’, echoing 13:24 and tax collectors/sinners crowding in at 15:1), though some construe it passively (‘everyone is strongly urged into it’, cf. 14:23). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads μέχρι (‘up to’), whereas 𝔐 substitutes ἕως from Matt 11:13."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-16-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet it is easier for heaven and earth to pass-away than for one serif [little-horn] of the Law to fall.",
+      "literary": "Yet it is easier for heaven and earth to pass away than for one tiny stroke of a letter in the Law to drop out.",
+      "dynamic": "Yet do not mistake this for canceling Scripture—it is easier for heaven and earth to vanish than for a single tiny pen-stroke of the Law to fail.",
+      "exegetical_note": "Locks νόμος (‘the Law’). Lest v. 16 be misread as abolishing Mosaic moral authority, Jesus affirms Torah’s abiding permanence down to a single κεραία (literally ‘little horn’, a minute serif or ornamental projection distinguishing Hebrew consonants such as dalet and resh; cf. Matt 5:18)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-16-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Everyone who divorces [releases] his wife and marries another commits-adultery, and everyone who marries [a woman] having-been-divorced from a husband commits-adultery.",
+      "literary": "Anyone who divorces his wife and marries another commits adultery, and anyone who marries a woman divorced from her husband commits adultery.",
+      "dynamic": "For example, any man who divorces his wife and marries someone else commits adultery, and any man who marries a woman divorced from her husband commits adultery.",
+      "exegetical_note": "Concrete proof of v. 17: far from relaxing the Law, the kingdom intensifies its ethical demand, challenging lax first-century divorce practices (e.g., Hillelite readings of Deut 24:1) and defending marital covenant fidelity (parallel Mark 10:11–12; Matt 5:32; 19:9)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there was a certain rich man, and he was dressing-himself in purple and fine-linen, celebrating splendidly day by day.",
+      "literary": "Now there was a rich man who dressed in purple and fine linen, feasting in splendor every single day.",
+      "dynamic": "There was once a wealthy man who wore costly purple robes and fine Egyptian linen, throwing lavish feasts for himself day after day.",
+      "exegetical_note": "Launching directly into the parable answering the money-loving Pharisees (v. 14), imperfect ἐνεδιδύσκετο (‘habitually clothed himself’) portrays royal extravagance: Tyrian purple-dyed outer wool (πορφύρα) over soft Egyptian linen undergarments (βύσσος) paired with daily luxurious banqueting (εὐφραινόμενος καθʼ ἡμέραν λαμπρῶς). Textual note: both SR-GNT and 𝔐 leave the rich man unnamed, whereas 𝔓⁷⁵ uniquely inserts ὀνόματι Νεύης (‘named Neues / Nineue’, an early Egyptian tradition; later Latin tradition called him Dives, simply Latin for ‘rich’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And a certain poor [man] named Lazarus had-been-laid at his gate, covered-with-sores",
+      "literary": "At his gate lay a destitute man named Lazarus, covered with sores,",
+      "dynamic": "Right outside his ornate gateway lay a beggar named Lazarus, covered in painful open sores,",
+      "exegetical_note": "Lazarus (Greek Λάζαρος, from Hebrew ʾElʿāzār, ‘God has helped’) is the ONLY named character in any of Jesus’s parables—turning the anonymous elite figure into a nameless ‘rich man’ while giving dignity and identity to the forgotten beggar. Pluperfect passive ἐβέβλητο (‘had been dumped / laid’) indicates he could not even walk on his own, left right outside the mansion’s grand entry gate (πυλών). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits ἦν and relative ὅς, both supplied in 𝔐."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and longing to be-filled from the [things] falling from the table of the rich [man]; moreover even the dogs, coming, were licking his sores.",
+      "literary": "longing to satisfy his hunger with whatever fell from the rich man’s table; even the stray dogs would come and lick his sores.",
+      "dynamic": "longing just to fill his stomach with the scraps dropped from the rich man’s dining table. Even scavenging street dogs used to come and lick his sores.",
+      "exegetical_note": "In ancient dining, guests wiped grease from their fingers on pieces of flatbread and tossed them under the table—even those discarded scraps never reached Lazarus. Unclean street dogs licking his open ulcers (imperfect ἐπέλειχον) deepen his helplessness and ritual defilement. Textual note: SR-GNT (𝔓⁷⁵, ℵ*, B, L) reads ἀπὸ τῶν πιπτόντων (‘from what fell’) and ἐπέλειχον, whereas 𝔐 adds ψιχίων (‘crumbs’, echoing Matt 15:27 / Mark 7:28) and reads ἀπέλειχον."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it came-to-be that the poor [man] died and was carried-away by the angels into the bosom [side] of Abraham; and the rich [man] also died and was buried.",
+      "literary": "In time the poor man died and was carried away by the angels to Abraham’s side. The rich man also died and was buried.",
+      "dynamic": "Then the day came when the beggar died, and angels carried him to the place of honor right beside Abraham. The rich man also died and received a burial.",
+      "exegetical_note": "Stark reversal: no funeral is mentioned for the destitute Lazarus, yet God’s own angels escort him straight to τὸν κόλπον Ἀβραάμ (‘Abraham’s bosom / side’, the guest-of-honor reclining position right next to the patriarch at the heavenly banquet, cf. John 13:23), whereas the rich man gets an earthly burial (ἐτάφη) and wakes up in torment."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in Hades, having lifted-up his eyes while existing in torments, he sees Abraham from afar and Lazarus in his bosom [arms].",
+      "literary": "And in Hades, where he was in torment, he lifted up his eyes and saw Abraham far off, with Lazarus at his side.",
+      "dynamic": "In Hades, the realm of the dead, gripped by torment, he looked up and saw Abraham far in the distance, with Lazarus resting at his side.",
+      "exegetical_note": "Locks ᾅδης (‘Hades’—NEVER ‘hell’ or ‘Gehenna’! Strictly denotes the intermediate underworld realm of the dead, Heb. šĕʾôl, distinct from final eschatological γέεννα in 12:5). Narrative historical present ὁρᾷ (‘sees’) is kept in OAV and rendered past tense in OLV and ODV. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads anarthrous Ἀβραάμ, whereas 𝔐 adds τόν."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he himself, calling-out, said, “Father Abraham, have-mercy on me and send Lazarus so that he may dip the tip of his finger in water and cool my tongue, because I am-in-anguish in this flame.”",
+      "literary": "He cried out, “Father Abraham, have mercy on me! Send Lazarus to dip the tip of his finger in water and cool my tongue, for I am in agony in this flame.”",
+      "dynamic": "So he shouted across, “Father Abraham, have pity on me! Send Lazarus over to dip just the tip of his finger in water and cool my tongue, because I am in agony in these flames!”",
+      "exegetical_note": "Devastating psychological insight: the rich man knew Lazarus by name the whole time—he had stepped past him every single day! Yet even in Hades he still treats Lazarus like a household errand boy (‘send Lazarus to serve me’), while appealing to biological descent from ‘Father Abraham’ (cf. John the Baptist’s warning in 3:8)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Abraham said, “Child, remember that you received-in-full your good-things in your life, and Lazarus likewise the bad-things; yet now here he is being-comforted [consoled], while you are-in-anguish.",
+      "literary": "But Abraham answered, “Child, remember that during your lifetime you received your good things, and Lazarus in like manner evil things; but now he is comforted here, while you are in agony.",
+      "dynamic": "Yet Abraham answered him, “My child, remember that during your lifetime you enjoyed every good thing, while Lazarus endured nothing but misery. Now the tables are turned: here he is comforted, while you are in agony.",
+      "exegetical_note": "Locks παρακαλέω (passive παρακαλεῖται, ‘is comforted / consoled’, enacting the great Beatitude-and-Woe reversal of Luke 6:20–25!). Commercial verb ἀπέλαβες (‘you collected your full due’) echoes 6:24 (‘you have received your consolation in full’). Notice Abraham still addresses him tenderly as Τέκνον (‘Child’), even while affirming the justice of the reversal. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) omits emphatic σύ after ἀπέλαβες, added in 𝔐."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And besides all these-things, between us and you a great chasm has been-fixed, so that those wishing to cross-over from-here to you are not able, nor may [any] cross-over from-there to us.”",
+      "literary": "More than all this, between us and you a vast chasm stands fixed, so that those wishing to cross from here to you cannot do so, nor can anyone cross over from there to us.”",
+      "dynamic": "On top of all that, a vast chasm stands permanently fixed between us and you, so that no one who wants to cross from our side to yours can do it, and no one can cross over from your side to ours.”",
+      "exegetical_note": "Perfect passive ἐστήρικται (‘has been fixed permanently and stands immutable’) declares the finality of post-mortem destiny—the social chasm the rich man maintained at his mansion gate in life is now cemented forever in the afterlife. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads ἐν πᾶσι τούτοις and μηδὲ ἐκεῖθεν (𝔓⁷⁵, B, D), whereas 𝔐 reads ἐπὶ πᾶσιν τούτοις and adds οἱ before ἐκεῖθεν."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, “I ask you therefore, Father, that you send him to the house of my father,",
+      "literary": "He replied, “Then I beg you, father, send him to my father’s house—",
+      "dynamic": "Then the rich man pleaded, “In that case, Father Abraham, please send Lazarus to my father’s house,",
+      "exegetical_note": "Unable to alter his own plight, the rich man begs Abraham to dispatch Lazarus as a ghostly messenger to his surviving family. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) orders Ἐρωτῶ σε οὖν, whereas 𝔐 transposes to Ἐρωτῶ οὖν σε."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "for I have five brothers—so that he may solemnly-warn them, lest they also come into this place of torment.”",
+      "literary": "for I have five brothers—that he may warn them solemnly, lest they too come into this place of torment.”",
+      "dynamic": "because I have five brothers still living there. Let him give them a solemn warning, so they will not end up in this place of torment too!”",
+      "exegetical_note": "Locks literal plural ἀδελφός (‘brothers’, biological siblings). Intensive Lukan verb διαμαρτύρηται (‘solemnly testify / warn’, a favorite in Acts, 9×) implies the brothers are living the very same callous, self-indulgent life."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Abraham says, “They have Moses and the Prophets; let them hear them.”",
+      "literary": "Abraham replied, “They have Moses and the Prophets; let them heed them.”",
+      "dynamic": "Abraham answered, “They already have Moses and the Prophets; let them pay attention to what Scripture says!”",
+      "exegetical_note": "Locks προφήτης (‘Prophets’). ‘Moses and the Prophets’ echoes ‘the Law and the Prophets’ (v. 16)—whose commands to care for the poor, widow, and needy (Deut 15:7–11; Isa 58:6–7; Amos 6:1–7) were already unmistakably clear! Narrative historical present Λέγει (‘says’) is preserved in OAV and shifted to past tense in OLV and ODV. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads Λέγει δὲ Ἀβραάμ, whereas 𝔐 reads Λέγει αὐτῷ Ἀβραάμ (‘Abraham said to him’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet he said, “By-no-means, Father Abraham; rather, if someone from [the] dead goes to them, they will repent [change-mind].”",
+      "literary": "Yet he said, “No, Father Abraham; but if someone goes to them from the dead, they will repent.”",
+      "dynamic": "“No, Father Abraham!” he protested. “If only someone from the dead goes back to them, then they will repent and turn back to God!”",
+      "exegetical_note": "Locks μετανοέω (‘repent / change one’s mind and life’). The rich man insists Scripture is insufficient and demands a sensational supernatural sign—echoing the hostile sign-seekers of 11:16, 29 and implying God failed to warn him adequately."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-16-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he said to him, “If they do not hear Moses and the Prophets, neither if someone rises from [the] dead will they be-persuaded.”’",
+      "literary": "Abraham said to him, “If they will not heed Moses and the Prophets, they will not be persuaded even should someone rise from the dead.”’",
+      "dynamic": "Abraham told him, “If they refuse to listen to Moses and the Prophets, they will not be convinced even if someone rises from the dead.”’",
+      "exegetical_note": "Locks προφήτης (‘Prophets’). The chilling climax unites the whole chapter: unbelief rooted in love of wealth and hardened hearts is not cured by spectacles. With profound Lukan dramatic irony, verb ἀναστῇ (‘rise from the dead’) looks straight ahead to Jesus’s own resurrection (24:46)—and to how even the risen Messiah would still be rejected by hearts closed to Moses and the Prophets (cf. 24:25–27; Acts 28:23–28)."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "book_code": "MAT",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "pericopes": [
+    {
+      "id": "MAT-01-P1",
+      "title": "The Genealogy of Jesus the Messiah",
+      "start_verse": 1,
+      "end_verse": 17
+    },
+    {
+      "id": "MAT-01-P2",
+      "title": "The Conception and Birth of Jesus the Messiah",
+      "start_verse": 18,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "[The] book of [the] origin [genealogy] of Jesus Christ, son of David, son of Abraham:",
+      "literary": "The book of the origins of Jesus Christ, son of David, son of Abraham:",
+      "dynamic": "Here is the ancestral record of Jesus the Messiah, descendant of David and descendant of Abraham:",
+      "exegetical_note": "Anarthrous Βίβλος γενέσεως (‘book of origin / genealogy’) deliberately echoes the LXX phrasing of Gen 2:4 and 5:1 (Hebrew תּוֹלְדוֹת tôlĕdôt, ‘generations / account of origins’), framing Jesus’s coming as both the climax of Israel’s story and a new creation. The compound name Ἰησοῦ Χριστοῦ (‘Jesus Christ / Messiah’) is immediately anchored to Israel’s two great covenant promises—the royal Davidic line (2 Sam 7:12–16) and the universal blessing sworn to Abraham (Gen 12:3; 22:18)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Abraham fathered Isaac, and Isaac fathered Jacob, and Jacob fathered Judah and his brothers,",
+      "literary": "Abraham fathered Isaac, and Isaac fathered Jacob, and Jacob fathered Judah and his brothers,",
+      "dynamic": "Abraham became the father of Isaac; Isaac became the father of Jacob; Jacob became the father of Judah and his brothers;",
+      "exegetical_note": "The repeating aorist verb ἐγέννησεν (‘fathered / begot’, 39× in 1:2–16) links Israel’s patriarchs into an unbroken messianic chain. Plural τοὺς ἀδελφοὺς αὐτοῦ (‘his brothers’) refers strictly to biological siblings—the twelve patriarchal heads of Israel—signaling that the Davidic promise through Judah embraces the entire twelve-tribe covenant family."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Judah fathered Perez and Zerah from Tamar, and Perez fathered Hezron, and Hezron fathered Aram,",
+      "literary": "and Judah fathered Perez and Zerah by Tamar, and Perez fathered Hezron, and Hezron fathered Ram,",
+      "dynamic": "Judah became the father of Perez and Zerah, whose mother was Tamar; Perez became the father of Hezron; Hezron became the father of Ram;",
+      "exegetical_note": "Tamar (Gen 38) is the first of four Old Testament women explicitly named via ἐκ (‘from / by’) in Matthew’s genealogy—alongside Rahab, Ruth, and Uriah’s wife—preparing the reader for divine grace working through surprising, irregular, and Gentile-inclusive unions culminating in Mary (v. 16). Greek Ἀράμ reflects the LXX spelling (Ruth 4:19; 1 Chr 2:9) of Hebrew Ram."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Aram fathered Aminadab, and Aminadab fathered Naasson, and Naasson fathered Salmon,",
+      "literary": "and Ram fathered Amminadab, and Amminadab fathered Nahshon, and Nahshon fathered Salmon,",
+      "dynamic": "Ram became the father of Amminadab; Amminadab became the father of Nahshon; Nahshon became the father of Salmon;",
+      "exegetical_note": "Continues the ancestral register drawn from Ruth 4:19–20 and 1 Chr 2:10–11. Nahshon served as tribal prince of Judah during the wilderness census (Num 1:7; 2:3), bridging the patriarchal period to the conquest era."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Salmon fathered Boes [Boaz] from Rahab, and Boes fathered Jobed [Obed] from Ruth, and Jobed fathered Jesse,",
+      "literary": "and Salmon fathered Boaz by Rahab, and Boaz fathered Obed by Ruth, and Obed fathered Jesse,",
+      "dynamic": "Salmon became the father of Boaz, whose mother was Rahab; Boaz became the father of Obed, whose mother was Ruth; Obed became the father of Jesse;",
+      "exegetical_note": "Names both Rahab the Canaanite of Jericho (Josh 2; 6) and Ruth the Moabite (Ruth 4:13–22), highlighting Gentile inclusion in David’s own ancestry. Text-critical note: SR-GNT preserves the earliest Alexandrian spellings Βόες (‘Boes’) and Ἰωβήδ (‘Jobed’, attested by 𝔓¹, ℵ, and B), whereas the Byzantine Majority Text (𝔐, L, W) conforms the names to standard LXX/Hebrew orthography Βοόζ (‘Boaz’) and Ὠβήδ (‘Obed’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Jesse fathered David the king. And David fathered Solomon from the [wife] of Uriah,",
+      "literary": "and Jesse fathered David the king. And David fathered Solomon by the wife of Uriah,",
+      "dynamic": "and Jesse became the father of King David. David became the father of Solomon, whose mother had been the wife of Uriah;",
+      "exegetical_note": "David alone receives the royal title τὸν βασιλέα (‘the king’), marking the apex of the first fourteen-generation epoch. Bathsheba is pointedly left unnamed as τῆς τοῦ Οὐρίου (‘the [wife] of Uriah’), candidly recalling David’s sin against Uriah the Hittite (2 Sam 11–12). Text-critical note: SR-GNT omits a repeated ὁ βασιλεύς in the second clause (Δαυὶδ δὲ ἐγέννησεν, attested by 𝔓¹, ℵ, B, Γ), whereas Byzantine 𝔐 (C, L, W) inserts ὁ βασιλεύς (‘And David the king fathered’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Solomon fathered Rehoboam, and Rehoboam fathered Abijah, and Abijah fathered Asaph [Asa],",
+      "literary": "and Solomon fathered Rehoboam, and Rehoboam fathered Abijah, and Abijah fathered Asa,",
+      "dynamic": "Solomon became the father of Rehoboam; Rehoboam became the father of Abijah; Abijah became the father of Asa;",
+      "exegetical_note": "Text-critical note: SR-GNT follows the earliest papyrus and uncial witnesses (𝔓¹, ℵ, B, C) in reading the early Greek orthographic form Ἀσάφ (‘Asaph’) for King Asa of Judah (1 Kgs 15:8; 1 Chr 3:10), whereas the Byzantine Majority Text (L, W, 𝔐) corrects the spelling to Ἀσά (‘Asa’) to align with the Old Testament royal annals."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Asaph [Asa] fathered Jehoshaphat, and Jehoshaphat fathered Joram, and Joram fathered Uzziah,",
+      "literary": "and Asa fathered Jehoshaphat, and Jehoshaphat fathered Joram, and Joram fathered Uzziah,",
+      "dynamic": "Asa became the father of Jehoshaphat; Jehoshaphat became the father of Joram; Joram became the father of Uzziah;",
+      "exegetical_note": "As in v. 7, SR-GNT reads Ἀσάφ (𝔓¹, ℵ, B, C) against Byzantine Ἀσά (L, W, 𝔐). Following standard ancient genealogical telescoping to preserve the three symmetrical fourteen-generation groups (v. 17), Matthew skips three wicked Judahite kings between Joram and Uzziah (Ahaziah, Joash, and Amaziah; cf. 1 Chr 3:11–12), using ἐγέννησεν in the recognized Semitic sense of ‘was ancestor of’."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Uzziah fathered Jotham, and Jotham fathered Ahaz, and Ahaz fathered Hezekiah,",
+      "literary": "and Uzziah fathered Jotham, and Jotham fathered Ahaz, and Ahaz fathered Hezekiah,",
+      "dynamic": "Uzziah became the father of Jotham; Jotham became the father of Ahaz; Ahaz became the father of Hezekiah;",
+      "exegetical_note": "Traces the late eighth-century BCE kings of Judah (2 Kgs 15–20; Isa 1:1). Ahaz, to whom the Emmanuel oracle of Isa 7:14 was originally addressed (cited in Matt 1:23), stands here directly in the legal Davidic lineage."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Hezekiah fathered Manasseh, and Manasseh fathered Amos [Amon], and Amos [Amon] fathered Josiah,",
+      "literary": "and Hezekiah fathered Manasseh, and Manasseh fathered Amon, and Amon fathered Josiah,",
+      "dynamic": "Hezekiah became the father of Manasseh; Manasseh became the father of Amon; Amon became the father of Josiah;",
+      "exegetical_note": "Text-critical note: SR-GNT follows the earliest uncials (ℵ, B, C; 𝔓¹ is lacunose in vv. 10–11) in spelling King Amon of Judah (2 Kgs 21:18–26) as Ἀμώς (‘Amos’), an early Greek orthographic variant paralleling Ἀσάφ in vv. 7–8, whereas Byzantine 𝔐 (L, W) conforms the spelling to Ἀμών (‘Amon’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Josiah fathered Jechoniah and his brothers at the time of the deportation to Babylon.",
+      "literary": "and Josiah fathered Jechoniah and his brothers at the time of the exile to Babylon.",
+      "dynamic": "and Josiah became the father of Jechoniah and his brothers around the time of the Babylonian exile.",
+      "exegetical_note": "Jechoniah (Jehoiachin) was Josiah’s grandson via Jehoiakim (1 Chr 3:15–16), another intentional telescoping preserving the fourteen-generation structure; plural τοὺς ἀδελφοὺς αὐτοῦ (‘his brothers’) refers to Josiah’s royal sons/kin (Jehoahaz, Jehoiakim, Zedekiah). Noun μετοικεσία (‘relocation / deportation’) marks the catastrophic collapse of the Davidic throne in 586 BCE."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after the deportation to Babylon, Jechoniah fathered Shealtiel, and Shealtiel fathered Zerubbabel,",
+      "literary": "Now after the exile to Babylon, Jechoniah fathered Shealtiel, and Shealtiel fathered Zerubbabel,",
+      "dynamic": "After the Babylonian exile, Jechoniah became the father of Shealtiel; Shealtiel became the father of Zerubbabel;",
+      "exegetical_note": "Opens the third and final epoch (post-exilic Davidic line). Zerubbabel served as post-exilic governor of Judah and builder of the Second Temple (Ezra 3:2; Hag 2:23), where Haggai hailed him as God’s royal signet ring."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Zerubbabel fathered Abiud, and Abiud fathered Eliakim, and Eliakim fathered Azor,",
+      "literary": "and Zerubbabel fathered Abiud, and Abiud fathered Eliakim, and Eliakim fathered Azor,",
+      "dynamic": "Zerubbabel became the father of Abiud; Abiud became the father of Eliakim; Eliakim became the father of Azor;",
+      "exegetical_note": "From Abiud through Jacob (vv. 13–15), Matthew records nine post-exilic Davidic ancestors not listed in the Old Testament canon, preserving an otherwise unattested family register of the royal house in obscurity prior to the Messiah’s birth."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Azor fathered Zadok, and Zadok fathered Achim, and Achim fathered Eliud,",
+      "literary": "and Azor fathered Zadok, and Zadok fathered Achim, and Achim fathered Eliud,",
+      "dynamic": "Azor became the father of Zadok; Zadok became the father of Achim; Achim became the father of Eliud;",
+      "exegetical_note": "Continues the unheralded intertestamental Davidic lineage; 𝔓¹ resumes coverage in this verse (extant for 1:14–20)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Eliud fathered Eleazar, and Eleazar fathered Matthan, and Matthan fathered Jacob,",
+      "literary": "and Eliud fathered Eleazar, and Eleazar fathered Matthan, and Matthan fathered Jacob,",
+      "dynamic": "Eliud became the father of Eleazar; Eleazar became the father of Matthan; Matthan became the father of Jacob;",
+      "exegetical_note": "Concludes the male ancestral sequence leading directly to Joseph’s father Jacob (compare Luke 3:23, which traces Joseph through Heli—frequently understood either via levirate marriage or Mary’s maternal line)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and Jacob fathered Joseph, the husband of Mary, from whom was-born Jesus, the [one] called Christ [Messiah].",
+      "literary": "and Jacob fathered Joseph, the husband of Mary, of whom was born Jesus, who is called Christ.",
+      "dynamic": "and Jacob became the father of Joseph, the husband of Mary. Of Mary was born Jesus, who is called the Messiah.",
+      "exegetical_note": "The thirty-nine-fold active pattern ‘X fathered Y’ breaks dramatically at the climax: Matthew refuses to say ‘Joseph fathered Jesus’, switching instead to the feminine singular relative pronoun ἐξ ἧς (‘of whom’, unambiguously referring to Mary alone) with the aorist passive ἐγεννήθη (‘was born’). Joseph confers legal Davidic heirship by adopting and naming the child (v. 25), while Mary alone is Jesus’s biological parent. The titular participle ὁ λεγόμενος Χριστός (‘the one called Christ / Messiah’) previews the narrative unveiling of his royal identity."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MAT-01-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "All the generations, therefore, from Abraham until David [are] fourteen generations, and from David until the deportation to Babylon fourteen generations, and from the deportation to Babylon until the Christ [Messiah] fourteen generations.",
+      "literary": "So all the generations from Abraham to David were fourteen generations, and from David to the exile to Babylon fourteen generations, and from the exile to Babylon to the Christ fourteen generations.",
+      "dynamic": "Thus there were fourteen generations in all from Abraham to David, fourteen from David to the Babylonian exile, and fourteen from the Babylonian exile to the Messiah.",
+      "exegetical_note": "Matthew’s symmetrical 3 × 14 (= 6 × 7) schema frames salvation history as a divinely ordered sevenfold jubilee arc whose seventh ‘seven’ dawns with the Messiah, while also echoing the Hebrew gematria of David’s name (דָּוִד: d=4, w=6, d=4; total = 14). Notice articular τοῦ Χριστοῦ (‘the Christ / the Messiah’), functioning here as Israel’s royal title."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now of Jesus Christ the origin [birth] was thus: [when] his mother Mary had-been-betrothed to Joseph, before they came-together, she was-found having in [the] womb from [the] Holy Spirit.",
+      "literary": "Now the birth of Jesus Christ happened in this way: when his mother Mary had been betrothed to Joseph, before they came together, she was found to be with child through the Holy Spirit.",
+      "dynamic": "This is how the birth of Jesus the Messiah took place: his mother Mary was pledged in marriage to Joseph, but before they came together as husband and wife, she was discovered to be pregnant by the Holy Spirit.",
+      "exegetical_note": "Three notable textual variants converge in 1:18: (1) SR-GNT reads Ἰησοῦ Χριστοῦ (attested by 𝔓¹, ℵ, C, P, Z, W, and Byzantine 𝔐), while B inverts to Χριστοῦ Ἰησοῦ, and Old Latin/Irenaeus/Curetonian Syriac shorten to Χριστοῦ alone (a few late minuscules read Ἰησοῦ); (2) SR-GNT retains γένεσις (‘origin / birth’, attested by 𝔓¹, ℵ, B, C, P, Z, W), echoing Βίβλος γενέσεως in 1:1, whereas Byzantine 𝔐 (L, 𝔐) narrows it to γέννησις (‘begetting / birth’); (3) SR-GNT omits explanatory γάρ after μνηστευθείσης (ℵ, B, C*, Z), whereas C², L, W, and 𝔐 insert γάρ. (Note: Codex Bezae D is lacunose in 1:1–19 and Codex Alexandrinus A is lacunose throughout 1:1–25:6.) Imperfect ἦν sets the narrative background; ἐκ Πνεύματος Ἁγίου locks ‘Holy Spirit’."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Joseph her husband, being righteous and not wishing to expose her publicly, resolved to release [divorce] her secretly.",
+      "literary": "Her husband Joseph, being a righteous man and unwilling to put her to public shame, decided to divorce her quietly.",
+      "dynamic": "Because her husband Joseph was an upright man who did not want to subject her to public disgrace, he made up his mind to end the marriage quietly.",
+      "exegetical_note": "Under first-century Jewish marriage law, betrothal (erusin) created a binding covenant making Joseph legally ὁ ἀνὴρ αὐτῆς (‘her husband’) and requiring formal divorce (ἀπολῦσαι) to dissolve. Joseph’s righteousness (δίκαιος) unites Torah fidelity with compassionate mercy. Text-critical note: SR-GNT reads the simple aorist infinitive δειγματίσαι (‘expose publicly’, ℵ*, B, Z), whereas Byzantine 𝔐 (C, L, W) substitutes the heavier compound παραδειγματίσαι (‘make a public spectacle of’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But while he pondered these-things, behold, [an] angel of [the] Lord in [a] dream appeared to him, saying, ‘Joseph, son of David, do not fear to take-along Mary your wife, for the [child] begotten in her is from [the] Holy Spirit.",
+      "literary": "Yet as he considered these things, behold, an angel of the Lord appeared to him in a dream and said, ‘Joseph, son of David, do not be afraid to take Mary home as your wife, for the child conceived in her is from the Holy Spirit.",
+      "dynamic": "While he was still turning this over in his mind, suddenly an angel of the Lord appeared to him in a dream and said, ‘Joseph, son of David, do not be afraid to take Mary as your wife, because the child conceived within her comes from the Holy Spirit.",
+      "exegetical_note": "First of five Matthean dreams (κατʼ ὄναρ, 1:20; 2:12, 13, 19, 22), evoking the patriarch Joseph of Genesis. Addressing Joseph as υἱὸς Δαυίδ (‘son of David’) summons him to exercise legal paternity so that Jesus inherits the Davidic throne. Notice the Semitic indeclinable spelling Μαριάμ (contrast declined Μαρίας in vv. 16, 18) and the locked interjection ἰδού (‘behold’) spotlighting the angelic epiphany. Codex Bezae (D) becomes extant at this verse."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And she will bear [a] son, and you shall call his name Jesus, for he himself will save his people from their sins.’",
+      "literary": "She will bear a son, and you shall name him Jesus, for he himself will save his people from their sins.’",
+      "dynamic": "She will give birth to a son, and you are to name him Jesus, because he himself will rescue his people from their sins.’",
+      "exegetical_note": "The name Ἰησοῦν transliterates Hebrew יֵשׁוּעַ / יְהוֹשֻׁעַ (Yēšûaʿ / Yĕhôšuaʿ, ‘YHWH saves’), explicitly unpacked by the causal clause echoing Ps 130:8 (‘he will redeem Israel from all his iniquities’). Emphatic nominative pronoun αὐτός (‘he himself’) stresses Jesus’s personal agency, locking both σῴζω (‘save’) and λαός (‘people’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now all this has-come-to-pass, in-order-that the [word] spoken by [the] Lord through the prophet might-be-fulfilled, saying,",
+      "literary": "All this has come to pass in order to fulfill what was spoken by the Lord through the prophet:",
+      "dynamic": "All of this took place to fulfill what the Lord had spoken through the prophet:",
+      "exegetical_note": "First of Matthew’s programmatic fulfillment formulas (ἵνα πληρωθῇ τὸ ῥηθέν, locking πληρόω ‘fulfill’). Perfect active γέγονεν (‘has come to pass’) underscores the abiding redemptive significance of the event, while the prepositions carefully distinguish ultimate divine authorship (ὑπὸ Κυρίου, ‘by the Lord’) from prophetic instrumentality (διὰ τοῦ προφήτου, ‘through the prophet’). Text-critical note: SR-GNT reads anarthrous ὑπὸ Κυρίου (ℵ, B, C, D), whereas Byzantine 𝔐 (L, W) adds the article ὑπὸ τοῦ κυρίου."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "‘Behold, the virgin will have in [the] womb and will bear [a] son,\nand they will call his name Emmanuel,’\nwhich is, being-translated, ‘With us [is] God.’",
+      "literary": "‘Behold, the virgin will conceive and give birth to a son,\nand they will name him Emmanuel’—\nwhich translated means, ‘God with us.’",
+      "dynamic": "‘Look! The virgin will conceive and give birth to a son,\nand they will call him Emmanuel’—\na name that translates as, ‘God is with us.’",
+      "exegetical_note": "Cites Isa 7:14 LXX (rendering Hebrew עַלְמָה ʿalmâ as ἡ παρθένος, ‘the virgin’), altering the LXX second-person singular καλέσεις (‘you will call’) to third-person plural καλέσουσιν (‘they will call’) so that all of God’s people confess Jesus as Emmanuel. The translation ‘God with us’ (Μεθʼ ἡμῶν ὁ Θεός) forms a grand Matthean inclusio with the risen Jesus’s final promise in 28:20 (‘Behold, I am with you always, to the end of the age’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Joseph, having-been-roused [waking] from the sleep, did as the angel of [the] Lord commanded him, and took-along his wife,",
+      "literary": "When Joseph awoke from sleep, he did just as the angel of the Lord had commanded him and brought his wife home,",
+      "dynamic": "When Joseph woke up from his sleep, he carried out the exact instructions of the Lord’s angel and brought Mary home as his wife;",
+      "exegetical_note": "Joseph’s silent, immediate obedience mirrors the exact wording of the angelic command (παραλαβεῖν / παρέλαβεν). Text-critical note: SR-GNT reads simple aorist passive participle Ἐγερθείς (‘having been roused / awakened’, ℵ, B, C*, Z, locking ἐγείρω), whereas Byzantine 𝔐 (C³, D, L, W) strengthens it to compound Διεγερθείς (‘thoroughly awakened’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MAT-01-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he was not knowing her until she bore [a] son; and he called his name Jesus.",
+      "literary": "yet he had no union with her until she had borne a son; and he named him Jesus.",
+      "dynamic": "yet he did not have marital relations with her until she gave birth to a son, and Joseph named him Jesus.",
+      "exegetical_note": "Imperfect οὐκ ἐγίνωσκεν (‘was not knowing her’, using the Hebrew euphemism יָדַע yādaʿ for marital union, Gen 4:1) underscores continuous abstinence throughout Mary’s pregnancy so that Jesus’s virgin conception stands beyond doubt. By naming the child (ἐκάλεσεν), Joseph formally adopts Jesus as a legal son of David. Major text-critical crux: SR-GNT follows the earliest Alexandrian and Old Syriac/Latin witnesses (ℵ, B, Z, 071, syᶜ) in reading simply υἱόν (‘a son’), whereas Byzantine 𝔐 (C, D, L, W) expands to τὸν υἱὸν αὐτῆς τὸν πρωτότοκον (‘her firstborn son’) by scribal assimilation to Luke 2:7."
+    }
+  ],
+  "auditor_model": "Gemini Helium (High)"
+}

@@ -1,0 +1,298 @@
+{
+  "book_code": "ACT",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-24-P1",
+      "title": "Tertullus’s Indictment of Paul Before Felix",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "ACT-24-P2",
+      "title": "Paul’s Defense Before Governor Felix",
+      "start_verse": 10,
+      "end_verse": 21
+    },
+    {
+      "id": "ACT-24-P3",
+      "title": "Felix Adjourns the Trial and Holds Paul Two Years",
+      "start_verse": 22,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after five days, the high-priest Ananias came-down with some elders and a certain orator Tertullus, who laid-information before the governor against Paul.",
+      "literary": "Five days later the high priest Ananias came down with some elders and an advocate named Tertullus, and they presented their case against Paul before the governor.",
+      "dynamic": "Five days later the high priest Ananias traveled down from Jerusalem with several elders and a professional orator named Tertullus, and they formally lodged their charges against Paul before Governor Felix.",
+      "exegetical_note": "The five-day interval aligns cleanly with Paul’s twelve-day chronology in v. 11. Ῥήτωρ (NT hapax) denotes a trained forensic advocate/spokesman skilled in Greco-Roman courtroom rhetoric and Roman procedural protocol; Tertullus (a Roman diminutive of Tertius) may have been a Hellenistic Jew or Gentile provincial lawyer hired by Ananias. Ἐνεφάνισαν (cf. 23:15; 25:2, 15) is technical judicial language for filing formal charges. SR-GNT reads anarthrous μετὰ πρεσβυτέρων τινῶν (‘with some elders’, 𝔓⁷⁴ ℵ A B E) against Byzantine μετὰ τῶν πρεσβυτέρων (‘with the elders’, 𝔐)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he having been called, Tertullus began to accuse [him], saying, ‘Obtaining much peace through you, and reforms coming-to-be for this nation through your foresight,",
+      "literary": "When Paul was summoned, Tertullus began to bring his accusation, saying, ‘Since through you we enjoy great peace, and since reforms are being brought about for this nation through your foresight,",
+      "dynamic": "Once Paul was called in, Tertullus launched his prosecution: ‘Since we enjoy lasting peace under your rule, and since your wise foresight has brought valuable reforms to this nation,",
+      "exegetical_note": "Tertullus opens with a polished textbook captatio benevolentiae (flattering exordium designed to win a Roman magistrate’s goodwill)—dripping with historical irony, since Tacitus (Hist. 5.9; Ann. 12.54) and Josephus (Ant. 20.160–178) depict Felix’s governorship as corrupt, ruthless, and plagued by Sicarii bloodshed! Singular τὸ ἔθνος here denotes the Jewish nation before a Roman magistrate (per locked glossary). SR-GNT preserves NT hapax διορθωμάτων (‘reforms / improvements’, from διορθόω, 𝔓⁷⁴ ℵ A B E) against Byzantine κατορθωμάτων (‘notable achievements’, 𝔐)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "both in-every-way and everywhere we acknowledge [it], most-excellent Felix, with all gratitude.",
+      "literary": "in every way and in every place we acknowledge this, most excellent Felix, with all gratitude.",
+      "dynamic": "we gratefully acknowledge this at every turn and everywhere, Your Excellency Felix.",
+      "exegetical_note": "Alliterative adverb pair πάντῃ τε καὶ πανταχοῦ (‘in every way and everywhere’) paired with the equestrian title κράτιστε (‘most excellent / Your Excellency’, cf. 23:26) and μετὰ πάσης εὐχαριστίας (‘with all gratitude’) typifies ornate Asianic courtroom flattery."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet in order that I may not detain you further, I appeal [for] you to hear us briefly in your gracious-forbearance.",
+      "literary": "But so that I may not detain you any further, I beg you in your kindness to hear us briefly.",
+      "dynamic": "Yet so as not to take up any more of your time, I ask you in your customary fairness to hear our brief statement.",
+      "exegetical_note": "Ἐγκόπτω literally means ‘cut into / hinder / weary’—a conventional rhetorical transition from exordium to narratio. Ἐπιείκεια (‘gracious fairness / clemency / sweet reasonableness’) flatters the famously harsh Felix while invoking locked lemma παρακαλῶ (‘I appeal / beg’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For having found this man [to be] a pestilence, and [one] stirring-up riots among all the Jews throughout the inhabited-world, and a ringleader of the sect of the Nazarenes,",
+      "literary": "For we have found this man to be a plague, one who stirs up riots among all the Jews throughout the world, and a ringleader of the sect of the Nazarenes.",
+      "dynamic": "We have discovered that this man is an absolute menace—an agitator who provokes riots among Jews all across the empire and a ringleader of the Nazarene sect.",
+      "exegetical_note": "Tertullus cleverly converts an internal Jewish religious dispute into three Roman political offenses (maiestas / sedition): calling Paul λοιμόν (‘a plague / pestilence’, a classic Greek forensic insult, cf. Demosthenes, In Aristog. 1.80; 1 Macc 15:21), accusing him of instigating empire-wide disturbances (SR-GNT plural στάσεις, 𝔓⁷⁴ ℵ A B E, vs. Byzantine singular στάσιν, 𝔐) across ἡ οἰκουμένη (‘the inhabited Roman world’, cf. Emperor Claudius’s AD 41 Letter to the Alexandrians warning against ‘fomenting a universal plague’!), and branding him πρωτοστάτην (NT hapax military term: ‘front-rank fighter / ringleader’) of the αἵρεσις (‘sect / faction’, cf. 5:17; 15:5) of οἱ Ναζωραῖοι (‘the Nazarenes’—the sole plural occurrence in the NT as a label for Christians)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "who also attempted to profane the temple-complex, whom we also seized;",
+      "literary": "He even tried to profane the temple courts, so we seized him.",
+      "dynamic": "He even attempted to desecrate the temple courts, so we took him into custody.",
+      "exegetical_note": "Notice how Tertullus carefully softens the mob’s original charge (21:28, ‘he has defiled this holy place’) to ἐπείρασεν βεβηλῶσαι (‘he attempted to profane’)—since Rome recognized Jewish jurisdiction over Gentiles trespassing past the soreg into the inner ἱερόν (‘temple complex / courts’, strictly distinct from ναός)—while spinning a violent lynch attempt (21:30–31) as an orderly arrest (ἐκρατήσαμεν, ‘we took hold of him’). For the Western/TR addition appended after v. 6 (v. 6b), see the full text-critical note at v. 7."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "[[Verse omitted in the earliest Greek manuscripts and the Byzantine Majority Text; see note.]]",
+      "literary": "[[Verse omitted in the earliest Greek manuscripts and the Byzantine Majority Text; see note.]]",
+      "dynamic": "[[Verse omitted in the earliest Greek manuscripts and the Byzantine Majority Text; see note.]]",
+      "exegetical_note": "Crucial textual omission: Acts 24:7—together with the closing clause of v. 6 (v. 6b) and the opening clause of v. 8 (v. 8a)—is absent from BOTH the earliest Greek manuscripts AND the Byzantine Majority Text (𝔓⁷⁴, ℵ, A, B, H, L, P, 81, 1175, 𝔐). Western and later mixed witnesses (E, Ψ, 33, 614, Old Latin, Vulgate, Harklean Syriac with critical marks, and the Textus Receptus, from which Stephanus’s 1551 verse numbering derived) insert after ἐκρατήσαμεν in v. 6: (v. 6b) καὶ κατὰ τὸν ἡμέτερον νόμον ἠθελήσαμεν κρίνειν (‘and we wished to judge [him] according to our law’); (v. 7) παρελθὼν δὲ Λυσίας ὁ χιλίαρχος μετὰ πολλῆς βίας ἐκ τῶν χειρῶν ἡμῶν ἀπήγαγεν (‘but Lysias the tribune came along and with great violence took [him] away out of our hands’); (v. 8a) κελεύσας τοὺς κατηγόρους αὐτοῦ ἔρχεσθαι ἐπὶ σέ (‘commanding his accusers to come before you’). Note the grammatical pivot: in the original shorter text (SR-GNT and 𝔐), παρʼ οὗ (‘from whom’) in v. 8 refers directly back to Paul (v. 6, ‘whom we seized’), whereas the Western/TR expansion inserts Lysias as a complaint against Roman interference and shifts παρʼ οὗ to Lysias (preparing for Felix’s mention of Lysias in v. 22). Note also the anacoluthon in vv. 5–6 (opening participle Εὑρόντες left syntactically unresolved in the shorter text), which likely motivated early Western scribes to supply the narrative bridge."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "from whom you yourself will be able, having examined [him] concerning all these [things], to ascertain [the things] of which we accuse him.’",
+      "literary": "By examining him yourself, you will be able to learn from him the truth about all these charges we are bringing against him.’",
+      "dynamic": "If you question him yourself, you will be able to verify from his own mouth every single one of these charges we are making against him.’",
+      "exegetical_note": "In the earliest text and Byzantine Majority (omitting 6b–8a; see v. 7 note), παρʼ οὗ (‘from whom’) directly resumes ὃν καὶ ἐκρατήσαμεν (‘whom we seized’, v. 6), inviting Felix to cross-examine (ἀνακρίνας, standard judicial inquiry verb) Paul himself—an ironic tactic given that Tertullus brought zero Asian eyewitnesses (v. 19)!"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the Jews also joined-in-the-attack, affirming these [things] to be thus.",
+      "literary": "The Jews also joined in the charge, asserting that these things were so.",
+      "dynamic": "The Jewish delegates backed up Tertullus’s indictment, insisting that every word of it was true.",
+      "exegetical_note": "Συνεπέθεντο (NT hapax, ‘joined in assaulting / seconded the prosecution’, supported by 𝔓⁷⁴ ℵ A B E 𝔐; some minuscules read συνέθεντο ‘agreed’) vividly portrays Ananias and the elders adding their collective institutional weight to Tertullus’s speech with φάσκοντες (‘earnestly asserting’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Paul answered, the governor having nodded to him to speak: ‘Knowing you to be for many years a judge to this nation, cheerfully I make-defense [regarding] the things concerning myself.",
+      "literary": "When the governor nodded for him to speak, Paul replied: ‘Knowing that for many years you have been a judge over this nation, I gladly make my defense.",
+      "dynamic": "When the governor nodded for him to speak, Paul began: ‘Knowing that you have served as a judge over this nation for many years, I gladly present my own defense.",
+      "exegetical_note": "Paul’s exordium contrasts markedly with Tertullus’s oily flattery (vv. 2–3): speaking with calm, factual courtesy, he notes simply that Felix has served ‘for many years’ (Ἐκ πολλῶν ἐτῶν—roughly five to six years by c. AD 57, plus earlier administrative experience in Samaria under Cumanus, Tacitus, Ann. 12.54) as κριτήν (‘judge’) over this nation (τῷ ἔθνει τούτῳ) and therefore understands Jewish affairs well. SR-GNT reads Ἀπεκρίθη τε and positive adverb εὐθύμως (‘cheerfully / confidently’, 𝔓⁷⁴ ℵ A B E) against Byzantine Ἀπεκρίθη δέ and comparative εὐθυμότερον (𝔐)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You being able to ascertain that there are to me not more-than twelve days from which [day] I went-up to worship in Jerusalem;",
+      "literary": "As you can easily verify, it has been no more than twelve days since I went up to Jerusalem to worship.",
+      "dynamic": "You can easily verify that it was no more than twelve days ago that I went up to Jerusalem to worship.",
+      "exegetical_note": "Paul dismantles the sedition charge with hard verifiable chronology (Δυναμένου σου ἐπιγνῶναι, ‘since you are able to verify’): twelve days—arrival (21:17), meeting James (21:18), temple purification days interrupted near completion (~7 days, 21:26–27), Sanhedrin hearing (22:30), night transfer to Caesarea (23:23–33), and five days’ detention (24:1)—leaves zero time to organize an insurrection, and his stated purpose was reverent pilgrimage (future participle προσκυνήσων, ‘in order to worship’). SR-GNT reads ἐπιγνῶναι … δώδεκα … εἰς Ἰερουσαλήμ (𝔓⁷⁴ ℵ A B E) against Byzantine γνῶναι … δεκαδύο … ἐν Ἱερουσαλήμ (𝔐)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and neither in the temple-complex did they find me disputing with anyone or making a gathering-up of a crowd, nor in the synagogues, nor throughout the city;",
+      "literary": "And they did not find me arguing with anyone or stirring up a crowd—neither in the temple courts, nor in the synagogues, nor anywhere in the city.",
+      "dynamic": "My accusers never found me arguing with anyone or stirring up a mob—not in the temple courts, not in the synagogues, and not anywhere else in the city.",
+      "exegetical_note": "A sweeping triple negative (οὔτε … οὔτε … οὔτε) clears Paul across every conceivable public venue: the ἱερόν (‘temple complex / courts’, strictly distinct from ναός), the synagogues (συναγωγαῖς, locked), and the streets of Jerusalem. SR-GNT reads ἐπίστασιν (‘a crowd-gathering / tumult’, 𝔓⁷⁴ ℵ A B, cf. 2 Cor 11:28) against Byzantine compound ἐπισύστασιν (‘riotous assembly’, E 𝔐)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "nor are they able to prove to you [the things] concerning which they now accuse me.",
+      "literary": "Nor can they prove to you the charges they now bring against me.",
+      "dynamic": "Nor can they produce any evidence to back up the charges they are bringing against me today.",
+      "exegetical_note": "Forensic verb παραστῆσαι (‘set forth / substantiate with proof’) exposes the fatal flaw in Tertullus’s prosecution: sweeping rhetorical slanders without a shred of admissible evidence. SR-GNT reads οὐδὲ παραστῆσαι δύνανταί σοι … νυνί (𝔓⁷⁴ ℵ A B E) against Byzantine Οὔτε παραστῆσαί με δύνανται … νῦν (𝔐)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet this I confess to you, that according-to the Way, which they call a sect, thus I worship the ancestral God, believing all the things written according-to the law and in the prophets,",
+      "literary": "Yet this I do confess to you: that according to the Way, which they call a sect, I worship the God of our ancestors, believing everything laid down in the Law and written in the Prophets,",
+      "dynamic": "However, I do freely admit this to you: I worship the God of our ancestors as a follower of the Way—which they label a sect—believing everything laid down in the Law and written in the Prophets.",
+      "exegetical_note": "Paul turns Tertullus’s dismissive label αἵρεσις (‘sect’, v. 5) on its head with a bold forensic confession (Ὁμολογῶ): he serves Israel’s covenant God (λατρεύω τῷ πατρῴῳ Θεῷ, emphasizing continuity with Rome’s recognized religio licita of ancestral Judaism) according to τὴν Ὁδόν—locked titular ‘the Way’, capitalized across all three tiers (cf. 9:2; 19:9, 23; 22:4; 24:22)—grounded in full faith in ‘the Law and the Prophets’ (Israel’s complete Scriptures, locked lemmas νόμος and προφήτης). SR-GNT preserves the full prepositional phrase καὶ τοῖς ἐν τοῖς προφήταις (ℵ A B E) against Byzantine καὶ τοῖς προφήταις (𝔐)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "having hope toward God—which these [men] themselves also await—[that] a resurrection is about to be, both of righteous and of unrighteous [ones].",
+      "literary": "having a hope in God—which these men themselves also hold—that there will be a resurrection of both the righteous and the unrighteous.",
+      "dynamic": "I hold the very same hope in God that these accusers themselves accept—that there will certainly be a resurrection of both the righteous and the unrighteous.",
+      "exegetical_note": "Echoing Dan 12:2 (cf. John 5:28–29), Paul affirms universal bodily ἀνάστασις (‘resurrection’, locked) of both the righteous and the unrighteous—a central hope shared by the vast majority of Israel (Pharisees and populace alike, though not the Sadducean high priest Ananias!). SR-GNT omits νεκρῶν after ἔσεσθαι (𝔓⁷⁴ ℵ A B) against Byzantine ἀνάστασιν μέλλειν ἔσεσθαι νεκρῶν (‘of the dead’, E 𝔐)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In this I myself also discipline-myself to have a blameless conscience toward God and people continually.",
+      "literary": "Because of this, I myself always strive to keep a blameless conscience before both God and humanity.",
+      "dynamic": "With this hope in mind, I constantly discipline myself to maintain a clear, blameless conscience before both God and everyone else.",
+      "exegetical_note": "Ἀσκῶ (NT hapax, whence English ‘ascetic’) conveys athletic and moral self-training (‘I exert myself / train diligently’), rooted directly in the coming resurrection judgment (Ἐν τούτῳ, ‘on this account / in view of this’). Ἀπρόσκοπος (‘without stumbling / giving no offense’, cf. 1 Cor 10:32; Phil 1:10) pairs uprightness before God with ethical integrity toward fellow humans (cf. 23:1). SR-GNT reads καὶ αὐτὸς … ἔχειν (infinitive, 𝔓⁷⁴ ℵ A B C E) against Byzantine δὲ αὐτὸς … ἔχων (participle, 𝔐)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after several years I arrived about-to-do alms for my nation and offerings,",
+      "literary": "Now after several years I came to bring alms to my nation and to present offerings.",
+      "dynamic": "After being away for several years, I came back to bring charitable relief to my nation and to present offerings to God.",
+      "exegetical_note": "Luke’s only explicit mention in Acts of Paul’s monumental Gentile collection for the poor saints in Jerusalem (cf. Rom 15:25–28; 1 Cor 16:1–4; 2 Cor 8–9; Gal 2:10), framed before Felix as patriotic charity (ἐλεημοσύνας, ‘alms’) for ‘my nation’ (εἰς τὸ ἔθνος μου, locked singular sense) paired with lawful temple sacrifices (προσφοράς, 21:26)—shattering the charge of temple profanation. SR-GNT places παρεγενόμην between μου and καί (𝔓⁷⁴ ℵ A B C E) against Byzantine word order παρεγενόμην ἐλεημοσύνας ποιήσων (𝔐)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "in [doing] which they found me having been purified in the temple-complex, not with a crowd nor with an uproar.",
+      "literary": "While I was engaged in these, they found me ritually purified in the temple courts, with no crowd and no disturbance.",
+      "dynamic": "It was while I was carrying out these very acts that they found me in the temple courts—ritually purified, with no crowd gathered around me and causing no commotion at all.",
+      "exegetical_note": "Perfect passive participle ἡγνισμένον (‘standing in a state of ritual purification’, cf. 21:26) rebuts the profanation charge head-on: far from desecrating the ἱερόν (‘temple complex / courts’), Paul was quietly completing Mosaic purification rites! Feminine relative ἐν αἷς (SR-GNT 𝔓⁷⁴ ℵ A B C E, referring back to προσφοράς ‘offerings’ / ἐλεημοσύνας) differs from Byzantine neuter ἐν οἷς (‘in which matters’, 𝔐); furthermore, Byzantine 𝔐 pulls τινὲς ἀπὸ τῆς Ἀσίας Ἰουδαῖοι (without δέ) into the end of v. 18 as the subject of εὗρον, whereas SR-GNT begins v. 19 with Τινὲς δὲ ἀπὸ τῆς Ἀσίας Ἰουδαῖοι."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet certain Jews from Asia—whom it-was-necessary [who ought] to be present before you and to bring-accusation if they might have anything against me!",
+      "literary": "But there were certain Jews from Asia—they are the ones who ought to be here before you to make an accusation, if they have anything against me!",
+      "dynamic": "Only some Jews from the province of Asia were there—and they are the ones who should be standing here before you pressing charges, if they really had anything against me!",
+      "exegetical_note": "A razor-sharp Roman legal stroke! Under Roman cognitio procedure, accusers who initiated a charge and failed to appear at trial (destitutio) risked having the case thrown out and facing severe counter-penalties under the Senatus Consultum Turpillianum! Notice Paul’s vivid rhetorical anacoluthon in SR-GNT (Τινὲς δὲ ἀπὸ τῆς Ἀσίας Ἰουδαῖοι, οὓς ἔδει…, 𝔓⁷⁴ ℵ A B C E, using imperfect of unfulfilled obligation ἔδει, locked lemma δεῖ, plus refined optative εἴ τι ἔχοιεν) against Byzantine present οὓς δεῖ (𝔐, attaching the Asian Jews to v. 18)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Or let these [men] themselves say what wrongdoing they found when I stood before the council [Sanhedrin],",
+      "literary": "Or else let these men who are here state what wrongdoing they found when I stood before the Sanhedrin,",
+      "dynamic": "Otherwise, let the men standing right here tell you what crime they found me guilty of when I stood before the high council—",
+      "exegetical_note": "Since the actual Asian witnesses never showed up, Paul challenges the Sanhedrin delegation present in Caesarea (αὐτοὶ οὗτοι, Ananias and the elders) with third-person imperative εἰπάτωσαν (‘let them declare!’) to name a single concrete offense (ἀδίκημα, ‘legal wrong / crime’) established at the Sanhedrin session (23:1–10). SR-GNT omits ἐν ἐμοί (‘in me’, 𝔓⁷⁴ ℵ A B C E) added by Byzantine 𝔐."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "other-than concerning this one utterance which I cried-out standing among them: “Concerning [the] resurrection of [the] dead I am being judged today before you.”’",
+      "literary": "unless it was for this one exclamation I cried out while standing among them: “It is over the resurrection of the dead that I am on trial before you today.”’",
+      "dynamic": "unless it was that single statement I shouted while standing among them: “I am on trial before you today because of the resurrection of the dead!”’",
+      "exegetical_note": "Paul closes his defense with deft courtroom wit, reducing the entire Sanhedrin uproar to his one theological declaration in 23:6—which any Roman governor immediately recognizes as an intra-Jewish doctrinal debate outside imperial criminal jurisdiction (cf. 23:29). SR-GNT preserves the reduplicated aorist ἐκέκραξα (from κράζω, 𝔓⁷⁴ ℵ A B C) and ἐφʼ ὑμῶν (‘before / in the presence of you’, ℵ A B C E) against Byzantine ἔκραξα … ὑφʼ ὑμῶν (‘by you’, 𝔐)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Felix put them off, knowing more-accurately the things concerning the Way, having said, ‘Whenever Lysias the chiliarch [tribune] comes-down, I will decide the matters concerning you’;",
+      "literary": "Then Felix, having a rather accurate knowledge of the Way, adjourned the proceedings, saying, ‘When Lysias the tribune comes down, I will decide your case.’",
+      "dynamic": "Felix, who already knew a great deal about the Way, adjourned the trial and told them, ‘Once Commander Lysias comes down here, I will make a final decision on your case.’",
+      "exegetical_note": "Elative comparative ἀκριβέστερον (‘rather accurately / quite well’) explains why Felix sees straight through Tertullus’s caricature of τῆς Ὁδοῦ (locked titular ‘the Way’, capitalized across all three tiers): Caesarea itself hosted Philip’s family and Cornelius’s household, and Felix’s Jewish wife Drusilla (v. 24) belonged to the Herodian dynasty closely acquainted with Jesus and the early movement. Deferring the case (Ἀνεβάλετο, Latin ampliatio) pending Lysias’s testimony was legally plausible—yet Lysias is never summoned, revealing Felix’s political stalling. SR-GNT opens concisely with Ἀνεβάλετο δὲ αὐτούς … εἴπας (𝔓⁷⁴ ℵ A B C E) against Byzantine adding Ἀκούσας δὲ ταῦτα (‘Having heard these things’, 𝔐)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "having ordered the centurion [for] him to be kept-under-guard and to have relaxation [liberty], and to hinder none of his own [friends] to minister to him.",
+      "literary": "He gave orders to the centurion that Paul should be kept in custody yet allowed some freedom, and that none of his friends should be prevented from attending to his needs.",
+      "dynamic": "He instructed the centurion to keep Paul under guard but grant him some liberty, and not to stop any of his friends from visiting and caring for his needs.",
+      "exegetical_note": "Ἄνεσις (‘relaxation / leniency’) denotes custodia libera or light military detention—confirmation that Felix recognized Paul’s innocence even while refusing to acquit him! Allowing τῶν ἰδίων αὐτοῦ (‘his own people / friends’, including Luke and Caesarean believers like Philip) to serve him (ὑπηρετεῖν) would also supply food, care, and correspondence during his two-year Caesarean stay. SR-GNT reads τηρεῖσθαι αὐτόν … ὑπηρετεῖν αὐτῷ (𝔓⁷⁴ ℵ A B C E) against Byzantine τὸν Παῦλον … ὑπηρετεῖν ἢ προσέρχεσθαι αὐτῷ (‘or to visit him’, 𝔐)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after some days, Felix, having arrived with Drusilla his own wife, being Jewish, sent-for Paul and heard him concerning the faith in Christ.",
+      "literary": "After some days Felix came with his wife Drusilla, who was Jewish; he sent for Paul and listened to him speak about faith in Christ.",
+      "dynamic": "Several days later Felix arrived with his wife Drusilla, who was Jewish. He sent for Paul and listened as Paul spoke about faith in Christ.",
+      "exegetical_note": "Drusilla (born c. AD 38) was the youngest daughter of Herod Agrippa I (Acts 12) and sister of Agrippa II and Bernice (Acts 25–26). Josephus (Ant. 20.141–144) relates that Felix, aided by a Cypriot Jewish magician named Atomos (or Simon), seduced the teenage Drusilla away from her husband King Azizus of Emesa in blatant violation of Jewish law—a scandalous union that sets up the sting of v. 25! SR-GNT reads τῇ ἰδίᾳ γυναικί (‘his own wife’, B C² E) and εἰς Χριστόν (B E 𝔐) against Byzantine omitting ἰδίᾳ (𝔐) and Alexandrian ℵ A 33 adding Ἰησοῦν (‘Christ Jesus’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as he was discoursing concerning righteousness and self-control and the judgment that-is-about-to-come, having become terrified, Felix answered, ‘For the present go-away, and having found an opportune-time, I will summon you’;",
+      "literary": "Yet as Paul discoursed on righteousness, self-control, and the judgment yet to come, dread seized Felix and he replied, ‘Leave for now; when a fitting occasion opens, I will summon you.’",
+      "dynamic": "As Paul spoke fearlessly about righteousness, self-control, and the coming judgment, Felix grew terrified and cut him off: ‘That is enough for now! Leave, and when it is convenient, I will send for you again.’",
+      "exegetical_note": "Paul’s three chosen topics cut straight to the conscience of Felix and Drusilla: locked lemma δικαιοσύνη (‘righteousness / justice’, confronting Felix’s notorious venality and cruelty), ἐγκράτεια (‘self-control / moral restraint’, confronting his adulterous seduction of Drusilla), and τοῦ κρίματος τοῦ μέλλοντος (‘the coming judgment’, shattering Roman imperial impunity). Idiomatic accusative Τὸ νῦν ἔχον means ‘for the present moment’. SR-GNT reads concise τοῦ μέλλοντος (𝔓⁷⁴ ℵ A B C E) against Byzantine τοῦ μέλλοντος ἔσεσθαι (𝔐)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "at-the-same-time also hoping that money will be given to him by Paul; therefore also sending-for him more-frequently, he was conversing with him.",
+      "literary": "At the same time he was hoping that Paul would give him money; so he sent for him quite often and conversed with him.",
+      "dynamic": "At the same time, Felix was hoping Paul would offer him a bribe, so he kept sending for him frequently to talk with him.",
+      "exegetical_note": "Having heard Paul mention bringing charitable funds to Jerusalem (v. 17), the greedy procurator fished repeatedly for a bribe—a flagrant violation of the Roman Lex Julia de repetundis forbidding provincial governors to take money for releasing prisoners! Paul’s integrity refuses to buy his own freedom. SR-GNT omits the explanatory clause ὅπως λύσῃ αὐτόν (‘so that he might release him’, 𝔓⁷⁴ ℵ A B C E) added by Byzantine 𝔐."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ACT-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And two-years having been fulfilled, Felix received Porcius Festus [as] successor; and wishing to lay-up a favor [grace] for the Jews, Felix left Paul having been bound.",
+      "literary": "When two years had been completed, Felix was succeeded by Porcius Festus; and wishing to do the Jews a favor, Felix left Paul in prison.",
+      "dynamic": "When two full years had passed, Porcius Festus succeeded Felix as governor. Still hoping to curry favor with the Jewish leaders, Felix left Paul behind in chains.",
+      "exegetical_note": "After two years of unjust detention (c. AD 57–59, Διετίας πληρωθείσης, locked verb πληρόω), Emperor Nero recalled Felix to Rome following violent clashes between Jewish and Syrian citizens in Caesarea (Josephus, Ant. 20.182) and appointed Porcius Festus as successor (procurator c. AD 59–62). Idiomatic χάριτα καταθέσθαι (‘to deposit / lay up political favor’, locked lemma χάρις in its non-theological diplomatic register, cf. 25:3, 9) reveals Felix’s cynical farewell bid to appease Jewish complaints before facing Nero’s inquiry. SR-GNT preserves Hellenistic accusative singular χάριτα (𝔓⁷⁴ ℵ A B C E) against Byzantine plural χάριτας (𝔐); Western witnesses (614, syrʰᵐᵍ) add that Felix kept Paul in custody ‘on account of Drusilla’ (διὰ Δρούσιλλαν)."
+    }
+  ]
+}

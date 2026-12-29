@@ -1,0 +1,756 @@
+{
+  "book_code": "JHN",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "JHN-6-P1",
+      "title": "The Feeding of the Five Thousand",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "JHN-6-P2",
+      "title": "Jesus Walks upon the Sea",
+      "start_verse": 16,
+      "end_verse": 21
+    },
+    {
+      "id": "JHN-6-P3",
+      "title": "The Crowd Seeks Jesus and Asks for the Bread from Heaven",
+      "start_verse": 22,
+      "end_verse": 34
+    },
+    {
+      "id": "JHN-6-P4",
+      "title": "‘I Am the Bread of Life’",
+      "start_verse": 35,
+      "end_verse": 51
+    },
+    {
+      "id": "JHN-6-P5",
+      "title": "Feeding upon the Flesh and Blood of the Son of Man",
+      "start_verse": 52,
+      "end_verse": 59
+    },
+    {
+      "id": "JHN-6-P6",
+      "title": "The Hard Saying, Mass Departure, and Peter’s Confession",
+      "start_verse": 60,
+      "end_verse": 71
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "After these [things], Jesus went-away across the Sea of Galilee, [that] of Tiberias.",
+      "literary": "After these things, Jesus crossed to the far side of the Sea of Galilee—also called the Sea of Tiberias.",
+      "dynamic": "Afterward, Jesus traveled across to the opposite shore of the Sea of Galilee, which people also called the Sea of Tiberias.",
+      "exegetical_note": "Μετὰ ταῦτα (‘After these things’) shifts the scene from Jerusalem (ch. 5) back to Galilee without fixing an exact interval (cf. 3:22; 5:1; 7:1). The double genitive τῆς Γαλιλαίας τῆς Τιβεριάδος clarifies the traditional Jewish lake-name for wider Greco-Roman readers by adding the newer city name Tiberias, founded by Herod Antipas around 18–20 CE on the western shore (cf. 21:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now a large crowd was following him, because they were beholding the signs which he was doing upon the [ones] being-sick.",
+      "literary": "And a vast crowd kept following him, because they were beholding the signs he was performing upon the sick.",
+      "dynamic": "A huge crowd kept following him because they kept witnessing the miraculous signs he was performing by healing the sick.",
+      "exegetical_note": "Three coordinated imperfects (Ἠκολούθει ... ἐθεώρων ... ἐποίει) paint sustained, repeated activity: the throng continuously trailed Jesus while watching (θεωρέω, reflective observation) his ongoing healing signs (σημεῖα). Earliest witnesses (𝔓⁶⁶, ℵ, B, D, L, W) read Ἠκολούθει δὲ ... ἐθεώρων τὰ σημεῖα, whereas the Byzantine Majority (𝔐) opens with Καὶ ἠκολούθει and reads ἑώρων αὐτοῦ τὰ σημεῖα (‘were seeing his signs’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus went-up into the mountain, and there he was sitting with his disciples.",
+      "literary": "Then Jesus climbed the hillside, and there he was seated with his disciples.",
+      "dynamic": "Jesus climbed up into the hills and sat down there with his disciples.",
+      "exegetical_note": "Aorist Ἀνῆλθεν (‘went up’) paired with imperfect ἐκάθητο (‘was seated’) evokes both the rising Golan uplands northeast of the lake and Mosaic Sinai imagery (Exod 19:3; 24:12–18)—a typology sharpened immediately by the Passover notice in v. 4. Earliest Alexandrian witnesses omit the article before Ἰησοῦς, whereas 𝔐 adds ὁ Ἰησοῦς."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now near was the Passover, the feast of the Judeans.",
+      "literary": "Now the Passover, the Jewish festival, was close at hand.",
+      "dynamic": "The Jewish festival of Passover was now very near.",
+      "exegetical_note": "This second of John’s three named Passovers (2:13; 6:4; 11:55) provides the theological key to the entire chapter: Exodus deliverance, crossing the sea (vv. 16–21), wilderness manna (vv. 31–58), and the Paschal lamb whose flesh is eaten (vv. 51–56). Here τῶν Ἰουδαίων denotes covenantal Jewish festival observance rather than hostile Jerusalem authorities."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Having lifted-up therefore [his] eyes, Jesus, and having beheld that a large crowd is coming to him, says to Philip, ‘From where shall we buy loaves, so that these may eat?’",
+      "literary": "Lifting up his eyes, then, and beholding a vast crowd streaming toward him, Jesus said to Philip, ‘Where shall we buy loaves of bread so that these people may eat?’",
+      "dynamic": "When Jesus looked up and saw a huge crowd making its way toward him, he asked Philip, ‘Where can we buy enough bread to feed all these people?’",
+      "exegetical_note": "John selects the contemplative vision verb θεασάμενος (‘having beheld’, cf. 1:14, 32; 4:35) followed by vivid historical present λέγει (‘says’). Jesus singles out Philip because Philip hailed from nearby Bethsaida (1:44; 12:21). SR-GNT reads deliberative aorist subjunctive ἀγοράσωμεν (‘are we to buy’, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, A, B, D, L) and anarthrous Φίλιππον, whereas 𝔐 reads future ἀγοράσομεν and τὸν Φίλιππον, and transposes ὁ Ἰησοῦς τοὺς ὀφθαλμούς."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now this he was saying testing him, for he himself knew what he was about to do.",
+      "literary": "Now he was saying this to test him, for he himself already knew what he was about to do.",
+      "dynamic": "He posed this question simply to test Philip, since he already knew what he meant to do.",
+      "exegetical_note": "Present participle πειράζων (‘testing’) echoes YHWH testing Israel in the wilderness with heavenly bread (Exod 16:4 LXX πειράσω), while pluperfect ᾔδει with emphatic αὐτός (‘he himself knew’) highlights Jesus’ sovereign foreknowledge throughout the Gospel (cf. 2:25; 6:64; 13:1)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Philip answered him, ‘Two hundred denarii [worth of] loaves do not suffice for them, so that each might receive a little.’",
+      "literary": "Philip answered him, ‘Two hundred denarii worth of loaves would not suffice for them, even for each to receive a morsel.’",
+      "dynamic": "Philip replied, ‘Two hundred days’ wages would not buy enough loaves for each person here to get even a scrap!’",
+      "exegetical_note": "One denarius represented a standard daily wage for an agricultural laborer (Matt 20:2), making two hundred denarii roughly seven to eight months’ earnings. Earliest manuscripts (𝔓⁷⁵, ℵ, B, L, W) read concise ἕκαστος βραχύ λάβῃ (‘each might receive a little’), whereas 𝔓⁶⁶, A, D, and 𝔐 expand to ἕκαστος αὐτῶν βραχύ τι λάβῃ (‘each of them might receive some little bit’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Says to him one out of his disciples, Andrew the brother of Simon Peter,",
+      "literary": "One of his disciples, Andrew, Simon Peter’s brother, said to him,",
+      "dynamic": "Another of his disciples, Andrew, Simon Peter’s brother, spoke up to him:",
+      "exegetical_note": "Dramatic historical present Λέγει introduces Andrew (already linked with Philip from Bethsaida in 1:40–44 and paired with him again in 12:22), who routinely brings others to Jesus yet still measures resources purely by human calculation."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘There is a young-boy here who has five barley loaves and two small-fish; yet what are these unto so-many?’",
+      "literary": "‘There is a lad here who has five barley loaves and two small fish—yet what do these amount to for so many?’",
+      "dynamic": "‘There is a young boy here with five barley loaves and two small fish. But what good is that for such a massive crowd?’",
+      "exegetical_note": "Diminutive παιδάριον (‘young boy’, NT hapax) carries five barley loaves (ἄρτους κριθίνους—the inexpensive grain of the poor, directly evoking Elisha’s feeding of a hundred men with twenty barley loaves in 2 Kgs 4:42–44 LXX) and two ὀψάρια (diminutive for small salted or dried fish eaten as relish with bread; in the NT exclusive to John 6:9, 11; 21:9–13). SR-GNT follows 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, L, W in omitting ἓν (‘one’) and using masculine relative ὃς (constructio ad sensum with neuter παιδάριον), whereas 𝔐 reads παιδάριον ἓν ὧδε, ὃ."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus said, ‘Make the people recline.’ Now there was much grass in the place. Therefore the men reclined, the number [being] about five thousand.",
+      "literary": "Jesus said, ‘Have the people recline.’ Now thick grass covered that place; so the men reclined, numbering about five thousand.",
+      "dynamic": "Jesus told them, ‘Direct everyone to sit down.’ Thick grass covered the hillside, so the people settled down—the men alone numbering around five thousand.",
+      "exegetical_note": "Notice the deliberate lexical contrast between inclusive τοὺς ἀνθρώπους (‘the people’, encompassing women and children) and specific οἱ ἄνδρες (‘the men’, numbering about 5,000, implying a still larger total gathering). Verb ἀναπίπτω (‘recline at a banquet’) and lush spring grass (χόρτος πολύς, matching Passover season and Ps 22:2 [23:2] LXX) frame the meal as a messianic Passover banquet. SR-GNT reads asyndetic Εἶπεν, first-aorist Ἀνέπεσαν, and ὡς, whereas 𝔐 reads Εἶπεν δέ, Ἀνέπεσον, and ὡσεί."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore took the loaves, and having given-thanks, distributed [them] to the [ones] reclining; likewise also out of the small-fish, as much as they were wanting.",
+      "literary": "So Jesus took the loaves, offered thanks, and passed them out to those who were reclining, doing the same with the small fish—giving them as much as they wished.",
+      "dynamic": "So Jesus took the loaves, spoke a prayer of thanksgiving, and handed them out to the people seated around him. In the same way, he shared the small fish until everyone had all they wanted.",
+      "exegetical_note": "Two striking Johannine details stand out: (1) εὐχαριστήσας (‘having given thanks’, rather than Synoptic εὐλόγησεν ‘blessed’; echoed in v. 23) resonates unmistakably with early Christian Eucharistic thanksgiving (1 Cor 11:24; Luke 22:19); and (2) earliest manuscripts (𝔓⁶⁶, 𝔓⁷⁵, ℵ*, A, B, L, W) read διέδωκεν τοῖς ἀνακειμένοις without mediating disciples—portraying Jesus himself as the sovereign Host—whereas ℵ^c, D, Θ, and 𝔐 insert τοῖς μαθηταῖς, οἱ δὲ μαθηταί (‘to the disciples, and the disciples to those reclining’) via Synoptic harmonization (Matt 14:19; Mark 6:41). SR-GNT also reads οὖν vs. 𝔐 δέ."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when they were filled, he says to his disciples, ‘Gather-together the leftover fragments, so that not anything may perish [be lost].’",
+      "literary": "Once they were satisfied, he said to his disciples, ‘Collect the remaining broken pieces, so that none may be lost.’",
+      "dynamic": "Once everyone had eaten their fill, Jesus told his disciples, ‘Collect all the leftover pieces so that none of it is lost.’",
+      "exegetical_note": "Historical present λέγει introduces Jesus’ command Συναγάγετε τὰ περισσεύσαντα κλάσματα (‘Gather together the leftover broken pieces’, language echoed liturgically in Didache 9:4 for the church’s ingathering). Crucially, ἵνα μή τι ἀπόληται (‘so that nothing may perish/be lost’) anticipates both the perishing food of v. 27 (ἀπολλυμένην) and Jesus’ solemn pledge in v. 39 not to lose a single one of those the Father has given him (μὴ ἀπολέσω ἐξ αὐτοῦ)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they gathered-together and filled twelve wicker-baskets of fragments out of the five barley loaves, which were left-over to the [ones] having eaten.",
+      "literary": "So they collected them and packed twelve wicker baskets with broken pieces remaining from the five barley loaves after everyone had eaten.",
+      "dynamic": "The disciples gathered everything together and filled twelve carrying baskets with leftover pieces from those five barley loaves after everyone had eaten.",
+      "exegetical_note": "Twelve κόφινοι (woven wicker hand-baskets distinctively carried by Jewish travelers) symbolize both overflowing messianic abundance—far exceeding the original five barley loaves—and the restored twelve tribes of Israel (matching the Twelve introduced in v. 67). Perfect active participle τοῖς βεβρωκόσιν (from βιβρώσκω, ‘those who had eaten’) is a New Testament hapax legomenon. SR-GNT reads plural verb ἃ ἐπερίσσευσαν with neuter plural subject, while 𝔐 follows Attic concord with singular ἐπερίσσευσεν."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The people therefore, having seen what signs he did, were saying, ‘This [one] is truly the Prophet, the [One] coming into the world.’",
+      "literary": "When the crowd saw the signs he performed, they kept saying, ‘Truly this is the Prophet coming into the world!’",
+      "dynamic": "Seeing the miraculous signs Jesus had performed, the people kept saying, ‘Without a doubt, this is the promised Prophet who comes into the world!’",
+      "exegetical_note": "Textual note: SR-GNT adopts plural ἃ ἐποίησεν σημεῖα without ὁ Ἰησοῦς (𝔓⁷⁵, B, 091, Sahidic), linking the feeding with the earlier healing signs of v. 2; whereas 𝔓⁶⁶, ℵ, A, D, L, W, and 𝔐 read singular ὃ ἐποίησεν σημεῖον (with 𝔐 adding ὁ Ἰησοῦς) to point strictly to the feeding miracle. Acclaiming Jesus as ὁ προφήτης ὁ ἐρχόμενος invokes the eschatological Prophet like Moses promised in Deut 18:15, 18 (cf. 1:21, 25; 7:40), whom Jewish tradition expected to renew Moses’ gift of heavenly manna."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JHN-6-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore, having known that they are about to come and seize him so that they might make [him] king, withdrew again into the mountain, he himself alone.",
+      "literary": "Knowing, then, that they were poised to come and seize him by force to crown him king, Jesus retreated once more onto the mountain completely alone.",
+      "dynamic": "Jesus perceived that they were ready to come and seize him by force to make him their king, so he slipped away again into the hills all by himself.",
+      "exegetical_note": "Verb ἁρπάζειν (‘snatch / seize by force’, cf. 10:12, 28–29) exposes the crowd’s nationalist zeal near Passover to draft Jesus as a political messiah-king. Jesus repudiates coerced earthly kingship here just as he will later redefine his royal reign before Pilate (18:36–37). SR-GNT omits repeated αὐτόν before βασιλέα and retains πάλιν (‘again’, returning to the mountain of v. 3, 𝔓⁷⁵, ℵ^c, A, B, D, L, W), whereas 𝔐 inserts αὐτόν and omits πάλιν."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when evening came-to-be, his disciples went-down to the sea,",
+      "literary": "When evening fell, his disciples went down to the sea,",
+      "dynamic": "When evening came, his disciples walked down to the lakeshore,",
+      "exegetical_note": "Transitioning into the fifth Johannine sign, the narrator marks nightfall (ὀψία ἐγένετο) as the disciples descend from the hillside to the eastern shore of the lake."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having embarked into a boat, they were going across the sea to Capernaum. And darkness had already come-to-be, and not-yet had Jesus come to them.",
+      "literary": "and getting into a boat, they set out across the sea toward Capernaum. Darkness had already fallen, and Jesus had not yet joined them.",
+      "dynamic": "climbed into a boat, and started heading across the lake toward Capernaum. By now darkness had completely settled in, and Jesus had still not come to them.",
+      "exegetical_note": "Two pluperfects (ἐγεγόνει ... ἐληλύθει) set an ominous stage: physical night coincides with Johannine σκοτία (‘darkness’, cf. 1:5; 3:19; 13:30) during Jesus’ absence. SR-GNT reads anarthrous εἰς πλοῖον (‘a boat’), Καφαρναούμ, and οὔπω (‘not yet’, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L, W), whereas 𝔐 reads εἰς τὸ πλοῖον (‘the boat’), Καπερναούμ, and οὐκ (‘not’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the sea, a great wind blowing, was being roused-up.",
+      "literary": "Meanwhile the sea was churning violently as a strong wind blew.",
+      "dynamic": "A fierce gale swept across the lake, whipping the water into rough waves.",
+      "exegetical_note": "Terse classical syntax—enclitic τέ, genitive absolute ἀνέμου μεγάλου πνέοντος, and imperfect passive διηγείρετο (‘was being thoroughly stirred up’)—vividly captures the sudden violent squalls that funnel down the Golan ravines onto the low-lying Sea of Galilee."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Having rowed therefore about twenty-five or thirty stadia, they behold Jesus walking upon the sea and coming near to the boat, and they became afraid.",
+      "literary": "When they had rowed some twenty-five or thirty stadia, they beheld Jesus walking upon the sea and drawing near to the boat, and they were terrified.",
+      "dynamic": "After they had rowed about three or three and a half miles out, they saw Jesus walking right across the surface of the water, coming closer to the boat—and terror seized them.",
+      "exegetical_note": "Perfect participle Ἐληλακότες (from ἐλαύνω, ‘drive / row’) places the boat twenty-five to thirty stadia from shore (1 stadion ≈ 185 m, so roughly 4.5–5.5 km or 3–3.5 miles—well into the open waters of the lake, ruling out any shoreline optical illusion). Dramatic historical present θεωροῦσιν (‘they behold’) highlights their awe-struck terror (ingressive aorist ἐφοβήθησαν) at a phenomenon Israel’s Scriptures ascribe solely to YHWH—treading upon the waves of the sea (Job 9:8 LXX περιπατῶν ... ἐπὶ θαλάσσης; Ps 76:20 [77:19] LXX; Isa 43:16)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he says to them, ‘I am; stop being afraid.’",
+      "literary": "But he said to them, ‘I am; do not be afraid.’",
+      "dynamic": "Then he called out to them, ‘It is I—I am here! Do not be afraid.’",
+      "exegetical_note": "Following historical present λέγει, absolute Ἐγώ εἰμι functions on two interlocking levels: in ordinary speech it reassures the panicked disciples (‘It is I’), while in the context of walking upon the raging Passover sea it directly echoes YHWH’s sovereign theophanic self-revelation אֲנִי הוּא / ἐγώ εἰμι paired with the divine comfort ‘Fear not’ in Deutero-Isaiah (Isa 41:4, 10; 43:1–2, 5, 10–11; 51:12; Exod 3:14). Present imperative μὴ φοβεῖσθε carries the force ‘cease being afraid’."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JHN-6-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they were willing to receive him into the boat, and immediately the boat came-to-be at the land to which they were going.",
+      "literary": "So they eagerly welcomed him into the boat, and at once the boat reached the shore toward which they were bound.",
+      "dynamic": "Eagerly they moved to take him aboard, and instantly the boat reached the shore where they were heading.",
+      "exegetical_note": "Imperfect Ἤθελον λαβεῖν (‘were willing/eager to receive’) combined with εὐθέως ἐγένετο (‘at once came to be at the land’) underscores the miraculous deliverance across the stormy waters, recalling Ps 106:29–30 [107:29–30] LXX (‘he guided them to the harbor they desired’) and completing the Passover Sea-crossing motif before the wilderness-manna discourse begins. SR-GNT orders ἐγένετο τὸ πλοῖον vs. 𝔐 τὸ πλοῖον ἐγένετο."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On the next-day the crowd, the [one] standing across the sea, saw that another small-boat was not there except one, and that Jesus did not enter-together with his disciples into the boat, but alone his disciples went-away;",
+      "literary": "The next day, the crowd that remained on the far side of the sea realized that only one small boat had been there, and that Jesus had not boarded the boat with his disciples, but that his disciples had departed alone.",
+      "dynamic": "The next morning, the crowd that had stayed behind on the eastern shore realized that only one small boat had been there the evening before. They knew Jesus had not climbed into it with his disciples, and that his disciples had sailed off without him.",
+      "exegetical_note": "Complex narrative sentence setting up the crowd’s bewilderment at Jesus’ unexplained crossing. Earliest manuscripts (𝔓⁷⁵, ℵ*, B, L, W) read plural finite εἶδον (constructio ad sensum with collective ὁ ὄχλος), end concisely at εἰ μὴ ἕν (‘except one’), and use τὸ πλοῖον; whereas 𝔐 reads participle ἰδών, inserts the explanatory gloss ἐκεῖνο εἰς ὃ ἐνέβησαν οἱ μαθηταὶ αὐτοῦ (‘that one into which his disciples had embarked’), and repeats diminutive τὸ πλοιάριον."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "other boats came out of Tiberias near the place where they ate the bread, the Lord having given-thanks.",
+      "literary": "Other boats from Tiberias put ashore near the spot where they had eaten the bread after the Lord offered thanks.",
+      "dynamic": "Meanwhile, several other boats arrived from Tiberias and landed near the spot where the people had eaten the bread after the Lord gave thanks.",
+      "exegetical_note": "Parenthetical notice explaining how the crowd obtained transport across the lake. Genitive absolute εὐχαριστήσαντος τοῦ Κυρίου (‘after the Lord had given thanks’) intentionally recalls v. 11 and uses the rare pre-resurrection narrative title ὁ Κύριος (‘the Lord’, cf. 4:1; 11:2), signaling to Christian hearers the Eucharistic resonance of the multiplied bread. SR-GNT reads asyndetic ἄλλα ἦλθεν πλοῖα (𝔓⁷⁵, B, L), whereas 𝔐 reads ἄλλα δὲ ἦλθεν πλοιάρια."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "When therefore the crowd saw that Jesus is not there, nor his disciples, they themselves embarked into the small-boats and came to Capernaum, seeking Jesus.",
+      "literary": "So when the crowd saw that neither Jesus nor his disciples were there, they themselves boarded the small boats and crossed to Capernaum in search of Jesus.",
+      "dynamic": "Once the crowd saw that neither Jesus nor his disciples were anywhere around, they piled into those boats themselves and headed across to Capernaum looking for Jesus.",
+      "exegetical_note": "Retained present οὐκ ἔστιν (‘is not’) reflects vivid indirect discourse, while ζητοῦντες τὸν Ἰησοῦν (‘seeking Jesus’) introduces the key Johannine motif of searching for Jesus with mixed or mistaken motives (cf. 1:38; 6:26; 7:34). SR-GNT reads τὰ πλοιάρια and Καφαρναούμ vs. 𝔐 τὰ πλοῖα and Καπερναούμ."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having found him across the sea, they said to him, ‘Rabbi, when have you come-to-be here?’",
+      "literary": "Upon finding him across the sea, they asked him, ‘Rabbi, when did you arrive here?’",
+      "dynamic": "When they tracked him down across the lake, they asked, ‘Rabbi, when did you get here?’",
+      "exegetical_note": "Here πέραν τῆς θαλάσσης (‘across the sea’) is viewed from the eastern departure shore, meaning Capernaum on the northwest side. Perfect γέγονας (‘have you come to be here?’) compresses both ‘when’ and an astonished unspoken ‘how’—a question Jesus deliberately bypasses to expose their deeper spiritual hunger."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered them and said, ‘Amen, amen, I say to you, you seek me not because you saw signs, but because you ate out of the loaves and were filled-full.",
+      "literary": "Jesus answered them, ‘Truly, truly, I tell you, you search for me not because you saw signs, but because you ate of the loaves and were completely filled.",
+      "dynamic": "Jesus replied to them, ‘I tell you the solemn truth: you are hunting for me not because you understood the miraculous signs, but simply because you ate all the bread you wanted and filled your stomachs.",
+      "exegetical_note": "First of four doubled Ἀμὴν ἀμήν pronouncements structuring the Capernaum discourse (6:26, 32, 47, 53). Jesus draws a razor-sharp distinction between merely witnessing a spectacle and seeing σημεῖα (‘signs’)—visible pointers disclosing who he is. Verb ἐχορτάσθητε (from χορτάζω, originally fattening animals on fodder/χόρτος) bluntly exposes purely material appetite."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Work not [for] the food that is perishing, but [for] the food that remains unto eternal life, which the Son of Man will give to you; for this [One] the Father—God—sealed.’",
+      "literary": "Do not toil for food that perishes, but for the food that remains unto eternal life, which the Son of Man will grant you; for God the Father has sealed him as his own.’",
+      "dynamic": "Stop working for food that goes bad and perishes! Work instead for the food that lasts into eternal life—the food the Son of Man will give you, for God the Father has placed his own seal of approval upon him.’",
+      "exegetical_note": "Pivotal transition from physical loaves to spiritual nourishment: present imperative Ἐργάζεσθε contrasts βρῶσις ἀπολλυμένη (‘perishing food’) with βρῶσις μένουσα εἰς ζωὴν αἰώνιον (‘food enduring/remaining unto eternal life’, uniting locked μένω and ζωὴ αἰώνιος). Paradoxically, the food they are summoned to work for is a gift the Son of Man will freely bestow (δώσει, anticipating v. 51). Constative aorist ἐσφράγισεν (‘sealed’, cf. 3:33) with solemn apposition ὁ Πατὴρ ... ὁ Θεός depicts royal authentication—confirming the Son of Man as God’s accredited Envoy (already attested by the Spirit descending and remaining upon him in 1:32–33)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they said to him, ‘What should we be doing, so that we may be working the works of God?’",
+      "literary": "So they asked him, ‘What should we do to carry out the works of God?’",
+      "dynamic": "So they asked him, ‘What do we need to do so we can accomplish the works God desires?’",
+      "exegetical_note": "Picking up Jesus’ verb ἐργάζεσθε (v. 27), the crowd asks in plural τὰ ἔργα τοῦ Θεοῦ (‘the works of God’), thinking in terms of multiple pious deeds or Torah performances that might merit God’s favor."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered and said to them, ‘This is the work of God, that you be believing into [the One] whom that [One] sent-forth.’",
+      "literary": "Jesus answered and said to them, ‘This is God’s work: that you keep on believing in the One he sent.’",
+      "dynamic": "Jesus answered them, ‘This is the one work God asks of you: keep putting your trust in the One he sent.’",
+      "exegetical_note": "Jesus collapses their plural ‘works’ into a single decisive ‘work of God’ (τὸ ἔργον τοῦ Θεοῦ): active, relational allegiance expressed by signature Johannine πιστεύω εἰς (‘believe into’). Earliest witnesses (ℵ, A, B, L, W) read durative present subjunctive πιστεύητε (‘keep on believing’, followed by SR-GNT) and ὁ Ἰησοῦς, whereas 𝔓⁶⁶, D, Θ, and 𝔐 read aorist subjunctive πιστεύσητε (‘come to believe’) and anarthrous Ἰησοῦς. Verb ἀπέστειλεν (‘sent forth’) invokes Jewish šālîaḥ agency alongside emphatic ἐκεῖνος (‘that One’, i.e., God)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they said to him, ‘What sign therefore do you yourself do, so that we may see and believe you? What [work] do you do?",
+      "literary": "So they said to him, ‘What sign, then, will you perform, that we may see it and believe you? What work will you accomplish?",
+      "dynamic": "Then they challenged him, ‘What miraculous sign are you going to show us so we can see it and believe you? What remarkable work will you perform?",
+      "exegetical_note": "Breathless irony: the very day after eating miraculous loaves, the crowd demands an even grander authenticating sign! Emphatic σύ (‘you yourself’) sets up a comparison with Moses in v. 31, while dative πιστεύσωμέν σοι (‘believe you’—bare credence in a claim, rather than πιστεύω εἰς) reveals their transactional stance."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Our fathers ate the manna in the wilderness, just-as it stands written, “Bread out of heaven he gave them to eat.”’",
+      "literary": "Our forefathers ate manna in the wilderness; just as it stands written, “Bread from heaven he gave them to eat.”’",
+      "dynamic": "Our ancestors ate manna in the wilderness—just as the Scripture says, “He gave them bread from heaven to eat.”’",
+      "exegetical_note": "Periphrastic perfect ἐστιν γεγραμμένον (‘stands written’) introduces a composite Scripture citation anchored in Ps 77:24 [78:24] LXX (ἄρτον οὐρανοῦ ἔδωκεν αὐτοῖς) fused with Exod 16:4, 15 and Neh 9:15. In Jewish messianic expectation (cf. 2 Bar. 29:8; Mekhilta on Exod 16:25), the final Redeemer would surpass Moses’ single-day feast by raining manna down again continuously from heaven."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore said to them, ‘Amen, amen, I say to you, not Moses has given you the bread out of heaven, but my Father is giving you the bread out of heaven, the genuine [one].",
+      "literary": "Jesus therefore said to them, ‘Truly, truly, I say to you: it is not Moses who has given you the bread from heaven, but my Father who is giving you the true bread from heaven.",
+      "dynamic": "Jesus answered them, ‘I tell you the solemn truth: it was not Moses who gave you the bread from heaven—no, it is my Father who right now is giving you the true and genuine bread from heaven.",
+      "exegetical_note": "Second doubled Ἀμὴν ἀμήν declaration, executing a classic rabbinic midrashic correction of the crowd’s Scripture quote along three axes: (1) the true Giver was never Moses (οὐ Μωϋσῆς) but God (‘my Father’); (2) completed past tense δέδωκεν (‘has given’) yields to ongoing present δίδωσιν (‘is giving’ right now); and (3) provisional wilderness manna yields to τὸν ἄρτον ... τὸν ἀληθινόν (‘the genuine/real/ultimate bread’, locked glossary ἀληθινός). SR-GNT spells Μωϋσῆς vs. 𝔐 Μωσῆς."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For the bread of God is the [one] descending out of heaven and giving life to the world.’",
+      "literary": "For God’s bread is the one descending from heaven and imparting life to the world.’",
+      "dynamic": "For the bread of God is the one who comes down from heaven and gives true life to the entire world.’",
+      "exegetical_note": "Masterful Johannine grammatical double entendre: masculine singular participle ὁ καταβαίνων can refer either to the masculine noun ὁ ἄρτος (‘that bread which descends’) or personally to Jesus himself (‘the One who descends’). Moreover, unlike desert manna given only to Israel, God’s bread imparts divine ζωή universally ‘to the world’ (τῷ κόσμῳ, cf. 1:29; 3:16; 6:51)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JHN-6-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore they said to him, ‘Sir [Lord], always give to us this bread.’",
+      "literary": "Then they said to him, ‘Sir, grant us this bread continually.’",
+      "dynamic": "‘Sir,’ they pleaded, ‘give us this bread every day from now on!’",
+      "exegetical_note": "Closely paralleling the Samaritan woman’s request in 4:15 (‘Sir, give me this water’), the crowd misses the personal referent of ὁ καταβαίνων (v. 33) and asks for an unending supply of heavenly bread (πάντοτε δός)—while addressing Jesus with Κύριε (‘Sir’, carrying deeper ironic resonance of ‘Lord’ for the Gospel’s readers)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus said to them, ‘I am the bread of life; the [one] coming to me shall by-no-means hunger, and the [one] believing into me shall by-no-means thirst ever.",
+      "literary": "Jesus said to them, ‘I am the bread of life. The one who comes to me will never hunger, and the one who believes in me will never ever thirst.",
+      "dynamic": "Jesus declared to them, ‘I am the bread of life. Anyone who comes to me will never go hungry again, and anyone who puts their trust in me will never be thirsty again.",
+      "exegetical_note": "First of the Fourth Gospel’s seven great predicate Ἐγώ εἰμι declarations, unveiled in stately Hebraic synonymous parallelism: ‘coming to me’ (ὁ ἐρχόμενος πρὸς ἐμέ) equals ‘believing into me’ (ὁ πιστεύων εἰς ἐμέ), and emphatic double negations οὐ μὴ πεινάσῃ / οὐ μὴ διψήσει πώποτε (‘shall never hunger ... shall never ever thirst’) evoke both Isaiah’s eschatological banquet (Isa 49:10; 55:1–3) and personified Wisdom’s feast (Prov 9:5; Sir 24:21, where those who eat Wisdom still hunger for more—surpassed completely by Jesus!). SR-GNT omits δέ after Εἶπεν, reads emphatic πρὸς ἐμέ, and uses future indicative διψήσει (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, D, L), whereas 𝔐 adds δέ, uses enclitic πρός με, and assimilates to aorist subjunctive διψήσῃ."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet I said to you that you have even seen me, and you do not believe.",
+      "literary": "Yet I told you that you have indeed seen me, and still you do not believe.",
+      "dynamic": "Yet I told you that you have seen me with your own eyes, and still you refuse to believe.",
+      "exegetical_note": "Perfect ἑωράκατέ με (‘you have seen me’) paired with present οὐ πιστεύετε exposes the tragedy of unbelief: unlike the blind man in ch. 9 or the disciples who behold and believe (v. 40), the crowd has beheld Jesus’ signs and person yet persists in unbelief (pointing back to v. 26). While ℵ, A, and Old Syriac omit με (‘you have seen [it]’), 𝔓⁶⁶, 𝔓⁷⁵, B, C, D, L, W, and 𝔐 firmly attest με."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "All that the Father gives to me will arrive to me, and the [one] coming to me I will by-no-means cast out.",
+      "literary": "All that the Father gives to me will come to me, and the one coming to me I will never drive outside.",
+      "dynamic": "Everyone the Father gives to me will certainly come to me, and whoever comes to me I will never turn away.",
+      "exegetical_note": "Characteristically Johannine collective neuter singular Πᾶν ὃ (‘All that / Everything which’, recurring in v. 39 and 17:2, 24) portrays the entire community of believers as a unified love-gift from the Father to the Son, before immediately shifting to individual masculine singular τὸν ἐρχόμενον (‘the one coming’). Emphatic οὐ μὴ ἐκβάλω ἔξω (‘by no means cast outside’) uses vivid litotes to assure absolute, unbreakable welcome. SR-GNT reads emphatic πρός ἐμέ vs. 𝔐 enclitic πρός με."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Because I have descended from heaven not so that I may do my own will, but the will of the [One] having sent me.",
+      "literary": "For I have descended from heaven not to carry out my own will, but the will of the One who sent me.",
+      "dynamic": "For I have come down from heaven not to carry out my own plans, but to accomplish the will of the One who sent me.",
+      "exegetical_note": "Perfect καταβέβηκα (‘I have descended [and remain here]’) grounds Jesus’ unfailing reception of believers in his total alignment with the Father’s mission (cf. 4:34; 5:30). SR-GNT reads ἀπὸ τοῦ οὐρανοῦ (𝔓⁶⁶, ℵ, B, C, L, T, W) vs. 𝔐 ἐκ τοῦ οὐρανοῦ (assimilated to vv. 31–33, 41–42)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now this is the will of the [One] having sent me, that [of] all that he has given to me, I should not lose [anything] out of it, but will raise it up on the last day.",
+      "literary": "And this is the will of the One who sent me: that I should lose none of all that he has given me, but rather raise it up on the last day.",
+      "dynamic": "And this is the will of the One who sent me: that I should not lose a single person out of all those he has entrusted to me, but should raise them all up on the last day.",
+      "exegetical_note": "Collective neuter singular πᾶν ὃ δέδωκέν μοι (‘all that he has given me’, resuming v. 37 with settled perfect δέδωκεν) stands in emphatic pendent syntax, echoed by neuter singular αὐτοῦ and αὐτό (‘it’). Verb μὴ ἀπολέσω deliberately recalls v. 12’s command over the leftover loaves (‘that nothing be lost’, cf. 17:12; 18:9), while ἀναστήσω ... τῇ ἐσχάτῃ ἡμέρᾳ introduces the fourfold eschatological resurrection refrain of ch. 6 (vv. 39, 40, 44, 54). Earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, W) omit πατρός after με, whereas A, D, Θ, and 𝔐 add πατρός."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For this is the will of my Father, that everyone beholding the Son and believing into him may have eternal life, and I myself will raise him up on the last day.’",
+      "literary": "For this is the will of my Father: that everyone who beholds the Son and believes in him should possess eternal life, and I myself will raise him up on the last day.’",
+      "dynamic": "Yes, my Father’s will is that everyone who looks to the Son and puts their trust in him should have eternal life right now—and I myself will raise them up on the last day.’",
+      "exegetical_note": "Holding realized and future eschatology in seamless unity, present subjunctive ἔχῃ ζωὴν αἰώνιον affirms present possession of the Age to Come’s life, while emphatic ἐγώ in ἀναστήσω αὐτὸν ἐγώ guarantees bodily resurrection on the last day by the Son’s own sovereign power (cf. 5:28–29; 11:25). Present participle θεωρῶν (‘beholding/perceiving’) marks reflective sight that penetrates to faith. Earliest pillars (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, T, W) read Τοῦτο γάρ ... τοῦ Πατρός μου, whereas 𝔐 harmonizes to v. 39 with Τοῦτο δέ ... τοῦ πέμψαντός με."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the Judeans [Jewish leaders] were grumbling concerning him, because he said, ‘I am the bread that came-down out of heaven.’",
+      "literary": "At this, the Judean authorities were grumbling about him because he had said, ‘I am the bread that came down from heaven.’",
+      "dynamic": "At this, the Jewish religious leaders started muttering resentfully about him because he claimed, ‘I am the bread that came down from heaven.’",
+      "exegetical_note": "Two crucial Johannine shifts occur together: (1) imperfect Ἐγόγγυζον (‘were grumbling/murmuring’) deliberately echoes the exact LXX verb for Israel’s rebellious wilderness murmuring against Moses and God over manna (Exod 16:2, 7–9, 12; Num 14:27); and (2) the narrator shifts from the Galilean ‘crowd’ (ὁ ὄχλος, vv. 22–34) to οἱ Ἰουδαῖοι inside the Capernaum synagogue (v. 59)—John’s characteristic designation for skeptical or hostile Jewish religious authorities/critics rather than the Jewish people as a whole (for Jesus and his disciples are themselves Jewish). Notice how the critics conflate Jesus’ sayings from vv. 33, 35, and 38."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were saying, ‘Is not this Jesus, the son of Joseph, whose father and mother we ourselves know? How now does he say, “Out of heaven I have descended”?’",
+      "literary": "And they kept asking, ‘Is this not Jesus, the son of Joseph, whose father and mother we ourselves know? How can he say now, “I have descended from heaven”?’",
+      "dynamic": "They kept saying, ‘Isn’t this just Jesus, Joseph’s son? We know his father and mother! How on earth can he say now, “I have come down from heaven”?’",
+      "exegetical_note": "Rich Johannine irony: emphatic ἡμεῖς οἴδαμεν (‘we ourselves know’) exposes the blindness of relying on surface earthly credentials—they know Jesus’ Nazareth family (cf. 1:45; 7:27–28), yet remain wholly ignorant of his eternal origin from the Father. SR-GNT reads Πῶς νῦν λέγει (‘How now does he say?’, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, T, W), whereas A, D, Θ, and 𝔐 read Πῶς οὖν λέγει οὗτος (‘How then does this man say?’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered and said to them, ‘Stop grumbling with one-another.",
+      "literary": "Jesus replied to them, ‘Cease grumbling among yourselves.",
+      "dynamic": "Jesus answered them, ‘Stop muttering among yourselves.",
+      "exegetical_note": "Present imperative Μὴ γογγύζετε (‘Stop grumbling’) directly rebukes their wilderness-style unbelief without debating Joseph’s paternity, redirecting attention to the Father’s sovereign drawing. SR-GNT reads asyndetic Ἀπεκρίθη Ἰησοῦς (𝔓⁷⁵, ℵ, B, C, L, T, W) vs. 𝔐 Ἀπεκρίθη οὖν ὁ Ἰησοῦς."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "No one is able to come to me unless the Father, the [One] having sent me, draws him; and-I will raise him up on the last day.",
+      "literary": "No one is able to come to me unless the Father who sent me draws him—and I myself will raise him up on the last day.",
+      "dynamic": "No one can come to me unless the Father who sent me draws them to me—and I myself will raise them up on the last day.",
+      "exegetical_note": "Verb ἑλκύσῃ (aorist subjunctive of ἑλκύω, ‘draw/pull’) echoes YHWH’s covenantal love drawing Israel in Jer 38:3 [31:3] LXX (‘I have drawn you in compassion’) and prepares for Jesus’ universal promise from the cross in 12:32 (‘I will draw all people to myself’). Far from mechanical coercion, v. 45 immediately clarifies that the Father draws people by teaching their hearts through Scripture and revelation. SR-GNT reads κἀγὼ ... τῇ ἐσχάτῃ ἡμέρᾳ vs. 𝔐 καὶ ἐγὼ ... ἐν τῇ ἐσχάτῃ ἡμέρᾳ."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "It stands written in the Prophets, “And they shall all be taught of God.” Everyone having heard from the Father and having learned comes to me.",
+      "literary": "It stands written in the Prophets, “And they shall all be taught by God.” Everyone who has heard from the Father and learned comes to me.",
+      "dynamic": "As it is written in the Prophets, “They will all be taught directly by God.” Everyone who listens to the Father and learns from him comes to me.",
+      "exegetical_note": "Citing Isa 54:13 LXX (‘and all your children shall be taught of God’, διδακτοὶ θεοῦ—part of the new-covenant prophetic hope alongside Jer 31:33–34), Jesus unpacks the Father’s drawing: true learners (μαθών, verbal root of μαθητής ‘disciple’) who heed the Father’s voice inevitably recognize and come to the Son. SR-GNT reads asyndetic Πᾶς ὁ ἀκούσας (aorist participle, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, D, L, T, W), whereas 𝔐 adds οὖν and shifts to present participle ὁ ἀκούων."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Not that anyone has seen the Father, except the [One] being from-beside God; this [One] has seen the Father.",
+      "literary": "Not that anyone has seen the Father, except the One who is from God—this One has seen the Father.",
+      "dynamic": "Not that anyone has ever seen the Father directly—except the One who comes from God’s own presence; he alone has seen the Father.",
+      "exegetical_note": "Guarding v. 45 against claims of unmediated visionary ascent to God (cf. 1:18; 3:13; 5:37), Jesus pairs double perfects ἑώρακεν (‘has seen’) with the ontological participle ὁ ὢν παρὰ τοῦ Θεοῦ (‘the One who is from beside God’, directly recalling 1:18 ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός). SR-GNT orders ἑώρακέν τις vs. 𝔐 τις ἑώρακεν."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Amen, amen, I say to you, the [one] believing has eternal life.",
+      "literary": "Truly, truly, I say to you: whoever believes possesses eternal life.",
+      "dynamic": "I tell you the solemn truth: anyone who believes already possesses eternal life.",
+      "exegetical_note": "Third doubled Ἀμὴν ἀμήν declaration, distilling Johannine realized eschatology into five crystalline words (ὁ πιστεύων ἔχει ζωὴν αἰώνιον). Earliest Alexandrian witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C*, L, T, W) use absolute ὁ πιστεύων without an explicit object, whereas A, C^3, D, Θ, Ψ, and 𝔐 supply εἰς ἐμέ (‘believes in me’, harmonized with vv. 35, 40)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I am the bread of life.",
+      "literary": "I am the bread of life.",
+      "dynamic": "I am the bread of life.",
+      "exegetical_note": "Stark six-word reprise of v. 35 (Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς) forming an inclusio around the preceding exposition and launching the decisive climax of the manna-versus-flesh contrast in vv. 49–58."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Your fathers ate in the wilderness the manna, and died.",
+      "literary": "Your ancestors ate the manna in the wilderness, yet they died.",
+      "dynamic": "Your ancestors ate the manna out in the wilderness—and still they died.",
+      "exegetical_note": "Notice the poignant shift from the crowd’s proud ‘our fathers’ (v. 31) to Jesus’ ‘your fathers’ (Οἱ πατέρες ὑμῶν): miraculous as the wilderness manna was, it only sustained mortal biological existence for a day and could not conquer death (καὶ ἀπέθανον). SR-GNT orders ἐν τῇ ἐρήμῳ τὸ μάννα vs. 𝔐 τὸ μάννα ἐν τῇ ἐρήμῳ."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This is the bread, the [one] descending out of heaven, so that anyone may eat out of it and not die.",
+      "literary": "Here is the bread that comes down from heaven, so that anyone may eat of it and never die.",
+      "dynamic": "But here is the bread that comes down from heaven so that anyone who eats it will not die.",
+      "exegetical_note": "Demonstrative Οὗτος points directly to Jesus himself as the antitype of manna: present participle καταβαίνων denotes ongoing heavenly character, while the purpose clause (ἵνα τις ἐξ αὐτοῦ φάγῃ, καὶ μὴ ἀποθάνῃ) promises triumph over spiritual and ultimate death (cf. 8:51; 11:25–26)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "JHN-6-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I am the living bread, the [one] having descended out of heaven; if anyone eats out of this bread, he will live unto the age [forever]. And indeed the bread which I myself will give is my flesh on-behalf-of the life of the world.’",
+      "literary": "I am the living bread that came down from heaven. Whoever eats of this bread will live forever; and indeed the bread I will give is my own flesh, for the life of the world.’",
+      "dynamic": "I am the living bread that came down out of heaven! Anyone who eats this bread will live forever. And the bread I will give is my own flesh, given for the life of the world.’",
+      "exegetical_note": "Culmination of the Bread of Life theme: ‘the living bread’ (ὁ ἄρτος ὁ ζῶν, paralleling ‘living water’ in 4:10) shifts from present participle (v. 50) to historic aorist καταβάς (‘having descended’—the concrete event of the Incarnation, 1:14). With emphatic future ὃν ἐγὼ δώσω (‘which I myself will give’), Jesus unveils the astonishing identification: this bread is ἡ σάρξ μου (‘my flesh’, mortal incarnate humanity) offered sacrificially ὑπὲρ τῆς τοῦ κόσμου ζωῆς (‘on behalf of the life of the world’, echoing the Eucharistic words of institution in Luke 22:19; 1 Cor 11:24 and John 10:11, 15). Earliest manuscripts (𝔓⁶⁶, 𝔓⁷⁵, B, C, D, L, T, W) read concise ἡ σάρξ μού ἐστιν ὑπὲρ τῆς τοῦ κόσμου ζωῆς, whereas 𝔐 inserts ἣν ἐγὼ δώσω (‘which I will give’) a second time before ὑπέρ."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the Judeans [Jewish leaders] were quarreling with one-another, saying, ‘How is this [man] able to give to us his flesh to eat?’",
+      "literary": "At this, the Judean authorities were arguing fiercely with one another, asking, ‘How can this man give us his flesh to eat?’",
+      "dynamic": "Immediately the Jewish religious leaders erupted into a heated argument among themselves: ‘How on earth can this man give us his own flesh to eat?’",
+      "exegetical_note": "Hostility escalates from quiet murmuring (ἐγόγγυζον, v. 41) to sharp contention (imperfect Ἐμάχοντο, ‘were fighting/quarreling’—a New Testament rarity echoed in Exod 17:2 LXX, Israel quarreling at Massah and Meribah!). Like Nicodemus (3:4) and the Samaritan woman (4:11), they stumble over literal physical mechanics (‘How can this fellow...?’). SR-GNT retains αὐτοῦ (‘his flesh’, 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, W), omitted in D and 𝔐."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore said to them, ‘Amen, amen, I say to you, unless you eat the flesh of the Son of Man and drink his blood, you do not have life in yourselves.",
+      "literary": "Jesus therefore said to them, ‘Truly, truly, I say to you: unless you eat the flesh of the Son of Man and drink his blood, you possess no life within yourselves.",
+      "dynamic": "So Jesus told them, ‘I tell you the solemn truth: unless you eat the flesh of the Son of Man and drink his blood, you do not have true life within you.",
+      "exegetical_note": "Fourth and final doubled Ἀμὴν ἀμήν declaration in ch. 6. Rather than softening his startling metaphor, Jesus intensifies it by adding καὶ πίητε αὐτοῦ τὸ αἷμα (‘and drink his blood’)—a phrase doubly arresting to Jewish hearers under Torah’s strict prohibition against consuming blood (Gen 9:4; Lev 17:10–14). Separating flesh and blood unmistakably signifies a violent sacrificial death (the Passover Lamb slain, cf. 19:34) appropriated by believers through personal faith and the Lord’s Supper. Notice that v. 53 still uses standard aorist φάγητε (from ἐσθίω, ‘eat’), preparing for the jarring lexical shift to τρώγω in v. 54."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] chewing [feeding-upon] my flesh and drinking my blood has eternal life, and-I will raise him up on the last day.",
+      "literary": "The one who feeds upon my flesh and drinks my blood possesses eternal life, and I myself will raise him up on the last day.",
+      "dynamic": "Anyone who truly feeds on my flesh and drinks my blood has eternal life right now, and I will raise them up on the last day.",
+      "exegetical_note": "Dramatic lexical shift: after using standard ἐσθίω/φαγεῖν ten times across vv. 5–53, John switches four times (vv. 54, 56, 57, 58; plus 13:18) to present-stem τρώγω—originally ‘gnaw, crunch, chew audibly’ (LSJ; Abbott-Smith p. 452; used in late Koine as a vivid, tactile verb for eating/feeding). Combined with durative present participles (τρώγων ... πίνων), the shift refuses any docetic or purely disembodied reduction of Jesus’ incarnate self-offering, while concluding the fourfold resurrection refrain (vv. 39, 40, 44, 54). SR-GNT reads crasis κἀγώ vs. 𝔐 καὶ ἐγώ."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For my flesh is true [real] food, and my blood is true [real] drink.",
+      "literary": "For my flesh is true food, and my blood is true drink.",
+      "dynamic": "For my flesh is genuine nourishment, and my blood is genuine drink.",
+      "exegetical_note": "Textual note: Earliest Alexandrian witnesses (𝔓⁶⁶^c, 𝔓⁷⁵, ℵ^c, B, C, L, T, W) read the predicate adjective ἀληθής twice (‘is true food ... is true drink’—genuine, ultimate sustenance in contrast to perishable earthly meals), whereas D, Θ, Ψ, and 𝔐 read the adverb ἀληθῶς (‘is truly food ... is truly drink’). Notice βρῶσις echoes v. 27’s ‘food that remains unto eternal life’."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] chewing [feeding-upon] my flesh and drinking my blood abides in me, and-I in him.",
+      "literary": "The one who feeds upon my flesh and drinks my blood remains in me, and I in him.",
+      "dynamic": "Whoever feeds on my flesh and drinks my blood remains united with me, and I remain in them.",
+      "exegetical_note": "First explicit statement in the Gospel of mutual coinherence (ἐν ἐμοὶ μένει, κἀγὼ ἐν αὐτῷ, locked μένω), anticipating the Vine allegory of 15:4–7 and the Farewell Prayer of 17:21–23. Repeating tactile τρώγων, Jesus shows that participating in his incarnate, crucified life establishes an abiding personal union. Western witness Codex Bezae (D, with Old Latin a, ff2) inserts an extended liturgical expansion at the close of v. 56 (‘just as the Father is in me and I in the Father...’), absent from 𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, W, and 𝔐."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Just-as the living Father sent-forth me, and-I live on-account-of the Father, also the [one] chewing [feeding-upon] me—even that [one] will live on-account-of me.",
+      "literary": "Just as the living Father sent me, and I live because of the Father, so the one who feeds upon me shall likewise live because of me.",
+      "dynamic": "Just as the living Father sent me and I live because of the Father, so the one who feeds on me will live because of me.",
+      "exegetical_note": "Unique New Testament divine title ὁ ζῶν Πατήρ (‘the living Father’, grounded in 5:26, the Father having life in himself). Preposition διά with the accusative (διὰ τὸν Πατέρα ... δι’ ἐμέ) signifies causal source and sustaining ground (‘because of / by virtue of’). Remarkably, Jesus abbreviates ‘my flesh and blood’ into direct personal ὁ τρώγων με (‘the one feeding on me’)—making crystal clear that the entire discourse centers on total, trusting union with his living person. SR-GNT reads active future ζήσει (𝔓⁶⁶, ℵ, B, C, D, L, T, W) vs. 𝔐 middle ζήσεται."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This is the bread, the [one] having descended out of heaven—not just-as the fathers ate and died; the [one] chewing [feeding-upon] this bread will live unto the age [forever].’",
+      "literary": "This is the bread that came down from heaven—not as the ancestors ate and yet died; the one who feeds upon this bread will live forever.’",
+      "dynamic": "This is the bread that came down from heaven—not like the bread the ancestors ate, for they died anyway. No, whoever feeds on this bread will live forever.’",
+      "exegetical_note": "Grand structural inclusio closing the Bread of Life homily by juxtaposing both eating verbs in one verse: aorist ἔφαγον (the wilderness generation ate and died) vs. durative present ὁ τρώγων (the one feeding on this heavenly bread lives forever). Earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C, L, T, W) read concise ἐξ οὐρανοῦ, οἱ πατέρες (omitting ὑμῶν τὸ μάννα), and active future ζήσει, whereas 𝔐 expands to ἐκ τοῦ οὐρανοῦ, οἱ πατέρες ὑμῶν τὸ μάννα (assimilated to v. 49), and middle ζήσεται."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "JHN-6-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "These [things] he said in synagogue, teaching in Capernaum.",
+      "literary": "These things he said while teaching in the synagogue at Capernaum.",
+      "dynamic": "Jesus said all these things while teaching in the synagogue in Capernaum.",
+      "exegetical_note": "Retrospective colophon identifying the setting of the Capernaum synagogue homily (anarthrous ἐν συναγωγῇ = ‘in synagogue assembly’, cf. 18:20; archaeological excavations at Capernaum have uncovered the 1st-century basalt synagogue floor directly beneath the later limestone structure). Codex Bezae (D) adds σαββάτῳ (‘on a Sabbath’). SR-GNT spells Καφαρναούμ vs. 𝔐 Καπερναούμ."
+    },
+    {
+      "verse": 60,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Many therefore out of his disciples, having heard, said, ‘Hard is this word; who is able to listen to it [or: him]?’",
+      "literary": "Many of his disciples, therefore, upon hearing it, said, ‘This saying is harsh; who can bear to listen to it?’",
+      "dynamic": "After hearing this, many of his own disciples remarked, ‘This is an intolerable message! Who can possibly accept it?’",
+      "exegetical_note": "Adjective Σκληρός (‘hard, harsh, offensive’, cf. Jude 15) denotes not merely intellectual difficulty, but a demanding, offensive claim that repels hearers. Genitive αὐτοῦ in αὐτοῦ ἀκούειν (‘listen to it / him’) deliberately hovers between masculine ὁ λόγος (‘this saying/message’) and Jesus himself—since rejecting his word is rejecting his person (12:48). SR-GNT orders ὁ λόγος οὗτος vs. 𝔐 οὗτος ὁ λόγος."
+    },
+    {
+      "verse": 61,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus, knowing in himself that his disciples are grumbling concerning this, said to them, ‘Does this cause you to stumble?",
+      "literary": "But Jesus, aware within himself that his disciples were grumbling about this, said to them, ‘Does this offend you?",
+      "dynamic": "Jesus knew inwardly that his disciples were muttering in protest about this, so he asked them, ‘Does this make you stumble?",
+      "exegetical_note": "Tragically, even οἱ μαθηταὶ αὐτοῦ (‘his wider circle of disciples’) now echo the wilderness grumbling verb γογγύζουσιν used of the opponents in vv. 41, 43. Jesus’ inward supernatural insight (Εἰδὼς ... ἐν ἑαυτῷ, cf. 2:24–25) confronts them directly with σκανδαλίζει (‘causes to stumble/fall away’, occurring in John only here and 16:1)."
+    },
+    {
+      "verse": 62,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "[What] therefore if you should behold the Son of Man ascending where he was before?",
+      "literary": "What then if you should behold the Son of Man ascending back to where he was before?",
+      "dynamic": "Then what will happen if you see the Son of Man ascending back to where he existed before?",
+      "exegetical_note": "Arresting grammatical aposiopesis—an open-ended conditional clause with no stated conclusion—leaving the disciples to supply the unspoken consequence. Two complementary readings converge in Johannine theology: (1) since the Son of Man’s ‘ascent’ begins with being ‘lifted up’ on the cross (3:13–14; 8:28; 12:32), those already scandalized by his words will be shattered even more by his crucifixion; yet (2) his return to pre-existent heavenly glory (imperfect ἦν τὸ πρότερον, cf. 1:1–2; 17:5) both vindicates his heavenly descent and precludes any crude cannibalistic reading of vv. 51–58."
+    },
+    {
+      "verse": 63,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Spirit is the [One] making-alive; the flesh profits nothing. The words which I myself have spoken to you are spirit and are life.",
+      "literary": "The Spirit is the one who gives life; the flesh accomplishes nothing. The words I have spoken to you are spirit, and they are life.",
+      "dynamic": "It is the Spirit who gives life; mortal human flesh accomplishes nothing on its own. The words I have spoken to you are spirit, and they are true life.",
+      "exegetical_note": "Key hermeneutical lens for the entire Bread of Life discourse. Far from retracting vv. 51–58’s incarnational realism, Jesus invokes John’s signature Spirit/flesh contrast (3:6): unaided human perception and mortal capacity (ἡ σάρξ, with emphatic double negation οὐκ ὠφελεῖ οὐδέν) cannot apprehend or produce eternal life; only the life-giving Spirit (τὸ ζῳοποιοῦν, cf. 5:21; 7:39) makes Jesus’ crucified/risen self-giving and his spoken words (Τὰ ῥήματα, echoed by Peter in v. 68) vehicles of divine life. Earliest manuscripts (𝔓⁶⁶, ℵ, B, C, D, L, T, W) read perfect λελάληκα (‘have spoken’, carrying abiding force), whereas 𝔐 reads present λαλῶ (‘speak’)."
+    },
+    {
+      "verse": 64,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet there are out of you some who do not believe.’ For Jesus knew from [the] beginning who are the [ones] not believing, and who is the [one] who will hand-over [betray] him.",
+      "literary": "Yet there are some among you who do not believe.’ For from the beginning Jesus knew which ones did not believe, and which one would betray him.",
+      "dynamic": "Yet some of you still refuse to believe.’ For from the very beginning, Jesus knew which ones did not believe, and he knew who was going to betray him.",
+      "exegetical_note": "The narrator’s solemn aside illuminates both Jesus’ sovereign foreknowledge ἐξ ἀρχῆς (‘from the beginning’—from the outset of his ministry and choosing of the disciples, echoing 1:1’s ἀρχή) and the looming shadow of the Passion. Rare future active participle ὁ παραδώσων (‘the one who will hand him over / betray him’, one of barely a dozen future participles in the entire NT) introduces Judas’s betrayal theme (vv. 70–71; 12:4; 13:2, 11, 21)."
+    },
+    {
+      "verse": 65,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was saying, ‘On-account-of this I have told you that no one is able to come to me unless it has been given to him from the Father.’",
+      "literary": "And he went on to say, ‘For this reason I have told you that no one can come to me unless it has been granted to him from the Father.’",
+      "dynamic": "Then he added, ‘That is why I told you earlier that no one can come to me unless the Father grants it to them.’",
+      "exegetical_note": "Resuming v. 44 with perfect εἴρηκα (‘I have told you’) and periphrastic perfect passive subjunctive ᾖ δεδομένον (‘has been granted / stands given’, divine passive), Jesus anchors authentic discipleship in the Father’s sovereign grace rather than human enthusiasm. Earliest manuscripts (𝔓⁶⁶, ℵ, B, C*, D, L, T, W) read ἐκ τοῦ Πατρός (‘from the Father’), whereas C^3, Θ, Ψ, and 𝔐 add μου (‘my Father’)."
+    },
+    {
+      "verse": 66,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "From this [time/cause] many out of his disciples went-away to the [things] behind, and no longer were walking with him.",
+      "literary": "From that point on, many of his disciples withdrew and walked with him no longer.",
+      "dynamic": "Because of this, many of his disciples turned back and stopped walking with him altogether.",
+      "exegetical_note": "Phrase Ἐκ τούτου holds both temporal (‘from that moment’) and causal (‘as a result of this’, cf. 19:12) force. Idiom ἀπῆλθον εἰς τὰ ὀπίσω (‘departed to the things behind’, echoing Septuagintal apostasy language, Ps 43:19 [44:18] LXX; Isa 1:4) marks decisive defection, sealed by imperfect οὐκέτι ... περιεπάτουν (‘no longer walked around with him’ as disciples). SR-GNT orders πολλοὶ ἐκ τῶν μαθητῶν αὐτοῦ ἀπῆλθον vs. 𝔐 πολλοὶ ἀπῆλθον τῶν μαθητῶν αὐτοῦ."
+    },
+    {
+      "verse": 67,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore said to the Twelve, ‘Not you yourselves also want to go-away, [do you]?’",
+      "literary": "Jesus therefore said to the Twelve, ‘Surely you do not also wish to go away?’",
+      "dynamic": "So Jesus turned to the Twelve and asked, ‘You don’t want to leave too, do you?’",
+      "exegetical_note": "First occurrence in John of τοῖς δώδεκα (‘the Twelve’, recurring in vv. 70, 71 and 20:24), presupposing readers’ familiarity with the apostolic circle and echoing the twelve baskets of v. 13. Interrogative particle Μή anticipates a negative reply—a poignant, vulnerable appeal inviting free-hearted loyalty rather than coerced submission."
+    },
+    {
+      "verse": 68,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Simon Peter answered him, ‘Lord, to whom shall we go-away? Words of eternal life you have.",
+      "literary": "Simon Peter answered him, ‘Lord, to whom shall we go? It is you who hold words of eternal life.",
+      "dynamic": "Simon Peter answered him, ‘Lord, who else could we possibly turn to? You alone hold the words of eternal life.",
+      "exegetical_note": "Speaking for the Twelve, Simon Peter catches Jesus’ own exact noun from v. 63 (Ῥήματα, fronted for passionate emphasis: ‘Words of eternal life you have!’) and counters the defecting crowd’s complaint about a ‘hard word’ (v. 60) with unyielding allegiance to Jesus’ life-giving speech. SR-GNT reads asyndetic Ἀπεκρίθη αὐτῷ (𝔓⁶⁶, ℵ, B, C*, D, L, W) vs. 𝔐 Ἀπεκρίθη οὖν αὐτῷ."
+    },
+    {
+      "verse": 69,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And we ourselves have believed and have come-to-know that you are the Holy One of God.’",
+      "literary": "And we have believed and have come to know that you are the Holy One of God.’",
+      "dynamic": "And we have put our trust in you and have come to know for certain that you are the Holy One of God.’",
+      "exegetical_note": "VAR-6.69: Emphatic ἡμεῖς (‘we ourselves’, standing in contrast to the departing crowd) governs twin stative perfects πεπιστεύκαμεν καὶ ἐγνώκαμεν (‘we have believed and have come to know’—highlighting Johannine epistemology in which trusting leads into settled spiritual knowledge). Earliest Alexandrian and Western pillars (𝔓⁷⁵, ℵ, B, C*, D, L, W) unanimously attest ὁ Ἅγιος τοῦ Θεοῦ (‘the Holy One of God’)—the decisive lectio difficilior, unique in John (cf. Mark 1:24; Luke 4:34; Ps 105:16 [106:16] LXX) and anticipating Jesus as the one ‘whom the Father consecrated (ἡγίασεν)’ in 10:36 and 17:17–19. 𝔓⁶⁶ and Coptic versions conflate the title as ὁ χριστὸς ὁ ἅγιος τοῦ θεοῦ (‘the Christ, the Holy One of God’), while C^3, Θ, Ψ, f1, f13, 𝔐, Vulgate, and Peshitta harmonize Peter’s confession to Matt 16:16 (and John 11:27) as ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ τοῦ ζῶντος (‘the Christ, the Son of the living God’)."
+    },
+    {
+      "verse": 70,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered them, ‘Did not I myself choose you, the Twelve? And [yet] out of you one is a devil!’",
+      "literary": "Jesus answered them, ‘Did I not myself choose you, the Twelve? Yet one of you is a devil.’",
+      "dynamic": "Jesus replied to them, ‘Didn’t I myself choose all twelve of you? And yet one of you is a devil!’",
+      "exegetical_note": "Tempering Peter’s confident plural ‘we’, Jesus reminds the Twelve that their election rests solely on his own sovereign choice (emphatic Οὐκ ἐγὼ ... ἐξελεξάμην, middle voice ‘chose for myself’, cf. 13:18; 15:16), yet even inside that chosen circle lurks betrayal. Anarthrous διάβολος (‘a devil / slanderer / adversary’) foreshadows Satan’s entry into Judas in 13:2, 27."
+    },
+    {
+      "verse": 71,
+      "pericope_id": "JHN-6-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he was speaking [of] Judas [son] of Simon Iscariot; for this [one] was about to hand-over [betray] him, one out of the Twelve.",
+      "literary": "He was speaking of Judas, son of Simon Iscariot, for though one of the Twelve, this man was about to betray him.",
+      "dynamic": "He meant Judas, the son of Simon Iscariot, for although he was one of the Twelve, he was the one who would betray Jesus.",
+      "exegetical_note": "Closing the chapter on a chilling Passion note, imperfect Ἔλεγεν ... ἔμελλεν παραδιδόναι links the Bread of Life’s promised gift of flesh (v. 51) directly to the coming night of betrayal. Textual note: earliest witnesses (𝔓⁶⁶, 𝔓⁷⁵, ℵ, B, C*, L, W) read genitive Σίμωνος Ἰσκαριώτου (‘Judas [son] of Simon Iscariot’, applying the geographical epithet—likely Hebrew ʾîš Qĕriyyôt, ‘man of Kerioth’ in Judea—to Judas’s father Simon, as also in 13:2, 26), whereas 𝔐 shifts to accusative Ἰσκαριώτην (‘Judas Iscariot, son of Simon’), transposes αὐτὸν παραδιδόναι, and adds participle ὤν before ἐκ τῶν δώδεκα."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "project": "VerseStead Open Bible — New Testament",
+  "publisher": "Scroll and Hearth LLC",
+  "version": "1.0.0-nt",
+  "license": "CC0-1.0 (translation, notes, exports) / CC-BY-4.0 (upstream data attribution; see NOTICE.md) / MIT (code)",
+  "homepage": "https://open.versestead.com",
+  "testament": "NT",
+  "books_count": 27,
+  "chapters_count": 260,
+  "verses_count": 7962,
+  "tiers": [
+    "OAV",
+    "OLV",
+    "ODV"
+  ],
+  "usfm_files": 81,
+  "markdown_files": 27,
+  "glossaries_count": 6,
+  "backtranslation_reports": 28,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "books": [
+    {
+      "book_code": "MAT",
+      "book_name": "Matthew",
+      "chapters": 28,
+      "verses": 1071
+    },
+    {
+      "book_code": "MRK",
+      "book_name": "Mark",
+      "chapters": 16,
+      "verses": 678
+    },
+    {
+      "book_code": "LUK",
+      "book_name": "Luke",
+      "chapters": 24,
+      "verses": 1151
+    },
+    {
+      "book_code": "JHN",
+      "book_name": "John",
+      "chapters": 21,
+      "verses": 879
+    },
+    {
+      "book_code": "ACT",
+      "book_name": "Acts",
+      "chapters": 28,
+      "verses": 1007
+    },
+    {
+      "book_code": "ROM",
+      "book_name": "Romans",
+      "chapters": 16,
+      "verses": 436
+    },
+    {
+      "book_code": "1CO",
+      "book_name": "1 Corinthians",
+      "chapters": 16,
+      "verses": 437
+    },
+    {
+      "book_code": "2CO",
+      "book_name": "2 Corinthians",
+      "chapters": 13,
+      "verses": 257
+    },
+    {
+      "book_code": "GAL",
+      "book_name": "Galatians",
+      "chapters": 6,
+      "verses": 149
+    },
+    {
+      "book_code": "EPH",
+      "book_name": "Ephesians",
+      "chapters": 6,
+      "verses": 155
+    },
+    {
+      "book_code": "PHP",
+      "book_name": "Philippians",
+      "chapters": 4,
+      "verses": 104
+    },
+    {
+      "book_code": "COL",
+      "book_name": "Colossians",
+      "chapters": 4,
+      "verses": 95
+    },
+    {
+      "book_code": "1TH",
+      "book_name": "1 Thessalonians",
+      "chapters": 5,
+      "verses": 89
+    },
+    {
+      "book_code": "2TH",
+      "book_name": "2 Thessalonians",
+      "chapters": 3,
+      "verses": 47
+    },
+    {
+      "book_code": "1TI",
+      "book_name": "1 Timothy",
+      "chapters": 6,
+      "verses": 113
+    },
+    {
+      "book_code": "2TI",
+      "book_name": "2 Timothy",
+      "chapters": 4,
+      "verses": 83
+    },
+    {
+      "book_code": "TIT",
+      "book_name": "Titus",
+      "chapters": 3,
+      "verses": 46
+    },
+    {
+      "book_code": "PHM",
+      "book_name": "Philemon",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "book_code": "HEB",
+      "book_name": "Hebrews",
+      "chapters": 13,
+      "verses": 303
+    },
+    {
+      "book_code": "JAS",
+      "book_name": "James",
+      "chapters": 5,
+      "verses": 108
+    },
+    {
+      "book_code": "1PE",
+      "book_name": "1 Peter",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "book_code": "2PE",
+      "book_name": "2 Peter",
+      "chapters": 3,
+      "verses": 61
+    },
+    {
+      "book_code": "1JN",
+      "book_name": "1 John",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "book_code": "2JN",
+      "book_name": "2 John",
+      "chapters": 1,
+      "verses": 13
+    },
+    {
+      "book_code": "3JN",
+      "book_name": "3 John",
+      "chapters": 1,
+      "verses": 15
+    },
+    {
+      "book_code": "JUD",
+      "book_name": "Jude",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "book_code": "REV",
+      "book_name": "Revelation",
+      "chapters": 22,
+      "verses": 405
+    }
+  ]
+}

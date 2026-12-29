@@ -1,0 +1,454 @@
+{
+  "book_code": "JHN",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (High)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "JHN-19-P1",
+      "title": "Jesus Scourged, Mocked, and Sentenced to Crucifixion",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "JHN-19-P2",
+      "title": "The Crucifixion, Royal Inscription, and Jesus’ Mother at the Cross",
+      "start_verse": 17,
+      "end_verse": 27
+    },
+    {
+      "id": "JHN-19-P3",
+      "title": "The Death of Jesus, the Pierced Side, and Eyewitness Testimony",
+      "start_verse": 28,
+      "end_verse": 37
+    },
+    {
+      "id": "JHN-19-P4",
+      "title": "The Burial of Jesus in the Garden Tomb",
+      "start_verse": 38,
+      "end_verse": 42
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then therefore Pilate took Jesus and scourged [him].",
+      "literary": "Then Pilate took Jesus and had him scourged.",
+      "dynamic": "At that point, Pilate took Jesus and ordered him to be flogged.",
+      "exegetical_note": "Opens with crisp narrative hinge Τότε οὖν (‘Then therefore’), immediately following the crowd’s demand for Barabbas (18:40). Verb ἐμαστίγωσεν (μαστιγόω, ‘scourge/flog’) is causative in force—Pilate’s soldiers executed the brutal Roman lash (flagellum)—here deployed as a lesser judicial chastisement (cf. Luke 23:16, 22) in Pilate’s vain attempt to appease the accusers without pronouncing a death sentence. SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the soldiers, having-plaited a crown out-of thorns, placed [it] upon his head, and a purple mantle they threw-around him,",
+      "literary": "And the soldiers wove a crown of thorns and set it upon his head, and threw a purple cloak around him,",
+      "dynamic": "The soldiers twisted thorny branches into a crown, pressed it onto his head, and draped a purple robe over his shoulders,",
+      "exegetical_note": "Mock royal investiture drenched in Johannine irony: what the soldiers stage as burlesque parody actually displays Israel’s true King. A στέφανος (‘wreath/crown’, vs. royal διάδημα) was worn by Hellenistic rulers and victorious emperors, and an ἱμάτιον πορφυροῦν (‘purple mantle/cloak’, likely a faded military sagum dyed crimson-purple) mimicked imperial regalia. Notice aorist participle πλέξαντες (‘having plaited/woven’) followed by aorists ἐπέθηκαν (‘placed upon’) and περιέβαλον (‘threw around’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they were coming to him and were saying, ‘Hail, the King of the Jews!’ And they were giving him slaps.",
+      "literary": "and they kept coming up to him and saying, ‘Hail, King of the Jews!’ and striking him repeatedly on the face.",
+      "dynamic": "and they kept stepping up to him one after another, jeering, ‘Hail, King of the Jews!’ while slapping him across the face.",
+      "exegetical_note": "Three consecutive imperfects in SR-GNT—ἤρχοντο (‘were coming repeatedly’), ἔλεγον (‘were saying’), and ἐδίδοσαν (‘were giving’, Koine imperfect of δίδωμι)—vividly depict an ongoing procession of mock imperial homage (Χαῖρε, mirroring Latin Ave, Caesar!) paired with ῥαπίσματα (‘open-handed slaps / blows to the face’, echoing 18:22). Locked βασιλεύς and Ἰουδαῖος here render the soldiers’ Roman ethnic-political title ‘King of the Jews’. The Byzantine Majority (𝔐) omits καὶ ἤρχοντο πρὸς αὐτόν and uses Atticized ἐδίδουν for ἐδίδοσαν."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pilate went-out again outside, and says to them, ‘Look, I am leading him outside to you, so that you may come-to-know that ground-for-a-charge in him I do not find.’",
+      "literary": "And Pilate went out once more and said to them, ‘Look, I am bringing him out to you so that you may recognize that I find no basis for a charge in him.’",
+      "dynamic": "Pilate stepped back outside and announced to them, ‘Look, I am bringing him out here so you can see plainly that I find no grounds to charge him.’",
+      "exegetical_note": "Historical present λέγει (‘says’) heightens the forensic drama as Pilate re-emerges from the praetorium (cf. 18:28–29, 38) to deliver his second formal verdict of innocence (using locked εὑρίσκω and γινώσκω, aor. subj. γνῶτε ‘come to recognize’). Legal noun αἰτία denotes a sustainable criminal accusation under Roman law. SR-GNT opens with Καὶ ἐξῆλθεν and ends αἰτίαν ἐν αὐτῷ οὐχ εὑρίσκω; the Byzantine Majority (𝔐) reads Ἐξῆλθεν οὖν and intensifies the negation to ἐν αὐτῷ οὐδεμίαν αἰτίαν εὑρίσκω (‘no charge whatsoever’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore came-out outside, wearing the thorny crown and the purple mantle. And he says to them, ‘Behold, the man!’",
+      "literary": "So Jesus came outside, wearing the crown of thorns and the purple cloak. And Pilate said to them, ‘Behold, the man!’",
+      "dynamic": "So Jesus walked outside, still wearing the crown of thorns and the purple robe, and Pilate declared to them, ‘Here is the man!’",
+      "exegetical_note": "Present participle φορῶν (φορέω, ‘constantly wearing’) accentuates the stark visual tableau: Jesus emerges still arrayed in thorny crown and purple mantle. Pilate’s famous exclamation Ἰδού, ὁ ἄνθρωπος! (Latin Vulgate Ecce homo; SR-GNT Ἰδού vs. Byzantine Ἴδε) intends contemptuous dismissal (‘Look at this pathetic creature—hardly a threat to Rome!’), yet on John’s theological plane it rings as unwitting prophecy echoing 1:14 (‘the Word became flesh’), 1 Samuel 9:17 LXX (Samuel presenting Israel’s king), and Zechariah 6:12 LXX (‘Behold, a man whose name is Branch’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "When therefore the chief-priests and the attendants saw him, they cried-out saying, ‘Crucify! Crucify!’ Pilate says to them, ‘Take him yourselves and crucify [him], for I myself do not find in him ground-for-a-charge.’",
+      "literary": "So when the chief priests and the officers saw him, they shouted out, ‘Crucify! Crucify!’ Pilate said to them, ‘Take him yourselves and crucify him, for I myself find no basis for a charge in him.’",
+      "dynamic": "So as soon as the chief priests and temple guards caught sight of him, they roared, ‘Crucify! Crucify!’ Pilate shot back, ‘Take him yourselves and crucify him! For my part, I find no grounds for any charge against him.’",
+      "exegetical_note": "Note carefully who leads the murderous outcry: οἱ ἀρχιερεῖς καὶ οἱ ὑπηρέται (‘the chief priests and temple attendants/officers’, the exact temple police who arrested Jesus in 18:3, 12, 18). SR-GNT preserves the stark, breathless doubled imperative Σταύρωσον! Σταύρωσον! without object pronoun (the Byzantine Majority 𝔐 appends αὐτόν). Pilate’s barbed retort contrasts emphatic ὑμεῖς (‘you yourselves’—knowing full well they lacked Roman ius gladii, 18:31) with emphatic ἐγὼ γάρ (‘for I myself’), registering his third explicit declaration of Jesus’ innocence (18:38; 19:4, 6; locked εὑρίσκω)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Judeans [Jewish authorities] answered him, ‘We ourselves have a law, and according-to the law he ought to die, because Son of God he made himself.’",
+      "literary": "The Judean authorities answered him, ‘We ourselves have a law, and by that law he must die, because he made himself Son of God.’",
+      "dynamic": "The Jewish religious leaders answered him, ‘We have a law, and according to that law he must be put to death, because he claimed to be the Son of God.’",
+      "exegetical_note": "Unable to sustain political sedition before Pilate, οἱ Ἰουδαῖοι (here clearly the prosecuting Jerusalem leadership; locked glossary #21) finally disclose the true religious charge behind their condemnation: Leviticus 24:16 (death for blasphemy), specifically because Υἱὸν Θεοῦ ἑαυτὸν ἐποίησεν (SR-GNT fronts anarthrous, qualitative Υἱὸν Θεοῦ for sharp emphasis; cf. 5:18; 10:33, 36; locked υἱός ‘Son’, never ‘child’). The Byzantine Majority (𝔐) adds ἡμῶν after τὸν νόμον (‘our law’) and reverses word order to ἑαυτὸν υἱὸν θεοῦ ἐποίησεν."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "When therefore Pilate heard this word, even-more he became-afraid.",
+      "literary": "So when Pilate heard this word, he grew all the more afraid.",
+      "dynamic": "When Pilate heard that claim, dread gripped him even more deeply.",
+      "exegetical_note": "Comparative μᾶλλον ἐφοβήθη (‘became even more afraid’) exposes the Roman governor’s mounting superstitious unease: in the Greco-Roman world, mistreating a ‘son of a god’ (divi filius or a wandering divine figure in mortal disguise) invited catastrophic divine retribution, already stirred by Jesus’ unearthly composure (18:36–37). Notice locked λόγος here in its spoken-discourse register (‘this word / statement’). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he entered into the praetorium again, and says to Jesus, ‘From-where are you?’ But Jesus an answer did not give him.",
+      "literary": "He went back inside the praetorium and said to Jesus, ‘Where are you from?’ Yet Jesus gave him no answer.",
+      "dynamic": "He went back inside the governor’s residence and asked Jesus, ‘Where do you really come from?’ But Jesus gave him no answer.",
+      "exegetical_note": "Pilate’s urgent question Πόθεν εἶ σύ; (‘From where are you?’) unknowingly strikes one of the Fourth Gospel’s deepest Christological motifs: Jesus’ heavenly origin (πόθεν, cf. 7:27–28; 8:14; 9:29–30). Jesus’ dignified silence—reminiscent of the silent Suffering Servant of Isaiah 53:7 (οὐκ ἀνοίγει τὸ στόμα αὐτοῦ)—refuses to treat Pilate’s superstitious dread as genuine openness to the truth (18:37–38). Historical present λέγει contrasts with aorist οὐκ ἔδωκεν (locked δίδωμι)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Pilate therefore says to him, ‘To me do you not speak? Do you not know that authority I have to release you, and authority I have to crucify you?’",
+      "literary": "Pilate therefore said to him, ‘Will you not speak to me? Do you not know that I have authority to release you, and authority to crucify you?’",
+      "dynamic": "So Pilate demanded, ‘You refuse to speak to me? Don’t you realize that I hold the authority to set you free, and the authority to have you crucified?’",
+      "exegetical_note": "Wounded pride erupts in fronted emphatic dative Ἐμοὶ οὐ λαλεῖς; (‘To ME you do not speak?’, locked λαλέω, contrasting with historical-present λέγει). Note the critical word-order variant: earliest Alexandrian witnesses (𝔓⁶⁶, ℵ, B, W; SR-GNT) place ἀπολῦσαί σε (‘to release you’) first and σταυρῶσαί σε (‘to crucify you’) second—escalating from clemency to threat—whereas the Byzantine Majority (𝔐) reverses the pair to σταυρῶσαί σε ... ἀπολῦσαί σε. Locked ἐξουσία (‘authority / judicial jurisdiction’) sets up Jesus’ theological demolition of imperial absolutism in v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus answered him, ‘You were having no authority against me whatsoever, unless it had been given to you from-above. On-account-of this, the [one] having-handed me over to you has greater sin.’",
+      "literary": "Jesus answered him, ‘You would have no authority over me at all unless it had been given to you from above. Therefore the one who handed me over to you bears the greater sin.’",
+      "dynamic": "Jesus replied, ‘You would hold no authority over me whatsoever unless it had been granted to you from above. For that reason, the one who handed me over to you carries the greater sin.’",
+      "exegetical_note": "A pinnacle of Johannine political theology. Unfulfilled present contrary-to-fact imperfect Οὐκ εἶχες ... οὐδεμίαν paired with periphrastic pluperfect passive ἦν δεδομένον σοι ἄνωθεν (locked δίδωμι and locked ἄνωθεν, ‘from above’ = from God in heaven, unambiguously spatial just as in 3:3, 7, 31) strips Rome of autonomous sovereignty: Pilate wields delegated ἐξουσία only within the Father’s redemptive plan (10:18). Yet divine sovereignty never cancels human culpability: Pilate still sins, while ὁ παραδούς μέ σοι (‘the one who handed me over to you’—SR-GNT aorist participle παραδούς vs. Byzantine present παραδιδούς, and SR-GNT retains αὐτῷ—primarily designating Caiaphas and the Temple leadership who delivered Jesus to Pilate in 18:28–35, with Judas as original instrument) incurs μείζονα ἁμαρτίαν (‘greater sin’, locked ἁμαρτία)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "From this [moment] Pilate was seeking to release him. Yet the Judeans [Jewish authorities] cried-out saying, ‘If this [man] you release, you are not a friend of Caesar. Everyone who makes himself a king speaks-against Caesar.’",
+      "literary": "From that moment on, Pilate kept seeking to release him. Yet the Judean authorities cried out, ‘If you release this man, you are no friend of Caesar! Anyone who makes himself a king sets himself against Caesar.’",
+      "dynamic": "From then on, Pilate kept trying to set him free. But the Jewish leaders shouted back, ‘If you let this man go, you are no friend of Caesar! Anyone who claims to be a king is opposing Caesar himself.’",
+      "exegetical_note": "Prepositional phrase Ἐκ τούτου carries both temporal and causal weight (‘from this moment / because of this’), launching conative imperfect ἐζήτει (‘was trying / seeking’). The authorities deploy a devastating political trump card: φίλος τοῦ Καίσαρος (locked φίλος; Latin amicus Caesaris), a coveted Roman imperial honorific of loyalty to Emperor Tiberius—lethal leverage especially after the AD 31 downfall of Pilate’s patron Sejanus, when treason accusations (maiestas) ruined governors. Bitterly, ‘friend of Caesar’ parodies Jesus’ declaration to his disciples, ‘I have called you friends’ (15:13–15), while ἀντιλέγει (‘speaks against / defies’) casts Jesus’ kingship (locked βασιλεύς) as rebellion. SR-GNT reads aorist ἐκραύγασαν (Byzantine Majority 𝔐 reads imperfect ἔκραζον)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Pilate therefore, having-heard these words, led Jesus outside, and sat [or: seated him] upon a judgment-seat, at a place called Stone-Pavement, yet in-Hebrew Gabbatha.",
+      "literary": "When Pilate heard these words, he brought Jesus outside and sat down upon the judgment seat at a place called the Stone Pavement, in Hebrew Gabbatha.",
+      "dynamic": "When Pilate heard those threats, he brought Jesus outside and took his seat on the judge’s bench at a place called the Stone Pavement—in Aramaic, Gabbatha.",
+      "exegetical_note": "Hearing τῶν λόγων τούτων (SR-GNT plural ‘these words’ vs. Byzantine singular τοῦτον τὸν λόγον), Pilate capitulates. Verb ἐκάθισεν (καθίζω) can be read either intransitively (‘Pilate sat down on a judgment seat’, standard formal verdict posture) or transitively (‘Pilate seated him [Jesus] upon a judgment seat’, as in 1 Cor 6:4; Eph 1:20)—a deliberate Johannine double entendre whereby the Roman governor unwittingly enthrones the true cosmic Judge (cf. 5:22, 27)! SR-GNT has anarthrous ἐπὶ βήματος (Byzantine adds τοῦ). Λιθόστρωτον (‘Stone Pavement’, paved courtyard) renders Aramaic Gabbatha (Ἑβραϊστί = in the local Hebrew/Aramaic vernacular, from gabbĕtāʾ, ‘elevated ridge / raised platform’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it was [the] Preparation of the Passover; [the] hour was about [the] sixth. And he says to the Judeans [Jewish authorities], ‘Look, your king!’",
+      "literary": "Now it was the day of Preparation of the Passover; it was about the sixth hour. And he said to the Judean authorities, ‘Behold, your King!’",
+      "dynamic": "It was the day of Preparation for the Passover, and the time was around noon. Pilate declared to the Jewish leaders, ‘Look—here is your King!’",
+      "exegetical_note": "Major textual and chronological landmark (VAR-19.14). Earliest Alexandrian, Western, and Byzantine witnesses (𝔓⁶⁶^supp, ℵ*, A, B, W, Θ, 𝔐) overwhelmingly attest ὥρα ἦν ὡς ἕκτη (‘about the sixth hour’ = around noon; Byzantine reads ὥρα δὲ ὡσεὶ ἕκτη). John deliberately timestamps Pilate’s final sentencing on παρασκευὴ τοῦ Πάσχα (‘Preparation of the Passover’, Nisan 14, Friday before the Passover Sabbath) at noon—the exact hour when priests in the Temple began slaughtering the Passover lambs, consummating John the Baptist’s opening proclamation ‘Behold, the Lamb of God’ (1:29; cf. 19:29, 36). A small cluster of 4th–9th c. witnesses (ℵ^c, D^supp, L, X, Δ, Ψ) altered ἕκτη to τρίτη (‘third hour’ = 9 a.m.) to harmonize with Mark 15:25 (‘it was the third hour, and they crucified him’), explained by Eusebius and Jerome via confusion of Greek numerals Γʹ (3) and Ϝʹ (6); historians further note that ancient timekeeping operated in broad three-hour daylight watches without mechanical clocks, and some propose Roman midnight-to-noon reckoning (6 a.m.) alongside John’s liturgical-Passover emphasis."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But they cried-out, ‘Take-away! Take-away! Crucify him!’ Pilate says to them, ‘Your king shall I crucify?’ The chief-priests answered, ‘We do not have a king, except Caesar.’",
+      "literary": "They shouted back, ‘Away with him! Away with him! Crucify him!’ Pilate said to them, ‘Shall I crucify your King?’ The chief priests answered, ‘We have no king but Caesar.’",
+      "dynamic": "They roared back, ‘Away with him! Away with him! Crucify him!’ ‘Shall I crucify your own King?’ Pilate asked them. The chief priests replied, ‘We have no king except Caesar!’",
+      "exegetical_note": "The climactic spiritual tragedy of the trial. Doubled aorist imperative Ἆρον! Ἆρον! (αἴρω, ‘lift/take away, remove from the earth’, cf. Acts 21:36; 22:22) rings with bitter verbal irony alongside 1:29 (‘the Lamb of God who takes away [αἴρων] the sin of the world’). Provoked by Pilate’s deliberative subjunctive Τὸν βασιλέα ὑμῶν σταυρώσω; (‘Shall I crucify your King?’), Israel’s own chief priests—stewards of the Temple liturgy that daily confessed ‘The LORD alone is our King’ (cf. 1 Sam 8:7; Judg 8:23; Ps 47:7; Passover Nishmat prayer)—solemnly renounce Israel’s messianic hope and pledge sole royal allegiance to pagan Rome: Οὐκ ἔχομεν βασιλέα, εἰ μὴ Καίσαρα (locked βασιλεύς). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JHN-19-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then therefore he handed him over to them, so that he might be crucified. And they took-along Jesus; him they led-away.",
+      "literary": "Then Pilate handed him over to them to be crucified. And they took charge of Jesus and led him away.",
+      "dynamic": "At last Pilate handed Jesus over to be crucified. So the soldiers took custody of Jesus and led him off.",
+      "exegetical_note": "First half concludes the trial with παρέδωκεν (‘handed over’, matching 18:30, 35; 19:11), leaving ‘to them’ (αὐτοῖς) rhetorically fused with the accusers’ will even though Roman soldiers carry out the actual execution (19:23). Second half pivots to the Via Dolorosa with locked παραλαμβάνω (‘take along / receive into custody’, tragically echoing 1:11 ‘his own did not receive [παρέλαβον] him’!). Note the textual variation in 19:16b: SR-GNT reads Παρέλαβον δὲ τὸν Ἰησοῦν· αὑτὸν ἀπήγαγον (‘So they took Jesus along; him they led away’, reflecting early Alexandrian/Western attestation of ἀπήγαγον), whereas 𝔓⁶⁶ and B read simply Παρέλαβον οὖν τὸν Ἰησοῦν (omitting ‘and led away’), and the Byzantine Majority (𝔐) reads Παρέλαβον δὲ τὸν Ἰησοῦν καὶ ἤγαγον."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And carrying for-himself the cross, he went-out to the [place] called ‘Place of a Skull’, which is called in-Hebrew Golgotha,",
+      "literary": "And bearing the cross for himself, he went out to what is called the Place of a Skull, which in Hebrew is called Golgotha,",
+      "dynamic": "Carrying his own cross, Jesus went out to the site called the Place of the Skull—in Aramaic, Golgotha—",
+      "exegetical_note": "Uniquely among the Gospels, John omits Simon of Cyrene (cf. Mark 15:21) and emphasizes reflexive dative βαστάζων ἑαυτῷ τὸν σταυρόν (‘carrying the cross for himself’, SR-GNT vs. Byzantine genitive τὸν σταυρὸν αὐτοῦ ‘his cross’)—underscoring Jesus’ sovereign self-offering (10:18) and evoking Isaac carrying the wood for his own sacrifice up Mount Moriah (Gen 22:6). Outside the city wall (cf. Heb 13:12), Κρανίου Τόπον (‘Place of a Skull’, Latin Calvaria) translates Aramaic Gulgōltāʾ (Γολγοθᾶ). SR-GNT has articular εἰς τὸν λεγόμενον and neuter relative ὅ; Byzantine reads anarthrous εἰς τόπον λεγόμενον and masculine ὅς."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "where they crucified him, and with him two others, on-this-side and on-that-side, yet in-[the]-middle Jesus.",
+      "literary": "where they crucified him, and with him two others, one on either side, with Jesus in the center.",
+      "dynamic": "where they crucified him alongside two other men, one on each side, with Jesus in the middle.",
+      "exegetical_note": "John narrates the physical act of crucifixion with breathtaking, restrained brevity—three words: ὅπου αὐτὸν ἐσταύρωσαν (‘where they crucified him’). Adverbial pair ἐντεῦθεν καὶ ἐντεῦθεν (‘from here and from here’, i.e., one on either side) frames μέσον δὲ τὸν Ἰησοῦν (‘and in the center, Jesus’)—a visual tableau of sovereign centrality even in execution, fulfilling Isaiah 53:12 (‘numbered with the transgressors’) while elevating Jesus as the center toward whom all are drawn (12:32). SR-GNT and Byzantine differ only in apostrophe styling."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Pilate also wrote a notice [title] and placed [it] upon the cross. And it had been written, ‘Jesus the Nazarene, the King of the Jews.’",
+      "literary": "Pilate also wrote an inscription and had it fastened to the cross. It read, ‘Jesus of Nazareth, the King of the Jews.’",
+      "dynamic": "Pilate also had a notice written and fastened to the cross. The inscription read: ‘Jesus of Nazareth, the King of the Jews.’",
+      "exegetical_note": "Latin loanword τίτλον (titulus, the wooden placard stating a condemned criminal’s offense) launches a sixfold cadence of locked γράφω across vv. 19–22. Periphrastic pluperfect passive Ἦν δὲ γεγραμμένον (‘and it stood written’) lends the inscription quasi-Scriptural permanence. Pilate’s spiteful jab at the Jerusalem priesthood becomes God’s public royal herald from the cross-throne: Ἰησοῦς ὁ Ναζωραῖος, ὁ Βασιλεὺς τῶν Ἰουδαίων (locked βασιλεύς; matching the ethnic-political royal title of 19:3). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This notice therefore many of the Judeans [Jews] read, because near the city was the place where Jesus was crucified; and it had been written in-Hebrew, in-Latin, in-Greek.",
+      "literary": "So many of the Jews read this inscription, for the place where Jesus was crucified was near the city; and it was written in Hebrew, in Latin, and in Greek.",
+      "dynamic": "So many of the Jewish people read this notice, because the place where Jesus was crucified lay close to the city, and the sign was written in Aramaic, Latin, and Greek.",
+      "exegetical_note": "Here πολλοὶ ... τῶν Ἰουδαίων clearly denotes ordinary Jewish residents and Passover pilgrims passing along the road outside Jerusalem (locked glossary #21), sharply distinct from οἱ ἀρχιερεῖς objecting in v. 21. Notice the significant language-order variant: earliest Alexandrian witnesses (𝔓⁶⁶, ℵ^c, B, L, W; SR-GNT) list Ἑβραϊστί, Ῥωμαϊστί, Ἑλληνιστί (‘in Hebrew [Aramaic], in Latin, in Greek’—moving from local covenant language, to Roman imperial law, to universal Hellenistic culture), whereas the Byzantine Majority (𝔐, A, Θ) lists Ἑβραϊστί, Ἑλληνιστί, Ῥωμαϊστί. The trilingual placard proclaims Jesus’ universal kingship to the entire Mediterranean world."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Therefore the chief-priests of the Judeans [Jews] were saying to Pilate, ‘Do not keep-writing, “The King of the Jews,” but that that [man] said, “King I am of the Jews.”’",
+      "literary": "So the chief priests of the Jews kept urging Pilate, ‘Do not write, “The King of the Jews,” but rather that this man said, “I am King of the Jews.”’",
+      "dynamic": "So the Jewish chief priests objected to Pilate, ‘Don’t write, “The King of the Jews.” Write instead, “This man claimed to be King of the Jews.”’",
+      "exegetical_note": "Imperfect Ἔλεγον (‘were saying / kept urging’) paired with present prohibition Μὴ γράφε (‘stop writing / do not leave written’) captures the priests’ repeated, outraged protest over an inscription that proclaims Jesus’ kingship as objective fact rather than a criminal pretension. Notice their scornful demonstrative ἐκεῖνος (‘that fellow’) and anarthrous predicate Βασιλεύς εἰμι (‘I am a king’). Only here in the Gospel does the full phrase οἱ ἀρχιερεῖς τῶν Ἰουδαίων appear. SR-GNT and Byzantine agree on all words, differing only in punctuation and capitalization."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Pilate answered, ‘What I have written, I have written.’",
+      "literary": "Pilate answered, ‘What I have written, I have written.’",
+      "dynamic": "Pilate answered flatly, ‘What I have written stands written.’",
+      "exegetical_note": "Six-word masterpiece of stubborn Roman finality and divine irony: doubled perfect active indicative Ὃ γέγραφα, γέγραφα (locked γράφω, completed past act with unalterable continuing result—the exact tense John later uses for Scripture and his own Gospel in 20:31). Having buckled under the priests’ blackmail in vv. 12–16, Pilate salvages a shred of pride by refusing to amend the titulus, thereby unwittingly sealing an irrevocable testimony to Jesus’ kingship. SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The soldiers therefore, when they crucified Jesus, took his garments and made four shares—to each soldier a share—and the tunic. Now the tunic was seamless, from the [parts] above woven through [the] whole.",
+      "literary": "So when the soldiers had crucified Jesus, they took his outer garments and divided them into four shares, one for each soldier, and took his tunic as well. Now the tunic was seamless, woven in one piece from the top.",
+      "dynamic": "Once the soldiers had nailed Jesus to the cross, they took his clothes and split them into four shares, one for each soldier, along with his tunic. The tunic was seamless, woven as a single garment from top to bottom.",
+      "exegetical_note": "Roman law granted executioners (here a quaternion of four soldiers, cf. Acts 12:4) the condemned prisoner’s personal effects (pannicularia). John distinguishes plural τὰ ἱμάτια (outer cloak, sandals, sash, headcloth—easily split four ways) from singular ὁ χιτών (the close-fitting inner tunic). Two rare descriptors highlight it: ἄραφος (‘without a seam’, NT hapax) and ἐκ τῶν ἄνωθεν ὑφαντὸς διʼ ὅλου (‘woven from the top throughout’—echoing locked ἄνωθεν ‘from above’ in 3:3, 31 and 19:11!). Josephus (Ant. 3.161) famously notes that the Jewish High Priest’s tunic was likewise woven in one seamless piece from top to bottom—suggesting Jesus’ priestly unity and the undivided oneness of his people (cf. 10:16; 17:11, 21)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They said therefore to one-another, ‘Let us not tear it, but let us cast-lots concerning it, whose it shall be’—so that the Scripture might be fulfilled, the [one] saying, ‘They divided my garments among themselves, and upon my clothing they cast a lot.’ The soldiers therefore indeed did these [things].",
+      "literary": "So they said to one another, ‘Let us not tear it; rather, let us cast lots for it to decide whose it shall be.’ This happened to fulfill the Scripture that says, ‘They divided my garments among themselves, and for my clothing they cast lots.’ So indeed, this is what the soldiers did.",
+      "dynamic": "So they said to one another, ‘Let’s not rip it apart; let’s cast lots to see who gets it.’ This fulfilled the words of Scripture: ‘They divided my clothes among themselves, and gambled for my garment.’ So that is exactly what the soldiers did.",
+      "exegetical_note": "Hortatory aorist subjunctives Μὴ σχίσωμεν ... ἀλλὰ λάχωμεν (‘Let us not tear/split ... let us draw lots’) fulfill verbatim Psalm 21:19 LXX (Ps 22:18 Heb.), distinguishing the Hebrew poetic parallelism between ‘outer garments’ (τὰ ἱμάτιά μου, split four ways) and ‘clothing/tunic’ (τὸν ἱματισμόν μου, gambled for whole). Notice locked γραφή (‘Scripture’, which cannot be broken, 10:35) and the literary pivot Οἱ μὲν οὖν στρατιῶται ταῦτα ἐποίησαν (‘The soldiers on the one hand did these things...’), setting up a dramatic μέν ... δέ contrast with the faithful women standing beside the cross in v. 25! SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet there had been standing beside the cross of Jesus his mother, and the sister of his mother, Mary the [wife] of Clopas, and Mary the Magdalene.",
+      "literary": "Meanwhile, standing beside the cross of Jesus were his mother, his mother’s sister, Mary the wife of Clopas, and Mary Magdalene.",
+      "dynamic": "Meanwhile, standing right beside the cross of Jesus were his mother, his mother’s sister, Mary the wife of Clopas, and Mary Magdalene.",
+      "exegetical_note": "Pluperfect Εἱστήκεισαν (‘had taken their stand and were standing’) opens the δέ contrast to the callous four soldiers of vv. 23–24: over against four indifferent soldiers stand four faithful women (or three, if ‘Mary of Clopas’ stands in apposition to ‘his mother’s sister’, though four distinct women—leaving Jesus’ mother and her sister [likely Salome, Mark 15:40] unnamed in balanced pairs with two named Marys—best matches the Greek pairing καί ... [asyndeton] ... καί). Remarkably, the Fourth Gospel never names Jesus’ mother Mary, honoring her solely as ‘the mother of Jesus’ (2:1–5; 19:25–27). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus therefore, having-seen the mother and the disciple standing-by whom he was loving, says to the mother, ‘Woman, behold, your son.’",
+      "literary": "So when Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, ‘Woman, behold, your son.’",
+      "dynamic": "When Jesus saw his mother standing there alongside the disciple he loved, he said to her, ‘Dear woman, here is your son.’",
+      "exegetical_note": "Intimate farewell commissioning from the cross. Imperfect ὃν ἠγάπα (locked ἀγαπάω, ‘whom he was continually loving’) identifies the Beloved Disciple (cf. 13:23; 20:2; 21:7, 20; locked μαθητής), while perfect participle παρεστῶτα (‘standing right beside’) confirms his eyewitness proximity. Address Γύναι (‘Woman’) is never brusque in Koine Greek, but dignified and tender—intentionally echoing the wedding at Cana (2:4, where his ‘hour’ had not yet come; now the hour has arrived!). SR-GNT reads terse τῇ μητρί (‘to the mother’), whereas the Byzantine Majority (𝔐) adds possessive αὐτοῦ (‘his mother’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JHN-19-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Next he says to the disciple, ‘Look, your mother.’ And from that hour the disciple took her into his own [home].",
+      "literary": "Then he said to the disciple, ‘Behold, your mother.’ And from that very hour the disciple welcomed her into his own home.",
+      "dynamic": "Then he told the disciple, ‘Here is your mother.’ And from that hour onward, the disciple welcomed her into his own home.",
+      "exegetical_note": "With formal adoption-like declarations (‘Behold, your son ... Look, your mother’; SR-GNT Ἴδε vs. Byzantine Ἰδού), the dying Jesus both fulfills filial duty (entrusting his mother to a trusted believer rather than his then-unbelieving brothers, 7:5) and births the new covenant family at the foot of the cross. Phrase ἀπʼ ἐκείνης τῆς ὥρας (locked ὥρα) marks the turning point of his Passion-glorification hour, while ἔλαβεν ... εἰς τὰ ἴδια (‘received her into his own [home/household]’, locked λαμβάνω) reverses the tragedy of 1:11 (‘he came to his own [εἰς τὰ ἴδια], and his own people did not receive him’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "After this, Jesus, knowing that already all [things] have been brought-to-completion, so that the Scripture might be fulfilled [perfected], says, ‘I thirst.’",
+      "literary": "After this, knowing that all things had now been brought to completion, so that the Scripture might be fulfilled, Jesus said, ‘I thirst.’",
+      "dynamic": "After this, knowing that everything had now been brought to completion, and so that Scripture would reach its fulfillment, Jesus said, ‘I am thirsty.’",
+      "exegetical_note": "A masterstroke of Johannine wordplay uniting cognate verbs τελέω and τελειόω: knowing (SR-GNT perfect participle εἰδώς ‘knowing’, locked οἶδα, vs. Byzantine aorist ἰδών ‘seeing’) that ἤδη πάντα τετέλεσται (‘all things have already been brought to completion’, perf. pass. of τελέω, directly anticipating the triumphant cry Τετέλεσται in v. 30!), Jesus speaks a single present-tense word—Διψῶ (‘I thirst’)—ἵνα τελειωθῇ ἡ Γραφή (‘so that Scripture might be brought to complete perfection’, aor. pass. subj. of τελειόω, used only here in John for Scriptural fulfillment instead of πληρόω, echoing Ps 69:21 [68:22 LXX] ‘for my thirst they gave me sour wine to drink’ and Ps 22:15). The Giver of living water (4:14; 7:37) enters human thirst to the uttermost."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "A vessel was sitting [there] full of sour-wine; a sponge therefore full of the sour-wine around hyssop having-placed, they brought [it] to his mouth.",
+      "literary": "A jar full of sour wine was standing there; so they placed a sponge soaked with the sour wine upon a branch of hyssop and lifted it to his mouth.",
+      "dynamic": "A jar of sour wine was sitting nearby, so they soaked a sponge in it, fastened the sponge to a stalk of hyssop, and raised it to his lips.",
+      "exegetical_note": "Major textual and typological landmark (VAR-19.29). Ὄξος was posca, the cheap sour wine-vinegar drunk by Roman soldiers (echoing Ps 69:21 [68:22 LXX]). Over 99.9% of all Greek manuscripts and ancient versions (𝔓⁶⁶^vid, ℵ, A, B, C, D^supp, W, Θ, Ψ, 𝔐, Vulgate, Syriac, Coptic) attest ὑσσώπῳ (‘hyssop’, Origanum syriacum, whose woody stalks grow 50–90 cm—ample to reach a victim’s mouth on a low Roman cross). Crucially, John specifies hyssop (whereas Mark 15:36 / Matt 27:48 say ‘reed’, καλάμῳ) to recall Exodus 12:22, where a bunch of hyssop brushed the Passover lamb’s blood onto Israel’s doorframes—binding Jesus’ death to 1:29, 19:14, and 19:36! Minuscule 476*’s isolated 11th-c. reading ὑσσῷ (‘Roman javelin / pilum’, independently conjectured by Camerarius in 1572) is a plain haplography of ΩΠ in scriptio continua (ΥΣΣΩΠΩΠΕΡΙΘΕΝΤΕΣ -> ΥΣΣΩΠΕΡΙΘΕΝΤΕΣ). The Byzantine Majority (𝔐) smooths the sentence to Σκεῦος οὖν ... οἱ δέ, πλήσαντες σπόγγον ὄξους, καὶ ὑσσώπῳ περιθέντες."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "When therefore Jesus received the sour-wine, he said, ‘It has been brought-to-completion!’ And having-bowed the head, he handed-over the spirit.",
+      "literary": "When Jesus had received the sour wine, he said, ‘It stands finished!’ And bowing his head, he yielded up his spirit.",
+      "dynamic": "When Jesus had taken the sour wine, he declared, ‘It has been brought to completion!’ Then he bowed his head and gave up his spirit.",
+      "exegetical_note": "The climactic word of the Fourth Gospel: single perfect passive indicative Τετέλεσται! (τελέω, echoing 19:28 πάντα τετέλεσται and the Father’s work completed in 4:34; 17:4). Never a sigh of defeat, Τετέλεσται is a sovereign victor’s cry—used in Koine papyri of debts paid in full and commissions accomplished—proclaiming that the Father’s redemptive work has been achieved once for all and stands permanently complete! Equally deliberate is the syntax of his death: Jesus first bows his head (κλίνας τὴν κεφαλήν, active volition) and then παρέδωκεν τὸ πνεῦμα (‘handed over the spirit’, locked πνεῦμα and παραδίδωμι)—a sovereign self-surrender (10:17–18) that simultaneously foreshadows the impending outpouring of the Spirit upon believers (7:39; 19:34; 20:22). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Judeans [Jewish authorities] therefore, since it was Preparation [day], so that the bodies might not remain upon the cross on the Sabbath (for great was the day of that Sabbath), requested Pilate that their legs might be broken and they might be taken-away.",
+      "literary": "So because it was the day of Preparation, the Judean authorities—so that the bodies would not remain on the cross during the Sabbath, for that Sabbath was a high festival day—asked Pilate to have the men’s legs broken and the bodies removed.",
+      "dynamic": "Because it was the day of Preparation and the coming Sabbath was a special high feast day, the Jewish leaders did not want the bodies left hanging on the crosses over the Sabbath. So they petitioned Pilate to have the men’s legs broken and the bodies taken down.",
+      "exegetical_note": "Deuteronomy 21:22–23 forbade leaving an executed body hanging overnight lest the land be defiled—a scruple heightened on Nisan 14 because the ensuing Sabbath coincided with the first day of Unleavened Bread / Passover festival, making it μεγάλη ἡ ἡμέρα ἐκείνου τοῦ Σαββάτου (‘a great/high Sabbath day’). Locked μένω (‘remain’) carries quiet irony: the authorities rush to remove the bodies while remaining blind to the true Passover sacrifice. Crurifragium (breaking the shins with an iron mallet, κατεαγῶσιν from κατεάσσω) accelerated asphyxiation by preventing victims from pushing upward to breathe. SR-GNT places ἐπεὶ παρασκευὴ ἦν before the ἵνα clause; the Byzantine Majority (𝔐) places it after ἐν τῷ σαββάτῳ."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The soldiers therefore came and broke the legs of the first indeed, and of the other who was crucified-with him;",
+      "literary": "So the soldiers came and broke the legs of the first man, and then of the other who had been crucified with him;",
+      "dynamic": "So the soldiers went out and broke the legs of the first man, and then those of the other man who had been crucified beside Jesus.",
+      "exegetical_note": "Particle μέν (‘indeed / on the one hand’) sets up the stark contrast with ἐπὶ δὲ τὸν Ἰησοῦν (‘but when they came to Jesus’) in v. 33. The execution squad approaches from either end toward the center (cf. v. 18), using compound participle τοῦ συσταυρωθέντος αὐτῷ (‘the one crucified together with him’) to confirm the two criminals were still alive and required crurifragium. SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "yet having-come to Jesus, when they saw him already having-died, they did not break his legs.",
+      "literary": "but when they came to Jesus and saw that he was already dead, they did not break his legs.",
+      "dynamic": "When they came to Jesus, however, they saw that he had already died, so they did not break his legs.",
+      "exegetical_note": "Perfect active participle τεθνηκότα (θνῄσκω, ‘having died / being in a state of death’) establishes unambiguous physical death as witnessed by seasoned Roman executioners—refuting any later docetic denial of Jesus’ real death while providentially preserving his bones intact for the Passover Scripture in v. 36. SR-GNT reads ἤδη αὐτόν; the Byzantine Majority (𝔐) transposes to αὐτὸν ἤδη."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Rather, one of the soldiers with a spear pierced his side, and immediately blood and water came-out.",
+      "literary": "Instead, one of the soldiers pierced his side with a spear, and at once blood and water flowed out.",
+      "dynamic": "Instead, one of the soldiers drove his spear into Jesus’ side, and immediately blood and water poured out.",
+      "exegetical_note": "A defining physical and theological sign of the Passion. Using a Roman lance (λόγχη, distinct from the hyssop stalk of v. 29!), a soldier thrusts (ἔνυξεν, νύσσω, ‘pierced/stabbed’) into Jesus’ πλευρά (‘side’, the exact wound shown to the disciples and Thomas in 20:20, 25, 27), confirming death beyond doubt. Medically, piercing the pleural cavity/pericardial sac and heart of a traumatized, deceased victim produces dark coagulated blood alongside clear serous fluid. Theologically, John’s locked αἷμα καὶ ὕδωρ (‘blood and water’, cf. 1 John 5:6–8) crowns the Gospel’s sacramental and cleansing imagery: sacrificial Passover blood (6:53–56) and living water of purification and the Spirit (3:5; 4:10–14; 7:38–39; Zech 13:1) pouring from the true Temple’s pierced body (2:21). SR-GNT reads ἐξῆλθεν εὐθύς; the Byzantine Majority (𝔐) reads εὐθέως ἐξῆλθεν."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [one] who has seen has borne-witness, and genuine is his witness, and that [one] knows that true [things] he says, so that you also may continue-believing.",
+      "literary": "And the one who has seen this has borne witness—and his testimony is genuine, and he knows that he speaks the truth—so that you also may keep believing.",
+      "dynamic": "The eyewitness who saw this happen has given his testimony, and his testimony is completely authentic—he knows he is telling the truth—so that you too may continue to put your trust in Jesus.",
+      "exegetical_note": "Solemn apostolic authentication directly linking 19:34 to the Gospel’s closing colophon (20:31; 21:24). Notice every locked lexical and grammatical nuance: (1) paired perfects ὁ ἑωρακὼς μεμαρτύρηκεν (‘the one who has seen [and retains the sight] has borne witness [and his testimony stands]’, locked ὁράω and μαρτυρέω/μαρτυρία); (2) John’s fine distinction between ἀληθινή (locked ἀληθινός, ‘genuine/authentic/legally valid’ testimony) and neuter plural ἀληθῆ (locked ἀληθής, ‘truthful/veracious things’); (3) emphatic ἐκεῖνος (‘that one’, designating either the eyewitness himself in solemn third-person self-attestation or Christ/God as guarantor); and (4) the crucial verbal-aspect variant mirroring VAR-20.31: earliest witnesses (𝔓⁶⁶, ℵ*, B, Ψ; SR-GNT) read present subjunctive ἵνα καὶ ὑμεῖς πιστεύητε (‘so that you also may continue believing / hold fast in trust’, locked πιστεύω), whereas the Byzantine Majority (𝔐, A, D^supp, W) omits καί and reads ingressive aorist subjunctive πιστεύσητε (‘so that you may come to believe’, also transposing ἀληθινή ἐστιν αὐτοῦ and crasis κἀκεῖνος)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For these [things] came-to-be so that the Scripture might be fulfilled, ‘A bone of him shall not be shattered.’",
+      "literary": "For these things came to pass so that the Scripture might be fulfilled: ‘Not a bone of his shall be broken.’",
+      "dynamic": "All of this happened to fulfill the Scripture that declares, ‘Not a single one of his bones will be broken.’",
+      "exegetical_note": "Eventive aorist Ἐγένετο (‘came to be / took place’, locked γίνομαι) grounds the soldiers’ surprising restraint (v. 33) in divine Scriptural design (locked γραφή). The quotation fuses Exodus 12:46 / Numbers 9:12 (the Passover lamb: ‘you shall not break a bone of it’, ὀστοῦν οὐ συντρίψετε ἀπʼ αὐτοῦ) with Psalm 34:20 (33:21 LXX, the righteous sufferer: ‘the LORD guards all his bones; not one of them shall be broken’, ἓν ἐξ αὐτῶν οὐ συντριβήσεται)—sealing Jesus’ identity as both God’s innocent Righteous One and the true Passover Lamb (1:29; 19:14, 29). SR-GNT reads simple genitive αὐτοῦ; the Byzantine Majority (𝔐) harmonizes to Exod 12:46 LXX with ἀπʼ αὐτοῦ."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JHN-19-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And again another Scripture says, ‘They will look upon [the one] whom they pierced.’",
+      "literary": "And again another Scripture says, ‘They will look upon the one whom they pierced.’",
+      "dynamic": "And another Scripture also says, ‘They will gaze upon the one they pierced.’",
+      "exegetical_note": "Remarkably, John cites Zechariah 12:10 directly from the Hebrew text (wĕhibbîṭû ʾēlay ʾēt ʾăšer-dāqārû, ‘they shall look to me, the one whom they pierced’, matching Theodotion/Aquila ἐξεκέντησαν and Rev 1:7) rather than the standard LXX (which misread Heb. dqr as rqd, yielding κατωρχήσαντο ‘they danced in insult over’). Because YHWH himself is the speaker in Zechariah 12:10 (‘they will look on ME whom they pierced’), John’s application of future Ὄψονται (locked ὁράω, ‘they will look/gaze upon’) to the spear-pierced Jesus carries towering Christological weight—uniting the bronze serpent lifted up to be gazed upon (3:14; 12:32) with eschatological mourning and salvation (Zech 12:10–13:1). SR-GNT and Byzantine agree verbatim."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JHN-19-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now after these [things], Joseph the [one] from Arimathea—being a disciple of Jesus, yet having been concealed because-of the fear of the Judeans [Jewish authorities]—requested Pilate that he might take-away the body of Jesus; and Pilate permitted [it]. They came therefore and took him away.",
+      "literary": "After these things, Joseph of Arimathea—who was a disciple of Jesus, though secretly out of fear of the Judean authorities—asked Pilate if he might take away the body of Jesus, and Pilate gave him leave. So they came and took him away.",
+      "dynamic": "Afterward, Joseph of Arimathea asked Pilate for permission to remove the body of Jesus. Joseph was a disciple of Jesus, though he had kept it secret because he feared the Jewish religious leaders. Pilate granted his request, so they came and took Jesus down.",
+      "exegetical_note": "Introduces Joseph of Arimathea (an honored Sanhedrin member in Mark 15:43 / Luke 23:50–51) as a locked μαθητής (‘disciple’) who had been κεκρυμμένος (perfect passive participle, ‘kept concealed / hidden’) διὰ τὸν φόβον τῶν Ἰουδαίων (‘out of fear of the Judean authorities’, echoing 7:13; 9:22; 12:42; 20:19)—yet whom the lifted-up Jesus now draws into courageous public devotion (12:32)! Note two striking SR-GNT readings at the end of the verse: earliest witnesses (ℵ*, W; SR-GNT) read plural Ἦλθον οὖν καὶ ἦραν αὑτόν (‘So they came and took him away’—anticipating Joseph’s attendants or Nicodemus in v. 39, and referring directly to Jesus as αὑτόν/αὐτόν rather than ‘the body’), whereas the Byzantine Majority (𝔐, A, B, D^supp, Θ) smooths to singular Ἦλθεν οὖν καὶ ἦρεν τὸ σῶμα τοῦ Ἰησοῦ (and omits δέ after Μετά)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JHN-19-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there came also Nicodemus—the [one] having-come to him by-night at-the first—bringing a rolled-bundle of myrrh and aloes, about a-hundred Roman-pounds.",
+      "literary": "Nicodemus also came—the one who had first come to him by night—bringing a wrapped bundle of myrrh and aloes, weighing about a hundred pounds.",
+      "dynamic": "Nicodemus—the same man who had first visited Jesus under cover of night—also came, bringing a wrapped bundle of myrrh and aloes weighing about seventy-five pounds.",
+      "exegetical_note": "Nicodemus’s three-stage arc reaches its radiant climax: arriving νυκτὸς τὸ πρῶτον (‘by night at the first’, 3:2), tentatively defending legal fairness (7:50–51), and now stepping boldly into daylight to honor the crucified King! Notice the rare, striking SR-GNT noun ἕλιγμα (from ἑλίσσω ‘roll/wrap up’, signifying a ‘rolled bundle / wrapped packet’; attested by ℵ* and B*, vs. Byzantine Majority 𝔐, A, D^supp, L, W μίγμα ‘mixture’, and Byzantine πρὸς τὸν Ἰησοῦν / ὡς for SR-GNT πρὸς αὐτόν / ὡσεί). A Roman λίτρα (libra) weighed ~327 grams (11.5–12 oz.), so ‘about a hundred pounds’ equals roughly 32–33 kg (~72–75 modern pounds)—an extravagant, royal-scale burial tribute (cf. 2 Chr 16:14; Josephus Ant. 17.199) matching Mary’s costly nard at Bethany (12:3–7)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JHN-19-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "They took therefore the body of Jesus and bound it with-linen-cloths along-with the aromatic-spices, just-as [the] custom is for the Judeans [Jews] to prepare-for-burial.",
+      "literary": "So they took the body of Jesus and bound it in linen cloths with the spices, according to the burial custom of the Jews.",
+      "dynamic": "Together they took Jesus’ body and wrapped it in strips of linen layered with the fragrant spices, following Jewish burial custom.",
+      "exegetical_note": "Plural Ἔλαβον ... ἔδησαν (‘They took ... bound’) unites Joseph and Nicodemus in tender, unhurried royal homage, preparing the body with ὀθονίοις (‘linen cloths / burial wrappings’—SR-GNT instrumental dative without preposition; the Byzantine Majority 𝔐 inserts ἐν) and τῶν ἀρωμάτων (‘the aromatic spices’, referring back to v. 39). Verb ἐνταφιάζειν (‘prepare for burial’) directly echoes Jesus’ vindication of Mary of Bethany in 12:7 (‘the day of my burial preparation’, ἐνταφιασμός). Crucially, τοῖς Ἰουδαίοις here denotes Jewish religious and cultural custom generally (locked glossary #21), completely devoid of hostility."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "JHN-19-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now there was in the place where he was crucified a garden, and in the garden a new tomb, in which not-yet no-one had been laid.",
+      "literary": "Now at the place where he was crucified lay a garden, and within the garden stood a new tomb in which no one had yet been laid.",
+      "dynamic": "At the site where Jesus was crucified there was a garden, and inside that garden stood a newly cut tomb where no one had ever been buried.",
+      "exegetical_note": "Only John mentions the κῆπος (‘garden’) enclosing the crucifixion and burial site—forging a grand inclusio with the garden of the arrest across the Kidron (18:1, 26) and evoking both royal Judahite garden burials (2 Kgs 21:18, 26; Neh 3:16) and the Garden of Eden, where the new creation will dawn on the first day of the week (20:1, 15, where Mary mistakes the risen Lord for ‘the gardener’!). An unused μνημεῖον καινόν (‘new tomb’, double negative οὐδέπω οὐδείς ‘not yet anyone’) precludes any confusion over whose body rises empty on Easter morning. SR-GNT uses periphrastic pluperfect passive ἦν τεθειμένος (‘had been laid’, highlighting continuing untouched purity); the Byzantine Majority (𝔐) simplifies to aorist passive ἐτέθη (‘was laid’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "JHN-19-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "There therefore, because-of the Preparation [day] of the Judeans [Jews], because near was the tomb, they laid Jesus.",
+      "literary": "So because of the Jewish day of Preparation, since the tomb was close at hand, they laid Jesus there.",
+      "dynamic": "So, since it was the Jewish day of Preparation and that tomb was right nearby, they laid Jesus to rest there.",
+      "exegetical_note": "Concludes Chapter 19 with solemn, quiet symmetry: fronted Ἐκεῖ οὖν (‘There therefore’) and final object τὸν Ἰησοῦν (‘Jesus’) frame the hasty reverence before sunset inaugurated the high Passover Sabbath (τὴν παρασκευὴν τῶν Ἰουδαίων, ‘the Jewish day of Preparation’, locked glossary #21 cultural-liturgical register, echoing vv. 14, 31). Just as God completed creation on the sixth day and rested on the Sabbath (Gen 2:1–2), Jesus—having cried Τετέλεσται! (‘It has been brought to completion!’)—rests in the garden tomb on the great Sabbath, awaiting the first day of the new creation (20:1). SR-GNT and Byzantine agree verbatim."
+    }
+  ]
+}

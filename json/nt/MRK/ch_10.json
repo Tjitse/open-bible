@@ -1,0 +1,560 @@
+{
+  "book_code": "MRK",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MRK-10-P1",
+      "title": "Teaching on Marriage and Divorce",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "MRK-10-P2",
+      "title": "Jesus Blesses the Little Children",
+      "start_verse": 13,
+      "end_verse": 16
+    },
+    {
+      "id": "MRK-10-P3",
+      "title": "The Rich Man and the Rewards of Discipleship",
+      "start_verse": 17,
+      "end_verse": 31
+    },
+    {
+      "id": "MRK-10-P4",
+      "title": "Third Passion Prediction, the Request of James and John, and Servant Greatness",
+      "start_verse": 32,
+      "end_verse": 45
+    },
+    {
+      "id": "MRK-10-P5",
+      "title": "The Healing of Blind Bartimaeus",
+      "start_verse": 46,
+      "end_verse": 52
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having risen-up from-there, he comes into the borders [region] of Judea and beyond the Jordan; and crowds journey-together again to him, and as he had been accustomed, again he was teaching them.",
+      "literary": "Setting out from there, Jesus went into the region of Judea and across the Jordan. Once again crowds gathered to him, and as was his custom, he taught them again.",
+      "dynamic": "Leaving Galilee, Jesus traveled south into Judea and the region east of the Jordan River. Once again large crowds flocked to him, and just as he always did, he resumed teaching them.",
+      "exegetical_note": "Historical presents ἔρχεται (‘comes’) and συμπορεύονται (‘journey together / converge’, both converted to past tense in OLV/ODV) launch Jesus’s final southward journey toward Jerusalem, closing with habitual pluperfect ὡς εἰώθει (‘as he was accustomed’) and imperfect ἐδίδασκεν (‘kept teaching’). Earliest witnesses (ℵ B C* L Ψ) read Καὶ ἐκεῖθεν ... καὶ πέραν τοῦ Ἰορδάνου (‘and beyond the Jordan’, i.e., Perea), whereas Byzantine 𝔐 (A C³ W Θ) reads crasis Κἀκεῖθεν and διὰ τοῦ πέραν τοῦ Ἰορδάνου (‘through the region beyond the Jordan’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Pharisees, having come-near, were questioning him, ‘Is it lawful for a husband to divorce [a] wife?’—testing him.",
+      "literary": "Some Pharisees came up to test him and asked, ‘Is it lawful for a man to divorce his wife?’",
+      "dynamic": "Some Pharisees approached him to trap him with a question: ‘Does the Law permit a husband to divorce his wife?’",
+      "exegetical_note": "Participle Πειράζοντες (‘testing / trying to ensnare’) exposes hostile intent—likely echoing the deadly sensitivity of divorce law inside Herod Antipas’s Perean jurisdiction (cf. 6:17–18) as well as debates between the schools of Hillel and Shammai over Deut 24:1. SR-GNT (ℵ B C L Δ) reads imperfect ἐπηρώτων (‘were questioning’), whereas Byzantine 𝔐 (A D W Θ) reads aorist ἐπηρώτησαν (and Western D omits προσελθόντες Φαρισαῖοι)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he, having answered, said to them, ‘What did Moses command you?’",
+      "literary": "He answered them, ‘What did Moses command you?’",
+      "dynamic": "Jesus countered, ‘What command did Moses give you?’",
+      "exegetical_note": "Jesus strategically shifts the framing from permissiveness (ἔξεστιν ‘is it permitted?’, v. 2) to covenant obligation (ἐνετείλατο ‘commanded’), drawing out the Pharisees’ reliance on Deut 24:1–4. Byzantine 𝔐 spells Μωσῆς for SR-GNT Μωϋσῆς."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they said, ‘Moses permitted to write a certificate of divorce and to send-[her]-away.’",
+      "literary": "They said, ‘Moses permitted a man to write a certificate of divorce and send her away.’",
+      "dynamic": "They replied, ‘Moses allowed a man to write out a certificate of divorce and dismiss his wife.’",
+      "exegetical_note": "Notice the subtle verbal concession: Jesus asked what Moses commanded (v. 3), and they reply with what Moses permitted (Ἐπέτρεψεν), summarizing Deut 24:1 LXX (βιβλίον ἀποστασίου ‘document of dismissal/divorce’). Byzantine 𝔐 reads second-aorist εἶπον (SR-GNT εἶπαν) and fronts Μωσῆς before ἐπέτρεψεν."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus said to them, ‘In-view-of your hardness-of-heart he wrote for you this commandment;",
+      "literary": "Jesus told them, ‘Because of your hardness of heart he wrote this commandment for you.",
+      "dynamic": "Jesus told them, ‘Moses wrote that command for you solely because of your stubborn, hardened hearts.",
+      "exegetical_note": "Compound σκληροκαρδία (‘hardness of heart’, echoing Deut 10:16; Jer 4:4 LXX) explains Deut 24:1–4 as a regulatory concession to human sinfulness (πρός ‘with a view to / on account of’) rather than God’s original design. Earliest witnesses (ℵ B C L Δ) read concise Ὁ δὲ Ἰησοῦς εἶπεν, whereas Byzantine 𝔐 (A D W Θ) expands to Καὶ ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but from [the] beginning of creation, “male and female he made them.”",
+      "literary": "Yet from the beginning of creation, “God made them male and female.”",
+      "dynamic": "From the very beginning of creation, however, “God created them male and female.”",
+      "exegetical_note": "Jesus appeals behind Mosaic accommodation to God’s foundational creation order in Gen 1:27 LXX (ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς). Earliest Alexandrian witnesses (ℵ B C L Δ Ψ) omit explicit ὁ θεός (retained as implicit subject from Gen 1:27, supplied naturally in OLV/ODV), whereas Byzantine 𝔐 (A D W Θ) explicitly adds ὁ θεός at the end of the verse."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "“On-account-of this a man will leave his father and mother and will be joined to his wife,",
+      "literary": "“For this reason a man shall leave his father and mother and be joined to his wife,",
+      "dynamic": "“That is why a man leaves his father and mother and is united to his wife,",
+      "exegetical_note": "Direct citation of Gen 2:24 LXX, grounding lifelong marital union in creation theology. Text-critical note: SR-GNT retains καὶ προσκολληθήσεται γυναῖκα αὑτοῦ (without preposition πρὸς τὴν, while A C D L W Θ and Byzantine 𝔐 include full LXX καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ), whereas major early Alexandrian witnesses (ℵ B Ψ 892*) omit the entire clause ‘and be joined to his wife’, passing straight from ‘mother’ to v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the two will be into one flesh.” So-that no longer are they two, but one flesh.",
+      "literary": "and the two shall become one flesh.” Thus they are no longer two, but one flesh.",
+      "dynamic": "and the two become one flesh.” So they are no longer two separate people, but one flesh.",
+      "exegetical_note": "Semitic predicate construction εἰς σάρκα μίαν (Heb. לְבָשָׂר אֶחָד, Gen 2:24 LXX) denotes comprehensive physical, covenantal, and personal unity—locking concrete σάρξ (‘flesh’) per the Synoptic glossary. Jesus’s inferential conclusion (Ὥστε ‘consequently’) declares that marriage creates a real, God-joined solidarity that transcends human contract. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "What therefore God yoked-together, let a human-being not separate.’",
+      "literary": "Therefore what God has joined together, let no human being pull apart.’",
+      "dynamic": "Therefore, what God himself has bound together, let no human being tear apart.’",
+      "exegetical_note": "Neuter relative Ὃ (‘that union which’) paired with vivid aorist συνέζευξεν (‘yoked together’, from συζεύγνυμι) and present imperative prohibition μὴ χωριζέτω (‘let no human tear apart / separate’) sets God’s unifying act directly against human dissolution. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in the house again, the disciples were questioning him concerning this.",
+      "literary": "Once they were back inside the house, the disciples asked him again about this matter.",
+      "dynamic": "Later, when they were indoors again, the disciples asked him further about this.",
+      "exegetical_note": "Mark’s classic pattern of private indoor clarification for the disciples (cf. 7:17; 9:28, 33) uses Koine εἰς τὴν οἰκίαν (locative ‘in the house’, ℵ B L Δ; Byzantine 𝔐 smooths to classical ἐν τῇ οἰκίᾳ, adds αὐτοῦ after μαθηταὶ, reads περὶ τοῦ αὐτοῦ, and replaces imperfect ἐπηρώτων with aorist ἐπηρώτησαν)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he says to them, ‘Whoever divorces his wife and marries another commits-adultery against her;",
+      "literary": "He said to them, ‘Whoever divorces his wife and marries another woman commits adultery against her;",
+      "dynamic": "He told them, ‘Any man who divorces his wife and marries another woman commits adultery against her;",
+      "exegetical_note": "Historical present λέγει (‘says’, past tense in OLV/ODV) introduces a revolutionary ethical reversal for 1st-century antiquity: under both Roman and prevailing Jewish legal interpretation, a husband could commit adultery only against another man’s marriage, never against his own wife—yet Jesus declares μοιχᾶται ἐπʼ αὐτήν (‘commits adultery against her’), granting the wife equal covenantal dignity and moral protection! Byzantine 𝔐 reads ἐὰν for ἂν."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MRK-10-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and if she herself, having divorced her husband, marries another, she commits-adultery.’",
+      "literary": "and if she divorces her husband and marries another man, she commits adultery.’",
+      "dynamic": "and if a woman divorces her husband and marries someone else, she likewise commits adultery.’",
+      "exegetical_note": "Mark alone preserves the reciprocal clause addressing a wife initiating divorce—reflecting both Greco-Roman legal practice among Mark’s audience and notorious Herodian examples such as Herodias (6:17–18; Josephus, Ant. 18.136). Earliest witnesses (ℵ B C* L Δ) read participial ἐὰν αὐτὴ ἀπολύσασα ... γαμήσῃ ἄλλον, whereas Byzantine 𝔐 (A C³ D W Θ) recasts with explicit subject γυνὴ and passive verb (ἐὰν γυνὴ ἀπολύσῃ ... καὶ γαμηθῇ ἄλλῳ)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MRK-10-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were bringing to him little-children so that he might touch them; but the disciples rebuked them.",
+      "literary": "People were bringing little children to him so that he might touch them, but the disciples rebuked them.",
+      "dynamic": "Some people began bringing little children to Jesus so that he would lay his hands on them, but the disciples scolded them for it.",
+      "exegetical_note": "Imperfect προσέφερον (‘were repeatedly bringing’) depicts parents seeking a rabbi’s blessing touch (ἅψηται), met by the disciples’ sharp rebuke (aorist ἐπετίμησαν αὐτοῖς in earliest witnesses ℵ B C L Δ). Byzantine 𝔐 (A D W Θ) reads imperfect ἐπετίμων and specifies the object as τοῖς προσφέρουσιν (‘those who were bringing them’) to clarify that the disciples scolded the parents rather than the children."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MRK-10-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus, having seen [this], became indignant and said to them, ‘Let the little-children come to me, and do not be stopping them; for of such [ones] is the kingdom [reign] of God.",
+      "literary": "When Jesus saw this, he was indignant and said to them, ‘Allow the little children to come to me, and stop hindering them; for the kingdom of God belongs to such as these.",
+      "dynamic": "When Jesus saw what they were doing, he became deeply indignant and told them, ‘Let the little children come to me, and stop trying to keep them away! God’s kingdom belongs to people just like these.",
+      "exegetical_note": "Mark alone records Jesus’s visceral indignation (ἠγανάκτησεν, ‘became angry / deeply displeased’, omitted in Matthew and Luke!). Present prohibition μὴ κωλύετε (‘stop hindering’) defends the powerless, while predicate genitive τῶν γὰρ τοιούτων (‘for to such as these belongs’) grounds kingdom membership not in moral achievement or social prestige but in helpless dependence. Byzantine 𝔐 omits καί before μὴ κωλύετε."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MRK-10-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Amen, I say to you, whoever does not receive the kingdom [reign] of God like a little-child will by-no-means enter into it.’",
+      "literary": "Truly I say to you, whoever does not receive the kingdom of God like a little child will by no means enter it.’",
+      "dynamic": "I tell you the truth: anyone who does not receive God’s kingdom with the helpless trust of a little child will never enter it at all.’",
+      "exegetical_note": "Solemn Ἀμήν pronouncement with emphatic double negation οὐ μὴ εἰσέλθῃ (‘will by no means enter’): receiving God’s reign ὡς παιδίον (‘like a little child’) points primarily to an infant’s utter lack of status, claim, or self-sufficiency—receiving the kingdom purely as unmerited gift. Byzantine 𝔐 reads ἐὰν for ἂν."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MRK-10-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having embraced them in [his] arms, he was fervently-blessing [them], laying [his] hands upon them.",
+      "literary": "And taking them in his arms, he warmly blessed them, laying his hands upon them.",
+      "dynamic": "Then he gathered the children in his arms, placed his hands on them, and blessed them warmly.",
+      "exegetical_note": "Mark again uses rare tender verb ἐναγκαλισάμενος (‘having folded in his arms’, cf. 9:36) paired in earliest witnesses (ℵ B C L Δ) with NT hapax compound imperfect κατευλόγει (‘kept fervently blessing’—far stronger than simple εὐλόγει αὐτά in Byzantine 𝔐 A D W Θ, which also reverses clause order)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And as he was going-out onto [the] road [way], one having run-up and having knelt-before him was questioning him, ‘Good Teacher, what shall I do so that eternal life I may inherit?’",
+      "literary": "As Jesus set out on the road, a man ran up, knelt before him, and asked him, ‘Good Teacher, what must I do to inherit eternal life?’",
+      "dynamic": "As Jesus started out on the road again, a man came running up, dropped to his knees before him, and asked, ‘Good Teacher, what must I do to inherit eternal life?’",
+      "exegetical_note": "The dramatic contrast with vv. 13–16 is immediate: whereas children receive the kingdom empty-handed, this eager wealthy petitioner runs up (προσδραμὼν), kneels (γονυπετήσας), and asks τί ποιήσω (‘what deed shall I perform to inherit eternal life?’, deliberative aorist subjunctive)—still operating within a paradigm of human attainment. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus said to him, ‘Why do you call me good? No one [is] good except one—God.",
+      "literary": "Jesus said to him, ‘Why do you call me good? No one is good except God alone.",
+      "dynamic": "Jesus replied, ‘Why do you call me good? No one is truly good except God alone.",
+      "exegetical_note": "Jesus neither confesses moral defect nor rejects his divine identity; rather, he pierces the man’s glib flattery (‘Good Teacher’—a salutation virtually never used of rabbis in Judaism, since goodness belonged uniquely to YHWH, Ps 106:1; 118:1) and forces him to reckon with the sole standard of divine goodness (εἰ μὴ εἷς ὁ Θεός, echoing the Shema’s confession of the One God). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The commandments you know: “Do not murder; do not commit-adultery; do not steal; do not bear-false-witness;” do not defraud; “Honor your father and mother.”’",
+      "literary": "You know the commandments: “Do not murder, do not commit adultery, do not steal, do not bear false witness, do not defraud, honor your father and mother.”’",
+      "dynamic": "You know the commandments: “Do not murder, do not commit adultery, do not steal, do not testify falsely, do not cheat anyone, honor your father and mother.”’",
+      "exegetical_note": "Jesus recites the second tablet of the Decalogue (Exod 20:12–16 / Deut 5:16–20), pointedly inserting μὴ ἀποστερήσῃς (‘do not defraud / withhold what is owed’, echoing Deut 24:14 LXX and Mal 3:5—directly probing how a wealthy landowner acquires and guards wealth!). Earliest witnesses (ℵ B C Δ Ψ) follow Hebrew MT order (‘do not murder, do not commit adultery’), whereas Byzantine 𝔐 (A L W Θ) follows LXX Deut 5:17–18 / Luke 18:20 order (‘do not commit adultery, do not murder’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to him, ‘Teacher, all these [things] I have kept from my youth.’",
+      "literary": "And he said to him, ‘Teacher, all these I have kept since my youth.’",
+      "dynamic": "‘Teacher,’ the man answered, ‘I have obeyed every single one of these ever since I was young.’",
+      "exegetical_note": "Middle aorist ἐφυλαξάμην (‘I have carefully observed for myself’) expresses sincere, earnest Torah fidelity rather than crude arrogance—yet notice he silently drops the word ‘Good’ from his address! Earliest witnesses (ℵ B C Δ Ψ) read concise Ὁ δὲ ἔφη, whereas Byzantine 𝔐 (A D L W Θ) expands to Ὁ δὲ ἀποκριθεὶς εἶπεν."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus, having looked-intently at him, loved him and said to him, ‘One [thing] lacks you: go, as-many-[things]-as you have sell, and give to [the] poor, and you will have treasure in heaven; and come, be following me.’",
+      "literary": "Jesus looked intently at him, loved him, and said to him, ‘One thing you still lack: go, sell everything you own and give to the poor, and you will have treasure in heaven; then come, follow me.’",
+      "dynamic": "Jesus looked deeply at him and loved him. ‘There is still one thing you lack,’ he told him. ‘Go, sell everything you own and give the money to the poor, and you will have treasure in heaven. Then come and follow me.’",
+      "exegetical_note": "Mark alone records that Jesus gazed intently (ἐμβλέψας) at the man and loved him (ἠγάπησεν αὐτόν)—the only explicit statement in the Synoptics of Jesus loving an individual—right before issuing the surgical demand exposing the rival god of his heart (first commandment!). Earliest witnesses (ℵ B C D Δ Ψ) end cleanly at ἀκολούθει μοι (‘follow me’, with accusative σε in Ἕν σε ὑστερεῖ), whereas Byzantine 𝔐 (A Θ) reads dative σοι and appends ἄρας τὸν σταυρόν (‘taking up the cross’) by scribal assimilation to 8:34."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he, having become-gloomy at the word, went-away grieving, for he was having many possessions.",
+      "literary": "At that saying his face fell, and he went away grieving, for he possessed great wealth.",
+      "dynamic": "At those words the man’s face fell, and he walked away deeply saddened, because he owned vast wealth.",
+      "exegetical_note": "Rare vivid verb στυγνάσας (‘having darkened like a storm-clouded sky’, cf. Matt 16:3 of ominous sky; Abbott-Smith G4768) captures the sudden gloom across his face, paired with periphrastic imperfect ἦν γὰρ ἔχων κτήματα πολλά (‘for he was holding many estates/possessions’—highlighting how his possessions actually possessed him). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having looked-around, Jesus says to his disciples, ‘How with-difficulty will those having wealth enter into the kingdom [reign] of God!’",
+      "literary": "Looking around, Jesus said to his disciples, ‘How hard it will be for those who have wealth to enter the kingdom of God!’",
+      "dynamic": "Jesus looked around at his disciples and told them, ‘How hard it is for wealthy people to enter God’s kingdom!’",
+      "exegetical_note": "Mark’s signature gaze περιβλεψάμενος (‘looking around the circle’) and historical present λέγει (‘says’, past tense in OLV/ODV) introduce an exclamation (Πῶς δυσκόλως ‘How very hard!’) that jolts prevailing assumptions equating material abundance with visible divine blessing (cf. Deut 28:1–14; Job 1:1–3). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the disciples were being-amazed at his words. But Jesus again, having answered, says to them, ‘Children, how difficult it is to enter into the kingdom [reign] of God!",
+      "literary": "The disciples were astounded at his words. Yet Jesus answered them again and said, ‘Children, how hard it is to enter the kingdom of God!",
+      "dynamic": "The disciples were stunned by what he said. So Jesus spoke to them again: ‘My children, how difficult it truly is to enter God’s kingdom!",
+      "exegetical_note": "Significant text-critical crux: earliest Alexandrian witnesses (ℵ B Δ Ψ copˢᵃ,ᵇᵒ) preserve Jesus’s stark, unqualified exclamation πῶς δύσκολόν ἐστιν εἰς τὴν Βασιλείαν τοῦ Θεοῦ εἰσελθεῖν (‘how hard it is to enter the kingdom of God’—broadening human inability to everyone, which explains the disciples’ shocked question in v. 26!), whereas later witnesses and Byzantine 𝔐 (A C D L W Θ) soften the saying by inserting τοὺς πεποιθότας ἐπὶ χρήμασιν (‘for those who trust in riches’). Notice affectionate address Τέκνα (‘Children’) and historical present λέγει (past tense in OLV/ODV)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Easier it is [for] a camel through [the] eye of a needle to pass-through, than [for] a rich [person] into the kingdom [reign] of God to enter.’",
+      "literary": "It is easier for a camel to go through a needle’s eye than for a wealthy person to enter the kingdom of God.’",
+      "dynamic": "It is easier for a camel to squeeze through the eye of a sewing needle than for a rich person to enter God’s kingdom.’",
+      "exegetical_note": "Bold Semitic hyperbole pairing the largest familiar beast of burden in Palestine (κάμηλος) with the tiniest opening (τρυμαλιᾶς ῥαφίδος, a literal sewing needle—not a mythical medieval ‘Needle’s Eye’ city gate, which has zero 1st-century evidence) to express utter human impossibility (v. 27!). SR-GNT (ℵ B C D) reads anarthrous τρυμαλιᾶς ῥαφίδος and compound διελθεῖν (‘pass through’), whereas Byzantine 𝔐 (A L W Θ) adds articles τῆς ... τῆς and repeats εἰσελθεῖν."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were being extraordinarily astonished, saying to him, ‘And who is able to be saved?’",
+      "literary": "They were even more astounded and said to him, ‘Then who can possibly be saved?’",
+      "dynamic": "This left them completely bewildered, and they asked him, ‘Then who in the world can be saved?’",
+      "exegetical_note": "Intensive imperfect περισσῶς ἐξεπλήσσοντο (‘were overwhelmed beyond measure’) shows the disciples grasping Jesus’s point: if even a devout, Torah-keeping wealthy man cannot earn entry, nobody can! Earliest witnesses (ℵ B C Δ) read πρὸς αὐτόν (‘saying to him’), whereas Byzantine 𝔐 (A D L W Θ) reads πρὸς ἑαυτούς (‘saying among themselves’). Note locked σῴζω (‘be saved’), here directly parallel to ‘inheriting eternal life’ (v. 17) and ‘entering the kingdom of God’ (vv. 23–25)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Having looked-intently at them, Jesus says, ‘With humans [it is] impossible, but not with God; for all [things are] possible with God.’",
+      "literary": "Jesus looked intently at them and said, ‘For mortals it is impossible, yet not for God; for all things are possible with God.’",
+      "dynamic": "Jesus looked straight at them and replied, ‘By human effort it is impossible, but not with God—with God, all things are possible.’",
+      "exegetical_note": "Echoing the piercing look of v. 21 (Ἐμβλέψας) and using historical present λέγει (past tense in OLV/ODV), Jesus delivers the theological climax of the episode: salvation is entirely God’s sovereign miracle (echoing Gen 18:14; Job 42:2; Zech 8:6). Byzantine 𝔐 inserts δὲ after Ἐμβλέψας and explicit copula ἐστιν after δυνατά."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Peter began to say to him, ‘Behold, we ourselves left all [things] and have followed you.’",
+      "literary": "Peter began to say to him, ‘Look, we have left everything and followed you.’",
+      "dynamic": "Then Peter spoke up: ‘Look, we have given up everything to follow you!’",
+      "exegetical_note": "Notice the aspectual pairing in earliest witnesses (ℵ B C L Δ): aorist ἀφήκαμεν (‘we left [at a decisive point]’) paired with present-state perfect ἠκολουθήκαμέν (‘and have continued following you ever since’—whereas Byzantine 𝔐 A D W Θ levels to aorist ἠκολουθήσαμέν and shifts ὁ Πέτρος before λέγειν). Peter’s emphatic pronoun ἡμεῖς (‘we ourselves’) contrasts the Twelve with the rich man who walked away."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jesus said, ‘Amen, I say to you, there is no one who left house or brothers or sisters or mother or father or children or fields on-account-of me and the good-news [gospel],",
+      "literary": "Jesus said, ‘Truly I tell you, there is no one who has left house or brothers or sisters or mother or father or children or fields for my sake and for the gospel,",
+      "dynamic": "Jesus answered, ‘I tell you the truth: no one who has given up home, brothers, sisters, mother, father, children, or lands for my sake and for the good news",
+      "exegetical_note": "Notice Jesus’s astonishing pairing of his own person with the gospel (ἕνεκεν ἐμοῦ καὶ τοῦ εὐαγγελίου, cf. 8:35). Earliest witnesses (ℵ B D Δ) read concise Ἔφη ὁ Ἰησοῦς, place μητέρα before πατέρα, and omit ‘or wife’ (consistent with Jesus’s teaching against leaving a spouse in 10:2–12!), whereas Byzantine 𝔐 (A C L W Θ) expands to Ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν, orders πατέρα before μητέρα, inserts ἢ γυναῖκα (‘or wife’, harmonized to Luke 18:29), and repeats ἕνεκεν before τοῦ εὐαγγελίου."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "who will not receive a hundredfold now in this time—houses and brothers and sisters and mothers and children and fields, with persecutions—and in the age that is coming, eternal life.",
+      "literary": "who will not receive a hundredfold now in this present age—houses, brothers, sisters, mothers, children, and fields, along with persecutions—and in the age to come, eternal life.",
+      "dynamic": "will fail to receive a hundred times as much right now in this present age—homes, brothers, sisters, mothers, children, and lands, accompanied by persecutions—and in the age to come, eternal life.",
+      "exegetical_note": "Two remarkable details shine in this verse: (1) ‘fathers’ conspicuously disappears from the hundredfold community reward (unlike mothers, brothers, sisters, and children), reflecting the single heavenly Father of the new covenant family (cf. Matt 23:9); and (2) Mark candidly embeds μετὰ διωγμῶν (‘together with persecutions’) inside the present-age blessing, barring any triumphalist prosperity reading. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MRK-10-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But many [who are] first will be last, and the last first.’",
+      "literary": "Yet many who are first will be last, and those who are last will be first.’",
+      "dynamic": "Yet many who are first now will be last, and many who are last will be first.’",
+      "exegetical_note": "Crisp chiastic reversal (πρῶτοι ἔσχατοι ... ἔσχατοι πρῶτοι) echoing 9:35 and summing up the whole unit of vv. 13–31: God’s kingdom overturns worldly rankings of age, wealth, and precedence. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now they were on the road [way] going-up into Jerusalem, and Jesus was going-ahead-of them, and they were being-amazed, while those following were fearing. And having taken-along again the Twelve, he began to tell them the [things] about to happen to him:",
+      "literary": "They were on the road going up to Jerusalem, with Jesus striding ahead of them; they were astounded, and those who followed were filled with fear. Taking the Twelve aside again, he began to tell them what was about to happen to him:",
+      "dynamic": "Now they were climbing the road up to Jerusalem, and Jesus was walking out in front of them. The disciples were awestruck, and those following behind were filled with dread. Once more Jesus took the Twelve aside and began telling them what was about to happen to him:",
+      "exegetical_note": "One of the most hauntingly vivid snapshots in Mark: periphrastic imperfects (Ἦσαν ... ἀναβαίνοντες ‘were climbing up’, ἦν προάγων ‘was striding ahead alone’) with ἐθαμβοῦντο (‘were amazed / awestruck’) and ἐφοβοῦντο (‘were gripped with fear’) convey Jesus’s resolute march toward his death. Earliest witnesses (ℵ B C* L Δ) distinguish οἱ δὲ ἀκολουθοῦντες (‘while those following’), whereas Byzantine 𝔐 (A C³ D W Θ) reads καὶ ἀκολουθοῦντες (‘and as they followed’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Behold, we are going-up into Jerusalem, and the Son of Man will be handed-over to the chief-priests and to the scribes, and they will condemn him to death and will hand him over to the Gentiles;",
+      "literary": "‘Behold, we are going up to Jerusalem, and the Son of Man will be handed over to the chief priests and the scribes; they will condemn him to death and hand him over to the Gentiles.",
+      "dynamic": "‘Look, we are going up to Jerusalem, and the Son of Man will be handed over to the leading priests and teachers of the Law. They will sentence him to death and turn him over to the Gentiles.",
+      "exegetical_note": "Third and most detailed Passion prediction (surpassing 8:31 and 9:31): recitative Ὅτι opens direct speech (untranslated in OLV/ODV), tracing the exact judicial sequence from Jerusalem Sanhedrin condemnation (τοῖς ἀρχιερεῦσιν καὶ τοῖς γραμματεῦσιν; Byzantine 𝔐 omits the second article τοῖς) to Roman Gentile custody (τοῖς ἔθνεσιν)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they will mock him and will spit-on him and will flog him and will kill [him], and after three days he will rise.’",
+      "literary": "They will mock him, spit on him, flog him, and kill him; and after three days he will rise again.’",
+      "dynamic": "They will ridicule him, spit on him, whip him brutally, and kill him—and three days later he will rise to life again.’",
+      "exegetical_note": "Five relentless future verbs directly mirror Isa 50:6’s Suffering Servant (spitting and scourging) and foreshadow Mark 15:15–20 verbatim. Earliest witnesses (ℵ B C D L Δ) preserve the order ἐμπτύσουσιν ... μαστιγώσουσιν (‘spit ... flog’), omit second αὐτόν after ἀποκτενοῦσιν, and retain Mark’s μετὰ τρεῖς ἡμέρας (‘after three days’), whereas Byzantine 𝔐 (A W Θ) reverses ‘flog ... spit’, adds αὐτόν, and harmonizes to τῇ τρίτῃ ἡμέρᾳ (‘on the third day’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And James and John, the two sons of Zebedee, approach him, saying to him, ‘Teacher, we wish that whatever we may ask you, you will do for us.’",
+      "literary": "Then James and John, the two sons of Zebedee, came up to him and said, ‘Teacher, we want you to do for us whatever we ask of you.’",
+      "dynamic": "Then James and John, the two sons of Zebedee, approached him and said, ‘Teacher, we want you to promise to do whatever we ask of you.’",
+      "exegetical_note": "Historical present προσπορεύονται (‘approach’, NT hapax legomenon, rendered past tense in OLV/ODV) creates jarring dramatic irony right after the grim Passion prediction of vv. 33–34: just as the Twelve argued over greatness right after 9:31, James and John now request a blank check for throne honors! SR-GNT preserves οἱ δύο υἱοὶ (B C), αὐτῷ, and σε (ℵ B C D L Δ), which Byzantine 𝔐 (A W Θ) omits."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘What do you wish [that] I should do for you?’",
+      "literary": "He said to them, ‘What do you want me to do for you?’",
+      "dynamic": "‘What is it you want me to do for you?’ Jesus asked them.",
+      "exegetical_note": "Notice the striking parallel between this exact question to the ambitious brothers and the virtually identical question Jesus will soon ask blind beggar Bartimaeus in 10:51 (‘What do you want me to do for you?’)—contrasting blind ambition for glory with humble longing for sight! SR-GNT (ℵ B C L Δ) reads Koine paratactic subjunctive με ποιήσω (‘that I should do’), whereas Byzantine 𝔐 (A D W Θ) reads classical infinitive ποιῆσαί με."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they said to him, ‘Grant to us that one at your right and one at [your] left we may sit in your glory.’",
+      "literary": "They said to him, ‘Grant us to sit, one at your right hand and one at your left, in your glory.’",
+      "dynamic": "They answered, ‘When you sit on your glorious throne, let one of us sit at your right side and the other at your left.’",
+      "exegetical_note": "The seats at a monarch’s right and left (ἐκ δεξιῶν ... ἐξ εὐωνύμων) represented the supreme offices of state; Mark’s chilling irony is that the two places on Jesus’s right and left at his enthronement turn out to be the crosses of two bandits on Golgotha (15:27, using the exact same Greek words ἐκ δεξιῶν καὶ ... ἐξ εὐωνύμων!). Byzantine 𝔐 reads second-aorist εἶπον and repeats possessive σου after both positions."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Jesus said to them, ‘You do not know what you are asking-for-yourselves. Are you able to drink the cup which I myself am drinking, or the baptism [with] which I myself am being baptized to be baptized?’",
+      "literary": "But Jesus said to them, ‘You do not know what you are asking. Can you drink the cup that I drink, or be baptized with the baptism with which I am baptized?’",
+      "dynamic": "‘You have no idea what you are asking for,’ Jesus replied. ‘Can you drink the bitter cup of suffering that I am about to drink, or be plunged into the baptism of suffering I must undergo?’",
+      "exegetical_note": "Two potent biblical metaphors of suffering and divine judgment: ‘the cup’ (τὸ ποτήριον, Ps 75:8; Isa 51:17, 22; Jer 25:15—reappearing in Gethsemane at 14:36) and ‘the baptism’ (τὸ βάπτισμα, being overwhelmed by deep waters of affliction, Ps 42:7; 69:1–2; Isa 43:2). Notice emphatic ἐγώ twice and present tenses πίνω / βαπτίζομαι indicating that Jesus’s Passion is already underway. Earliest witnesses (ℵ B C* D L Δ) read disjunctive ἢ (‘or’), whereas Byzantine 𝔐 (A C³ W Θ) reads conjunctive καὶ (‘and’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they said to him, ‘We are able.’ And Jesus said to them, ‘The cup which I myself am drinking you will drink, and the baptism [with] which I myself am being baptized you will be baptized;",
+      "literary": "They said to him, ‘We can.’ And Jesus said to them, ‘The cup that I drink you shall indeed drink, and with the baptism with which I am baptized you shall be baptized;",
+      "dynamic": "‘We can,’ they answered. Jesus told them, ‘You will indeed drink the cup I drink and undergo the baptism I am baptized with,",
+      "exegetical_note": "Naive confidence (‘We can!’) receives a sober prophetic confirmation: James became the first apostolic martyr under Herod Agrippa I (Acts 12:2), and John shared exile and tribulation for the word (Rev 1:9). SR-GNT reads εἶπαν and omits μὲν after Τὸ (ℵ B C* D L Δ), whereas Byzantine 𝔐 (A C³ W Θ) reads εἶπον and inserts correlative μὲν (‘On the one hand...’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but to sit at my right or at [my] left is not mine to give, but [it is] for those for whom it has been prepared.’",
+      "literary": "yet to sit at my right hand or at my left is not mine to grant, but it belongs to those for whom it has been prepared.’",
+      "dynamic": "but it is not my place to assign who sits at my right or my left; those seats belong to the ones for whom they have already been prepared.’",
+      "exegetical_note": "Divine passive perfect ἡτοίμασται (‘has been prepared [by the Father]’, explicitly spelled out in Matt 20:23 ὑπὸ τοῦ πατρός μου) affirms the Son’s complete submission to the Father’s sovereign appointment. Earliest witnesses (ℵ B D L Δ) read ἢ (‘or’), whereas Byzantine 𝔐 (A C W Θ) reads καὶ (‘and’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having heard [this], the ten began to be-indignant concerning James and John.",
+      "literary": "When the other ten heard about this, they began to grow indignant with James and John.",
+      "dynamic": "When the other ten disciples heard what had happened, they became furious with James and John.",
+      "exegetical_note": "Ironically, the ten display the same verb ἀγανακτεῖν (‘be indignant’) used of Jesus in 10:14—not out of selfless virtue, however, but out of wounded rivalry over the very same honors James and John tried to claim first! SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having called them to [himself], Jesus says to them, ‘You know that those seeming [recognized] to rule the Gentiles lord-it-over them, and their great [ones] exercise-authority-over them.",
+      "literary": "So Jesus called them together and said to them, ‘You know that those who are recognized as rulers of the Gentiles lord it over them, and their high officials wield authority over them.",
+      "dynamic": "So Jesus called them all together and told them, ‘You know how the recognized rulers of the Gentile nations domineer over their subjects, and how their high officials throw their weight around over them.",
+      "exegetical_note": "Historical present λέγει (‘says’, past tense in OLV/ODV) introduces a biting critique of imperial domination: οἱ δοκοῦντες ἄρχειν carries a subtle ironic edge (‘those recognized/supposed to rule’, as if earthly thrones are transient shadows compared to God’s reign), while two intensified κατα- compounds—κατακυριεύουσιν (‘lord it down over’) and κατεξουσιάζουσιν (‘wield dominating authority over’)—depict heavy-handed Greco-Roman power. Byzantine 𝔐 opens with Ὁ δὲ Ἰησοῦς προσκαλεσάμενος αὐτοὺς instead of SR-GNT Καὶ προσκαλεσάμενος αὐτοὺς ὁ Ἰησοῦς."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet not thus is it among you; but whoever wishes to become great among you will be your servant,",
+      "literary": "Yet it is not so among you; rather, whoever wants to become great among you must become your servant,",
+      "dynamic": "Among you, it must not work that way at all! Instead, anyone who wants to become great among you must become your servant,",
+      "exegetical_note": "Earliest witnesses (ℵ B C* D L Δ) read crisp present indicative ἐστιν (‘it is not so among you’—defining the already-present counter-culture of Jesus’s community), whereas Byzantine 𝔐 (A C³ W Θ) reads future ἔσται (‘it shall not be so’, assimilated to Matt 20:26), reads ἐὰν for ἂν, and places γενέσθαι before μέγας."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and whoever wishes among you to be first will be slave of all.",
+      "literary": "and whoever wishes to be first among you must become the slave of all.",
+      "dynamic": "and anyone who wants to be first among you must become the slave of everyone.",
+      "exegetical_note": "Escalating from διάκονος (‘attendant / servant’, v. 43) to locked term δοῦλος (‘slave’, v. 44), Jesus strips away every shred of status-seeking in the community. SR-GNT (ℵ B C* L Δ) reads ἐν ὑμῖν εἶναι πρῶτος, whereas Byzantine 𝔐 (A C³ D W Θ) reads ὑμῶν γενέσθαι πρῶτος (and ἐὰν for ἂν)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MRK-10-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For even the Son of Man did not come to be served, but to serve, and to give his soul [life] [as] a ransom in-place-of many.’",
+      "literary": "For the Son of Man himself did not come to be served, but rather to serve—and to give his life as a ransom in place of many.’",
+      "dynamic": "For even the Son of Man did not come expecting to be served; he came to serve others and to give his own life as a ransom to set many free.’",
+      "exegetical_note": "The theological summit of Mark’s Gospel: uniting Dan 7:13–14’s heavenly ‘Son of Man’ with Isa 53:10–12’s Suffering Servant who pours out his life (ψυχή = Heb. נֶפֶשׁ nepeš) on behalf of ‘the many’ (πολλῶν = Heb. רַבִּים rabbîm). Noun λύτρον (‘ransom / liberation price paid to redeem a captive or slave’, Abbott-Smith G3083; LSJ) paired with substitutionary preposition ἀντί (‘in place of / in exchange for’) articulates the explicit saving purpose of Jesus’s impending death. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they come into Jericho. And as he was going-out from Jericho, and his disciples and a sizable crowd, the son of Timaeus, Bartimaeus, a blind beggar, was sitting beside the road [way].",
+      "literary": "Then they came to Jericho. And as Jesus was leaving Jericho with his disciples and a sizable crowd, Bartimaeus—the son of Timaeus, a blind beggar—was sitting beside the road.",
+      "dynamic": "Then they arrived in Jericho. As Jesus was leaving the city accompanied by his disciples and a large crowd, a blind beggar named Bartimaeus (meaning son of Timaeus) was sitting alongside the road.",
+      "exegetical_note": "Historical present ἔρχονται (‘they come’, past tense in OLV/ODV) brings the journey to the last oasis stop before the steep eighteen-mile ascent to Jerusalem. Mark uniquely names this healed blind man—translating his Aramaic patronymic Βαρτιμαῖος (בַּר טִימַאי ‘son of Timaeus’) for Gentile readers, suggesting Bartimaeus became a known disciple in the early church! Earliest witnesses (ℵ B L Δ Ψ) read appositional τυφλὸς προσαίτης (‘a blind beggar’), whereas Byzantine 𝔐 (A C D W Θ) omits ὁ before υἱὸς and reads ὁ τυφλὸς ... προσαιτῶν (‘the blind man ... begging’)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having heard that it is Jesus the Nazarene, he began to cry-out and to say, ‘Son of David, Jesus, have-mercy-on me!’",
+      "literary": "When he heard that it was Jesus of Nazareth, he began to cry out and say, ‘Son of David, Jesus, have mercy on me!’",
+      "dynamic": "When he heard that it was Jesus of Nazareth passing by, he began shouting out, ‘Jesus, Son of David, have mercy on me!’",
+      "exegetical_note": "For the very first time in Mark’s Gospel, someone publicly addresses Jesus with the royal messianic title ‘Son of David’ (Υἱὲ Δαυίδ, vocative in SR-GNT ℵ B C D L Δ vs. articular nominative-for-vocative Ὁ υἱὸς Δαυίδ in Byzantine 𝔐 A W Θ)—right on the threshold of the royal entry into Jerusalem (11:1–10)! Retained indirect-discourse present ἐστιν (‘is’) in OAV shifts naturally to past ‘was’ in OLV/ODV."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And many were rebuking him so that he might keep-silent; but he by-much more was crying-out, ‘Son of David, have-mercy-on me!’",
+      "literary": "Many people sternly told him to keep quiet, yet he cried out all the louder, ‘Son of David, have mercy on me!’",
+      "dynamic": "Many in the crowd scolded him and told him to be quiet, but he only shouted all the louder, ‘Son of David, have mercy on me!’",
+      "exegetical_note": "Imperfects ἐπετίμων (‘kept rebuking / trying to silence’, the same verb the disciples used against the children in 10:13!) and ἔκραζεν (‘kept shouting all the louder’) dramatize persistent faith refusing to be silenced by social barriers. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having stood-still, Jesus said, ‘Call him.’ And they call the blind [man], saying to him, ‘Take-courage, rise, he is calling you.’",
+      "literary": "Jesus stopped and said, ‘Call him.’ So they called the blind man, telling him, ‘Take heart! Get up; he is calling you.’",
+      "dynamic": "Jesus stopped in his tracks and said, ‘Call him over.’ So they called out to the blind man, ‘Take heart! On your feet—he is calling for you!’",
+      "exegetical_note": "Jesus halts the entire pilgrimage procession (στάς) for a single marginalized beggar. Notice earliest witnesses (ℵ B C L Δ Ψ) preserve direct command εἶπεν, “Φωνήσατε αὐτόν” (‘said, “Call him”’) and active imperative ἔγειρε, whereas Byzantine 𝔐 (A D W Θ) reads indirect εἶπεν αὐτὸν φωνηθῆναι (‘commanded him to be called’) and middle imperative ἔγειραι. Historical present φωνοῦσι (‘call’) becomes past tense in OLV/ODV."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he, having cast-off his cloak, having sprung-up, came to Jesus.",
+      "literary": "Throwing off his cloak, he sprang to his feet and came to Jesus.",
+      "dynamic": "Tossing aside his cloak, Bartimaeus leaped up and made his way to Jesus.",
+      "exegetical_note": "Two crisp eyewitness aorist participles—ἀποβαλὼν τὸ ἱμάτιον αὐτοῦ (‘casting off his outer cloak’, perhaps spread on the ground to catch coins, and his only protection at night) and vivid NT hapax legomenon ἀναπηδήσας (‘having leapt/sprung up’, ℵ B D L Δ Ψ; flattened to ordinary ἀναστὰς ‘having stood up’ in Byzantine 𝔐 A C W Θ)—portray eager, unencumbered abandon in coming to Jesus."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having answered him, Jesus said, ‘What for you do you wish [that] I should do?’ And the blind [man] said to him, ‘Rabbouni, that I may see-again.’",
+      "literary": "Jesus answered him, ‘What do you want me to do for you?’ The blind man said to him, ‘Rabbouni, let me regain my sight.’",
+      "dynamic": "Jesus asked him, ‘What do you want me to do for you?’ ‘Rabbouni,’ the blind man answered, ‘I want to see again!’",
+      "exegetical_note": "Echoing Jesus’s exact question to James and John (10:36), Bartimaeus responds with heightened Aramaic reverence Ῥαββουνί (‘my honored Master / my Lord’, occurring in the NT only here and on Mary Magdalene’s lips at John 20:16) and elliptically urgent ἵνα ἀναβλέψω (‘that I may look up / recover sight’). SR-GNT (ℵ B C L Δ) reads aorist εἶπεν and fronts σοι, whereas Byzantine 𝔐 (A D W Θ) reads historical present λέγει and places σοί at the end."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "MRK-10-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus said to him, ‘Go, your faith has saved you.’ And immediately he saw-again, and was following him on the road [way].",
+      "literary": "Jesus said to him, ‘Go; your faith has made you well.’ At once he regained his sight and followed Jesus along the road.",
+      "dynamic": "‘Go,’ Jesus told him, ‘your faith has healed and saved you.’ Instantly his sight was restored, and he began following Jesus down the road.",
+      "exegetical_note": "Perfect σέσωκέν (‘has saved / made whole’, locked verb σῴζω spanning physical sight and spiritual rescue) closes Mark’s central discipleship journey (8:22–10:52) in a grand inclusio: opened by the two-stage healing of the blind man at Bethsaida (8:22–26) and sealed here as healed Bartimaeus—unlike the rich man (10:22)—immediately ‘kept following him on the way’ (imperfect ἠκολούθει αὐτῷ ἐν τῇ ὁδῷ) straight toward Jerusalem and the cross! Byzantine 𝔐 reads εὐθέως (SR-GNT εὐθύς) and replaces αὐτῷ with explicit τῷ Ἰησοῦ."
+    }
+  ]
+}

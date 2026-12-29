@@ -1,0 +1,314 @@
+{
+  "book_code": "ACT",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "ACT-14-P1",
+      "title": "Bold Proclamation and Division in Iconium",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "ACT-14-P2",
+      "title": "Healing a Lame Man and Refusing Pagan Worship at Lystra",
+      "start_verse": 8,
+      "end_verse": 18
+    },
+    {
+      "id": "ACT-14-P3",
+      "title": "The Stoning of Paul at Lystra and Departure to Derbe",
+      "start_verse": 19,
+      "end_verse": 20
+    },
+    {
+      "id": "ACT-14-P4",
+      "title": "Strengthening the Churches, Appointing Elders, and Returning to Antioch",
+      "start_verse": 21,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be in Iconium, in the same [way], [for] them to enter into the synagogue of the Jews and to speak thus so-that [a] great multitude of both Jews and Greeks believed.",
+      "literary": "At Iconium, in the same way, they entered the synagogue of the Jews and spoke so effectively that a great number of both Jews and Greeks believed.",
+      "dynamic": "In Iconium, Paul and Barnabas followed the same pattern: they went into the Jewish synagogue and spoke with such power that a huge crowd of both Jews and Greeks put their trust in Jesus.",
+      "exegetical_note": "Idiom κατὰ τὸ αὐτό (‘in the same way / together’) links Iconium seamlessly to their synagogue strategy in Pisidian Antioch (13:14). Result clause οὕτως ὥστε πιστεῦσαι (‘in such a way that ... believed’) highlights the compelling persuasive force of their proclamation among both Jews and Greek synagogue adherents."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the Jews who had-disbelieved stirred-up and embittered the souls of the nations [Gentiles] against the brothers.",
+      "literary": "But the unbelieving Jews stirred up the Gentiles and poisoned their minds against the brothers and sisters.",
+      "dynamic": "Yet the Jews who refused to believe stirred up the Gentiles and poisoned their minds against the brothers and sisters.",
+      "exegetical_note": "Verb ἀπειθέω spans refusal to believe and active disobedience; ἐκάκωσαν τὰς ψυχάς (lit. ‘injured / embittered the souls’) depicts deliberate agitation of local Gentiles (ἔθνη) against the fledgling mixed believing community (congregational ἀδελφοί: ‘brothers’ OAV, ‘brothers and sisters’ OLV/ODV). SR-GNT reads aorist participle ἀπειθήσαντες (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 prints present ἀπειθοῦντες."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For [a] considerable time indeed therefore they stayed-on, speaking-boldly upon the Lord—the [one] bearing-witness to the word of his grace, granting signs and wonders to come-to-be through their hands.",
+      "literary": "So they remained there for a considerable time, speaking boldly in reliance on the Lord, who testified to the word of his grace by granting signs and wonders to be done through their hands.",
+      "dynamic": "Even so, Paul and Barnabas stayed on there for a long time, speaking fearlessly in reliance on the Lord, who confirmed the message of his grace by enabling them to perform miraculous signs and wonders.",
+      "exegetical_note": "Packs five locked Synoptics-Acts keywords into a single sweeping sentence: παρρησιαζόμενοι (‘speaking boldly’), Κύριος (‘Lord’), μαρτυροῦντι (‘testifying / bearing witness’), χάρις (‘grace’), and the Exodus covenant formula σημεῖα καὶ τέρατα (‘signs and wonders’). Notice that the risen Lord himself—not the missionaries—is the active subject authenticating his word of grace."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the multitude of the city was-divided, and some indeed were with the Jews, and others with the apostles.",
+      "literary": "Yet the population of the city was divided: some sided with the Jews, and others with the apostles.",
+      "dynamic": "The city’s population split into two camps—some took the side of the Jewish opponents, while others stood with the apostles.",
+      "exegetical_note": "Aorist passive Ἐσχίσθη (‘was split / torn apart’) illustrates the polarizing impact of the gospel. Crucially, here and in v. 14 Luke explicitly calls BOTH Paul and Barnabas ‘apostles’ (τοῖς ἀποστόλοις), broadening the title beyond the Jerusalem Twelve to include Spirit-commissioned missionary envoys (cf. 13:2–4; 1 Cor 9:5–6)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when [a] hostile-attempt came-to-be of both the nations [Gentiles] and Jews with their rulers, to mistreat and to stone them,",
+      "literary": "When an attempt was made by both Gentiles and Jews, together with their rulers, to assault and stone them,",
+      "dynamic": "Then a joint plot took shape among both Gentiles and Jews, backed by their leaders, to abuse and stone them.",
+      "exegetical_note": "Noun ὁρμή (‘violent rush / hostile impulse’) indicates an imminent mob assault combining Jewish stoning (λιθοβολῆσαι) and civic harassment (ὑβρίσαι, ‘treat with outrageous violence’) with the collusion of local authorities."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "having-become-aware [of it], they fled-for-refuge into the cities of Lycaonia—Lystra and Derbe—and the surrounding-region,",
+      "literary": "they learned of it and fled to the Lycaonian cities of Lystra and Derbe and the surrounding countryside,",
+      "dynamic": "Once they caught wind of the plot, they escaped to the Lycaonian towns of Lystra and Derbe and the nearby countryside,",
+      "exegetical_note": "Lystra (a Roman military colony roughly eighteen miles southwest of Iconium) and Derbe (farther southeast near the Galatian frontier) lay inside the region of Lycaonia; fleeing to avoid needless martyrdom echoes Jesus’s directive in Matt 10:23."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ACT-14-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and there they were proclaiming-good-news.",
+      "literary": "and there they kept proclaiming good news.",
+      "dynamic": "and there they kept announcing the good news.",
+      "exegetical_note": "Compact three-word periphrastic imperfect (εὐαγγελιζόμενοι ἦσαν, locked εὐαγγελίζω) emphasizes unbroken, ongoing proclamation across Lycaonia despite fleeing violence. SR-GNT orders εὐαγγελιζόμενοι ἦσαν (𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 reverses to ἦσαν εὐαγγελιζόμενοι."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And [a] certain man, powerless in his feet in Lystra, was-sitting—lame from [the] womb of his mother—who never walked.",
+      "literary": "In Lystra a certain man was sitting who had no strength in his feet; lame from his mother’s womb, he had never walked.",
+      "dynamic": "In Lystra sat a man whose feet were completely disabled; crippled from birth, he had never taken a step in his life.",
+      "exegetical_note": "Deliberately parallels Peter’s healing of the man lame from birth at the Temple gate in Acts 3:2–8, weaving Luke’s structural symmetry between Peter and Paul. Three details compound the severity: powerless feet (ἀδύνατος τοῖς ποσίν), congenital lameness (χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ), and never having walked (οὐδέποτε περιεπάτησεν). SR-GNT omits ὑπάρχων and uses aorist περιεπάτησεν (𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 adds ὑπάρχων, transposes ἐν Λύστροις earlier, and reads pluperfect περιπεπατήκει."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "This-man was-listening-to Paul speaking; who, having-gazed-intently at him and having-seen that he has faith to be-saved [made-well],",
+      "literary": "He was listening to Paul speaking. Paul, looking intently at him and seeing that he had faith to be made well,",
+      "dynamic": "This man was listening intently as Paul spoke. Paul fixed his gaze on him, and recognizing that he had faith to be healed,",
+      "exegetical_note": "Imperfect ἤκουεν (‘was listening attentively’, SR-GNT 𝔓⁷⁴ ℵ A B C, vs. Byzantine aorist ἤκουσεν; note 𝔓⁴⁵ is lacunose in 14:4–14) shows the man absorbing Paul’s gospel message. Locked πίστις (‘faith’) pairs with locked σῴζω (τοῦ σωθῆναι), which spans physical healing (‘be made well’) and holistic salvation. Notice Lukan ἀτενίσας (‘gazing intently’, cf. 3:4; 13:9). SR-GNT orders ἔχει πίστιν, whereas Byzantine 𝔐 reads πίστιν ἔχει."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "said with [a] loud voice, ‘Stand-up upright upon your feet!’ And he sprang-up and was-walking-about.",
+      "literary": "said in a loud voice, ‘Stand upright on your feet!’ And he sprang up and began walking about.",
+      "dynamic": "called out in a loud voice, ‘Stand straight up on your feet!’ Instantly the man leaped to his feet and began walking around.",
+      "exegetical_note": "Striking verbal-aspect pairing: instant ingressive aorist ἥλατο (‘leaped / sprang up’, recalling Isa 35:6 LXX, ‘then the lame shall leap like a deer’, and Acts 3:8) followed immediately by ongoing imperfect περιεπάτει (‘began walking about’). SR-GNT reads anarthrous μεγάλῃ φωνῇ, nominative adjective ὀρθός (‘upright’), and aorist ἥλατο (𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 prints μεγάλῃ τῇ φωνῇ, adverb ὀρθῶς, and imperfect ἥλλετο. Western Codex D inserts ‘I tell you in the name of the Lord Jesus Christ’ before ‘Stand up’."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the crowds, having-seen what Paul did, lifted-up their voice, saying in-Lycaonian, ‘The gods, having-become-like humans, have-come-down to us!’",
+      "literary": "When the crowds saw what Paul had done, they raised their voices, shouting in the Lycaonian language, ‘The gods have come down to us in human likeness!’",
+      "dynamic": "When the crowds saw what Paul had done, they began shouting in their local Lycaonian dialect, ‘The gods have taken human form and come down to us!’",
+      "exegetical_note": "Their cry in indigenous Lycaonian (Λυκαονιστί, an Anatolian tongue unintelligible to Greek-speaking Paul and Barnabas) explains why the apostles did not realize until v. 13–14 that pagan sacrifice was being prepared for them! Local folklore—immortalized by Ovid (Metamorphoses 8.618–724)—told of Zeus and Hermes visiting nearby Phrygia/Lycaonia disguised as mortals and rewarding the humble couple Baucis and Philemon while destroying the inhospitable neighborhood, making the Lystrans desperate not to miss their chance. SR-GNT reads Οἵ τε and anarthrous Παῦλος (𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 reads Οἱ δέ and ὁ Παῦλος."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were-calling Barnabas Zeus, and Paul Hermes, since he himself was the leader of the word.",
+      "literary": "They kept calling Barnabas Zeus, and Paul Hermes, because Paul was the chief speaker.",
+      "dynamic": "They hailed Barnabas as Zeus and Paul as Hermes, since Paul was the chief speaker.",
+      "exegetical_note": "Imperfect Ἐκάλουν (‘kept calling’) captures the rising fervor. Barnabas—perhaps taller or more commanding in silent dignity—was taken for Zeus, supreme father of the gods, while Paul—eloquent and energetic—was identified as Hermes, the divine herald and patron of speech (ὁ ἡγούμενος τοῦ λόγου, ‘the leader of speaking’). Epigraphic inscriptions from the Lystra region confirm a joint local cult of Zeus and Hermes! SR-GNT omits μέν before Βαρναβᾶν (𝔓⁷⁴ ℵ A B C D), which Byzantine 𝔐 supplies."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the priest of Zeus—the [one] being before the city—having-brought bulls and garlands to the gates, together-with the crowds was-wanting to sacrifice.",
+      "literary": "The priest of Zeus, whose temple stood just outside the city, brought bulls and garlands to the gates and wanted to offer sacrifice along with the crowds.",
+      "dynamic": "The priest of Zeus, whose temple stood just outside the city walls, brought oxen and floral garlands to the gates and prepared to offer sacrifices to them along with the crowd.",
+      "exegetical_note": "Phrase τοῦ Διός, τοῦ ὄντος πρὸ τῆς πόλεως reflects the attested Anatolian cult epithet Zeus Propolis (‘Zeus-before-the-city’), whose shrine stood outside Lystra’s gates; bulls adorned with woolen wreaths (στέμματα) were standard offerings to Zeus. SR-GNT reads Ὅ τε and omits αὐτῶν after πόλεως (𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 reads Ὁ δέ and adds αὐτῶν (‘their city’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But the apostles Barnabas and Paul, having-heard [of it], having-torn their own garments, rushed-out into the crowd, crying-out",
+      "literary": "When the apostles Barnabas and Paul heard of this, they ripped their garments and rushed out into the crowd, shouting",
+      "dynamic": "When the apostles Barnabas and Paul realized what was happening, they tore their robes in horror and plunged into the crowd, shouting,",
+      "exegetical_note": "Tearing one’s garments (διαρρήξαντες τὰ ἱμάτια ἑαυτῶν) was the classic Jewish expression of anguish over blasphemy (cf. Matt 26:65; 2 Kgs 18:37), contrasting starkly with Herod Agrippa’s fatal acceptance of divine acclaim in 12:22–23! Notice Barnabas is listed first here alongside locked ἀπόστολοι. SR-GNT reads reflexive ἑαυτῶν and ἐξεπήδησαν (‘rushed out’, 𝔓⁷⁴ ℵ A B C D; note 𝔓⁴⁵ is lacunose in 14:4–14), whereas Byzantine 𝔐 reads αὐτῶν and εἰσεπήδησαν (‘leaped in’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and saying, ‘Men, why are you doing these-things? We also are humans of-like-nature with you, proclaiming-good-news to you to turn from these vain-things to [a] living God, who made heaven and the earth and the sea and all the-things in them.",
+      "literary": "and saying, ‘Friends, why are you doing this? We too are mortals, of the very same nature as you, proclaiming good news to you that you should turn from these empty things to a living God, who made heaven and earth and the sea and all that is in them.",
+      "dynamic": "‘Friends, why are you doing this? We are just ordinary human beings, no different from you! We are announcing the good news so that you will turn away from these worthless idols to the living God, who created the heavens, the earth, the sea, and everything inside them.",
+      "exegetical_note": "Paul’s first recorded speech to a wholly pagan audience (vv. 15–17, precursor to the Areopagus address in ch. 17) begins not with Israel’s Scriptures but with creation theology, while echoing Exod 20:11 and Ps 146:6 LXX (‘who made heaven and earth, the sea, and all that is in them’). Adjective ὁμοιοπαθεῖς (‘sharing the same human nature and vulnerabilities’, elsewhere in the NT only Jas 5:17) demolishes the Zeus/Hermes illusion, while τὰ μάταια (‘vain / empty things’, Heb. hăbālîm) is standard LXX shorthand for lifeless idols. SR-GNT reads anarthrous Θεὸν ζῶντα (𝔓⁴⁵ ℵ B C), whereas Byzantine 𝔐 adds articles (τὸν θεὸν τὸν ζῶντα)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Who in the generations having-passed-by permitted all the nations [Gentiles] to walk in their [own] ways;",
+      "literary": "In bygone generations he allowed all the nations to walk in their own ways;",
+      "dynamic": "In past generations he let all the nations go their own way;",
+      "exegetical_note": "NT hapax perfect participle παρῳχημέναις (‘gone by / bygone’) frames pre-gospel pagan history as a period of divine forbearance (εἴασεν, ‘permitted / let be’, anticipating 17:30 ‘the times of ignorance God overlooked’ and Rom 3:25), now ended by the arrival of the good news."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and-yet he did-not leave himself without-witness, doing-good, giving to you from-heaven rains and fruitful seasons, filling your hearts of food and of gladness.’",
+      "literary": "yet he did not leave himself unattested, doing good by granting you rain from heaven and fruitful seasons, filling your hearts with food and gladness.’",
+      "dynamic": "yet he never left himself without clear evidence of who he is. He showed his kindness by sending you rains from the sky and bountiful harvests, filling your hearts with food and joy.’",
+      "exegetical_note": "Appeals to universal providence—especially striking to agricultural Lycaonians who credited Zeus with rain and crops (cf. Ps 145:15–16; Rom 1:19–20)—using rare NT hapax ἀμάρτυρος (‘without witness’) and ἀγαθουργῶν (‘doing good’). Textual differences: SR-GNT reads Καίτοι, contracted reflexive αὑτόν, ἀγαθουργῶν, and second-person ὑμῖν ... τὰς καρδίας ὑμῶν (‘your hearts’, 𝔓⁴⁵ 𝔓⁷⁴ ℵ* B D), whereas Byzantine 𝔐 reads Καίτοιγε, ἑαυτόν, ἀγαθοποιῶν, and shifts the final pronoun to first-person ἡμῶν (‘our hearts’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ACT-14-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And saying these-things, with-difficulty they restrained the crowds from not sacrificing to them.",
+      "literary": "Even by saying these things, they scarcely kept the crowds from offering sacrifice to them.",
+      "dynamic": "Even with these pleas, they barely managed to stop the crowds from sacrificing to them.",
+      "exegetical_note": "Adverb μόλις (‘barely / with great difficulty’) paired with classic Greek redundant negative τοῦ μὴ θύειν after a verb of hindering (κατέπαυσαν) underscores how deeply entrenched pagan superstition was in Lystra—setting up the dizzying reversal of v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ACT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But Jews came-upon [them] from Antioch and Iconium, and having-persuaded the crowds and having-stoned Paul, they were-dragging [him] outside the city, supposing him to have-died.",
+      "literary": "Then Jews arrived from Antioch and Iconium, and after winning over the crowds, they stoned Paul and dragged him outside the city, supposing that he was dead.",
+      "dynamic": "Soon, however, Jewish opponents arrived from Pisidian Antioch and Iconium. They won the crowds over, stoned Paul, and dragged him outside the city gates, leaving him for dead.",
+      "exegetical_note": "Fickle crowd psychology turns overnight from worshiping Paul as Hermes to stoning him—an ordeal Paul himself later lists among his apostolic credentials (‘once I was stoned’, 2 Cor 11:25; cf. 2 Tim 3:11, likely witnessed by young Timothy, a native of Lystra, 16:1!). Notice imperfect ἔσυρον (‘dragged’) and perfect infinitive τεθνηκέναι (‘to be dead’). SR-GNT reads Hellenistic aorist Ἐπῆλθαν, present participle νομίζοντες, and τεθνηκέναι (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 prints Ἐπῆλθον, aorist νομίσαντες, and Attic τεθνάναι."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ACT-14-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But as the disciples encircled him, having-risen-up he went-in into the city. And on the next-day he went-out with Barnabas into Derbe.",
+      "literary": "Yet when the disciples gathered around him, he rose up and went back into the city; and on the next day he set out with Barnabas for Derbe.",
+      "dynamic": "But as the disciples gathered in a circle around him, Paul got right back up and walked back into the city! The very next day he and Barnabas left for Derbe.",
+      "exegetical_note": "Whether miraculous healing or astonishing physical resilience, Luke states the recovery with restrained wonder (ἀναστὰς εἰσῆλθεν, ‘rising up, he walked back into the city’—where he had just been stoned!) before embarking the next morning on the roughly sixty-mile road southeast to Derbe. SR-GNT orders τῶν μαθητῶν αὐτόν (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 transposes to αὐτὸν τῶν μαθητῶν."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-proclaimed-good-news to that city and having-made considerable [numbers] disciples, they returned into Lystra, and into Iconium, and into Antioch,",
+      "literary": "After proclaiming the good news to that city and making many disciples, they turned back to Lystra, to Iconium, and to Antioch,",
+      "dynamic": "After announcing the good news in Derbe and winning many disciples there, they retraced their route back through Lystra, Iconium, and Pisidian Antioch,",
+      "exegetical_note": "Rather than taking the shorter land route east through the Cilician Gates straight home to Syrian Antioch, Paul and Barnabas courageously backtrack into every hostile city where they had been stoned or expelled in order to consolidate the infant congregations. Verb μαθητεύω (‘make disciples’, echoing the Great Commission of Matt 28:19) pairs with locked εὐαγγελίζω. SR-GNT repeats preposition εἰς before each city (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C), whereas Byzantine 𝔐 uses a single εἰς."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "strengthening the souls of the disciples, appealing [encouraging them] to abide-in the faith, and [saying] that ‘through many afflictions it-is-necessary [for] us to enter into the kingdom [reign] of God.’",
+      "literary": "strengthening the souls of the disciples and encouraging them to continue in the faith, declaring, ‘We must enter the kingdom of God through many afflictions.’",
+      "dynamic": "strengthening the disciples’ hearts and encouraging them to stay true to the faith. ‘We must pass through many hardships to enter God’s kingdom,’ they reminded them.",
+      "exegetical_note": "Unites five major locked terms in one foundational pastoral maxim: ψυχή (‘soul’), μαθητής (‘disciple’), παρακαλέω (‘encourage / urge’), πίστις (‘the faith’), divine necessity δεῖ (‘must / it is necessary’), and βασιλεία τοῦ Θεοῦ (‘kingdom of God’). Notice the vivid Lukan shift mid-sentence from indirect summary to direct inclusive speech (δεῖ ἡμᾶς, ‘we must’), spoken by an apostle still bearing fresh scars from Lystra’s stones (cf. Gal 6:17)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-appointed for them elders assembly-by-assembly [church-by-church], having-prayed with fastings, they entrusted them to the Lord in whom they had-believed.",
+      "literary": "And when they had appointed elders for them in every church, with prayer and fasting they committed them to the Lord in whom they had put their trust.",
+      "dynamic": "Paul and Barnabas also appointed elders for them in every church; then, with prayer and fasting, they entrusted the believers to the Lord in whom they had placed their faith.",
+      "exegetical_note": "Crucial ecclesiological milestone: Paul and Barnabas establish plural local elders (πρεσβυτέρους, locked) in every single congregation (κατʼ ἐκκλησίαν, locked), mirroring the Jerusalem church model (11:30). Verb χειροτονέω originally denoted voting by raised hand in Greek assemblies and by Koine times meant ‘appoint / designate’ (Abbott-Smith G5500; LSJ). Pluperfect πεπιστεύκεισαν highlights the settled faith of the new communities now placed in the Lord’s safekeeping (παρέθεντο, ‘deposited / entrusted’). SR-GNT orders κατʼ ἐκκλησίαν πρεσβυτέρους (𝔓⁴⁵ 𝔓⁷⁴ ℵ A B C D), whereas Byzantine 𝔐 transposes to πρεσβυτέρους κατʼ ἐκκλησίαν."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-passed-through Pisidia, they came into Pamphylia,",
+      "literary": "Then they passed through Pisidia and came to Pamphylia;",
+      "dynamic": "Next they traveled south through Pisidia and arrived back in Pamphylia.",
+      "exegetical_note": "Descending southward from the Pisidian highlands back to the Mediterranean coastal plain of Pamphylia, retracing their inland climb of 13:14. SR-GNT includes the article τὴν Παμφυλίαν (𝔓⁷⁴ ℵ A B C D), which Byzantine 𝔐 omits."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-spoken the word in Perga, they went-down into Attalia,",
+      "literary": "and after speaking the word in Perga, they went down to Attalia.",
+      "dynamic": "After preaching the message in Perga, they went down to the port city of Attalia.",
+      "exegetical_note": "Now they pause to proclaim the word in Perga (bypassed without recorded preaching on their way north in 13:13–14) before continuing to Attalia (modern Antalya), Pamphylia’s principal Mediterranean seaport."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and from-there they sailed-away into Antioch, from-where they had-been-commended to the grace of God for the work which they fulfilled.",
+      "literary": "From there they sailed back to Antioch, where they had been commended to the grace of God for the work that they had now fulfilled.",
+      "dynamic": "From Attalia they sailed back to Syrian Antioch, the very place where they had been entrusted to God’s grace for the mission they had now completed.",
+      "exegetical_note": "Forms a deliberate literary inclusio with 13:2–3 (‘into the work to which I have called them’), using periphrastic pluperfect passive ἦσαν παραδεδομένοι (‘had been handed over / commended’) to locked χάρις (‘grace’) and locked πληρόω (‘fulfilled / completed’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-arrived and having-gathered-together the assembly [church], they were-reporting all-that God did with them, and that he opened to the nations [Gentiles] [a] door of faith.",
+      "literary": "When they arrived and had gathered the church together, they reported everything God had done with them, and how he had opened to the Gentiles a door of faith.",
+      "dynamic": "Once they arrived, they called the church together and reported everything God had accomplished through them—especially how he had swung open a door of faith for the Gentiles.",
+      "exegetical_note": "Two notable expressions: μετʼ αὐτῶν (‘with them’, honoring God as the senior actor working alongside his envoys) and θύραν πίστεως (‘a door of faith’, an evocative missionary image Paul also uses in 1 Cor 16:9; 2 Cor 2:12; Col 4:3). SR-GNT reads vivid imperfect ἀνήγγελλον (‘kept reporting in detail’, 𝔓⁷⁴ ℵ A B), whereas Byzantine 𝔐 (with C D) reads aorist ἀνήγγειλαν."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ACT-14-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were-staying no small time with the disciples.",
+      "literary": "And they remained no little time with the disciples.",
+      "dynamic": "And they stayed on there with the disciples for quite a long time.",
+      "exegetical_note": "Closes the First Missionary Journey with Lukan litotes χρόνον οὐκ ὀλίγον (‘no small time’, cf. 12:18) and imperfect Διέτριβον (‘spent time / stayed on’), setting the calm backdrop before the decisive Jerusalem Council crisis erupts in 15:1. SR-GNT omits ἐκεῖ (‘there’, 𝔓⁷⁴ ℵ A B C D), which Byzantine 𝔐 supplies."
+    }
+  ]
+}

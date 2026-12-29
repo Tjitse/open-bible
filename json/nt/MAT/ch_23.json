@@ -1,0 +1,418 @@
+{
+  "book_code": "MAT",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MAT-23-P1",
+      "title": "Warning Against Hypocritical Ambition and Religious Titles",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "MAT-23-P2",
+      "title": "Seven Woes Against the Scribes and Pharisees",
+      "start_verse": 13,
+      "end_verse": 36
+    },
+    {
+      "id": "MAT-23-P3",
+      "title": "Jesus’s Lament Over Jerusalem",
+      "start_verse": 37,
+      "end_verse": 39
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then Jesus spoke to the crowds and to his disciples,",
+      "literary": "Then Jesus spoke to the crowds and to his disciples,",
+      "dynamic": "Then Jesus turned to the crowds and his disciples and spoke to them,",
+      "exegetical_note": "Locked lemma μαθητής (‘disciple’). Notice the audience shift: Jesus addresses the crowds and his own followers publicly (vv. 1–12) before pivoting directly into second-person prophetic indictment against the scribes and Pharisees (vv. 13–36)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "saying, ‘Upon the seat of Moses sat-down the scribes and the Pharisees.",
+      "literary": "saying, ‘The scribes and the Pharisees have taken their seat on Moses’s chair.",
+      "dynamic": "saying, ‘The teachers of the Law and the Pharisees now sit in Moses’s seat of authority.",
+      "exegetical_note": "Locked lemmas γραμματεύς (‘scribe’ OAV/OLV; ‘teacher of the Law’ ODV) and Φαρισαῖος (‘Pharisee’). Archaeological excavations of ancient Galilean synagogues (such as Chorazin and Hammath Tiberias) have uncovered carved stone teaching chairs known as the ‘seat of Moses’ (καθέδρα Μωϋσέως), symbolizing the authoritative exposition of Torah. Minor spelling diff: SR-GNT reads Μωϋσέως vs. Byzantine Μωσέως."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "All [things] therefore, as-many-as they may tell you, do and observe; yet according-to their works do not do, for they say and do not do.",
+      "literary": "Therefore do and observe whatever they tell you, yet do not act according to their deeds; for they preach, yet do not practice.",
+      "dynamic": "So listen carefully and carry out whatever they instruct you, but do not imitate the way they live—because they talk a great deal without practicing what they teach.",
+      "exegetical_note": "Jesus distinguishes the legitimate authority of Torah read from Moses’s seat from the moral hypocrisy of its expositors (already critiqued wherever their human tradition undermines Scripture, 15:1–9). Crisp antithesis λέγουσιν γὰρ καὶ οὐ ποιοῦσιν (‘they say and do not do’). Textual note: SR-GNT reads ποιήσατε καὶ τηρεῖτε without preceding infinitive (ℵ B D L Z), whereas Byzantine 𝔐 reads τηρεῖν, τηρεῖτε καὶ ποιεῖτε (W Θ)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they bind-up burdens heavy and hard-to-bear, and place [them] upon the shoulders of humans, yet they-themselves with their finger are not willing to move them.",
+      "literary": "They tie up heavy burdens, hard to bear, and lay them on people’s shoulders, yet they themselves are unwilling to lift a finger to move them.",
+      "dynamic": "They bundle together crushing, exhausting rules and pile them onto people’s backs, while refusing to lift a single finger themselves to help carry the load.",
+      "exegetical_note": "Contrasts sharply with Jesus’s own easy yoke and light burden in 11:28–30. Rare compound δυσβάστακτος (‘scarcely bearable’) evokes an overloaded pack animal struggling under intricate legalistic rulings. Minor textual note: SR-GNT reads Δεσμεύουσιν δὲ ... αὐτοὶ δὲ (ℵ B L), whereas Byzantine 𝔐 reads Δεσμεύουσιν γὰρ ... τῷ δὲ δακτύλῳ (omitting αὐτοί, D W Θ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all their works they do in-order to be-gazed-upon by humans; for they broaden their phylacteries and enlarge the tassels.",
+      "literary": "They do all their deeds to be seen by others; for they make their phylacteries broad and their tassels long.",
+      "dynamic": "Everything they do is staged for human applause: they widen the Scripture boxes strapped to their foreheads and lengthen the tassels on their cloaks.",
+      "exegetical_note": "Echoes 6:1–18’s critique of theatrical piety (θεαθῆναι shares the root of ‘theater’). Phylacteries (φυλακτήρια, Heb. tefillin) were small leather boxes containing parchment scrolls of Exod 13:1–16 and Deut 6:4–9; 11:13–21 strapped to the forehead and left arm during prayer; tassels (κράσπεδα, Heb. tzitzit) were corner fringes commanded in Num 15:38–39 and Deut 22:12. Jesus does not condemn the Torah emblems themselves (he wore a κράσπεδον, 9:20; 14:36), only ostentatiously exaggerating them for public admiration. Textual note: SR-GNT ends concisely at τὰ κράσπεδα (ℵ B D L Θ), whereas Byzantine 𝔐 adds τῶν ἱματίων αὐτῶν (‘of their garments’, W)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they love the place-of-honor at the banquets, and the chief-seats in the synagogues,",
+      "literary": "They love the place of honor at banquets and the foremost seats in the synagogues,",
+      "dynamic": "They crave the seat of highest honor at formal dinners and the front-row seats of prestige in the synagogues,",
+      "exegetical_note": "Locked lemma συναγωγή (‘synagogue’). At Greco-Roman triclinium feasts, the πρωτοκλισία was the reclining couch beside the host; in synagogues, the πρωτοκαθεδρίαι were benches facing the congregation near the Torah ark. Minor textual note: SR-GNT reads Φιλοῦσι δὲ (ℵ B D L) vs. Byzantine φιλοῦσίν τε (W Θ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the greetings in the marketplaces, and to be-called by humans, “Rabbi.”",
+      "literary": "and respectful greetings in the marketplaces, and being addressed by people as “Rabbi.”",
+      "dynamic": "along with deferential greetings in the town squares and hearing people address them as “Rabbi.”",
+      "exegetical_note": "Aramaic/Hebrew Ῥαββί literally means ‘my great one’ or ‘my master/teacher’. Textual note: SR-GNT reads single Ῥαββί (ℵ B L), whereas Byzantine 𝔐 doubles the title Ῥαββί, ῥαββί (D W Θ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet you—do not be-called “Rabbi,” for one is your instructor, and all you are brothers.",
+      "literary": "But you are not to be called “Rabbi,” for you have one instructor, and you are all brothers and sisters.",
+      "dynamic": "As for you, never let yourselves be given the title “Rabbi,” because you have only one true instructor, and every single one of you stands on equal footing as brothers and sisters.",
+      "exegetical_note": "Locked lemma ἀδελφοί (mixed discipleship community: ‘brothers’ in OAV, inclusive ‘brothers and sisters’ in OLV and ODV, dismantling religious status hierarchies). Important textual note: SR-GNT reads ὁ καθηγητής (‘instructor / guide / master’, supported by the first hand of Sinaiticus ℵ*) without the Byzantine expansion ὁ χριστός (‘the Christ’, W 𝔐, assimilated from v. 10), whereas Codex Vaticanus (B) and later Sinaiticus corrections (ℵᶜ, with D Θ) read ὁ διδάσκαλος (‘teacher’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And “Father” do not call [anyone] of you upon the earth, for one is your Father, the heavenly [One].",
+      "literary": "And call no one on earth your “Father,” for you have one Father—the one in heaven.",
+      "dynamic": "And do not address anyone on earth as your spiritual “Father,” because you have only one true Father, who is in heaven.",
+      "exegetical_note": "In first-century Judaism, ‘Father’ (Abba) was emerging as an honorific title for revered sages and founding patriarchs; Jesus forbids claiming spiritual paternity that rivals God’s sole fatherhood (not banning biological family vocabulary, which Jesus himself honors in 15:4; 19:19). Textual note: SR-GNT reads ὁ Πατὴρ ὁ οὐράνιος (ℵ B D L Θ), whereas Byzantine 𝔐 reads ὁ πατὴρ ὑμῶν, ὁ ἐν τοῖς οὐρανοῖς (W)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Neither be-called “Instructors,” because your instructor is one—the Christ [Messiah].",
+      "literary": "Nor are you to be called “Instructors,” because you have one instructor, the Christ.",
+      "dynamic": "Neither let yourselves be titled “Masters” or “Instructors,” because you have only one true instructor—the Messiah.",
+      "exegetical_note": "Locked titular lemma ὁ Χριστός (‘the Christ / the Messiah’). Rare noun καθηγητής (‘guide, master-teacher, head of a philosophical school’) appears in the NT exclusively here (and in SR-GNT v. 8), reserving absolute pedagogical supremacy for Christ alone. Minor textual note: SR-GNT reads ὅτι καθηγητὴς ὑμῶν ἐστιν εἷς (ℵ B D L) vs. Byzantine εἷς γὰρ ὑμῶν ἐστιν ὁ καθηγητής (W Θ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now the greater [one] of you shall be your servant.",
+      "literary": "The greatest among you shall be your servant.",
+      "dynamic": "The truly great person among you will be the one who serves you.",
+      "exegetical_note": "Echoes 20:26’s kingdom reversal: comparative ὁ μείζων functions as a Semitic superlative (‘the greatest’), redefined as διάκονος (‘humble servant / attendant’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAT-23-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And whoever shall exalt himself will be humbled, and whoever shall humble himself will be exalted.",
+      "literary": "Whoever raises himself up will be brought low, and whoever lowers himself will be raised up.",
+      "dynamic": "Anyone who promotes themselves will be brought low, and anyone who humbles themselves will be lifted high.",
+      "exegetical_note": "Chiastic aphorism (cf. Luke 14:11; 18:14; Ezek 21:26; Prov 29:23) featuring divine passives ταπεινωθήσεται and ὑψωθήσεται (‘will be humbled / exalted by God’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you shut the kingdom [reign] of the heavens before humans; for you do not enter, neither the [ones] entering do you allow to enter.",
+      "literary": "But woe to you, scribes and Pharisees, hypocrites! Because you slam shut the kingdom of heaven in people’s faces; for you neither enter yourselves nor allow those who are trying to enter to go in.",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You bolt the door of the kingdom of heaven right in people’s faces—you refuse to step inside yourselves, and you block anyone else who is trying to enter!",
+      "exegetical_note": "Opens Matthew’s structured cycle of seven prophetic ‘woes’ (Οὐαί, echoing Isa 5:8–22; Hab 2:6–19—combining stern denunciation with tragic lament). Locked lemmas: γραμματεῖς (‘scribes’ / ‘teachers of the Law’), Φαρισαῖοι (‘Pharisees’), ὑποκριταί (‘hypocrites’), ἡ Βασιλεία τῶν Οὐρανῶν (‘kingdom of heaven’), and ἀφίημι (‘allow / let’). Major textual variant (vv. 13–14): SR-GNT and earliest Alexandrian/Western witnesses (ℵ B D L Θ f¹ 33) place this kingdom-shutting woe at v. 13 and omit the widows’-houses woe altogether. By contrast, Robinson-Pierpont Byzantine Majority Text (W 𝔐) inserts the widows’-houses woe (imported from Mark 12:40 / Luke 20:47) right here at v. 13—Οὐαὶ δὲ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι, ὑποκριταί, ὅτι κατεσθίετε τὰς οἰκίας τῶν χηρῶν, καὶ προφάσει μακρὰ προσευχόμενοι· διὰ τοῦτο λήψεσθε περισσότερον κρίμα (‘Woe to you, scribes and Pharisees, hypocrites, because you devour widows’ houses, and for a pretense make long prayers; therefore you will receive greater judgment’)—and shifts the kingdom-shutting woe to v. 14 (see v. 14 note)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": true,
+      "analytical": "[[Woe to you, scribes and Pharisees, hypocrites [play-actors], because you shut the kingdom [reign] of the heavens before humans; for you do not enter, neither the [ones] entering do you allow to enter.]]",
+      "literary": "[[Woe to you, scribes and Pharisees, hypocrites, because you shut the kingdom of heaven before people; for you neither enter yourselves nor allow those who are entering to go in.]]",
+      "dynamic": "[[How terrible for you, teachers of the Law and Pharisees, you hypocrites, because you lock the kingdom of heaven right in front of people—you do not go in yourselves, nor do you let those who are entering go inside.]]",
+      "exegetical_note": "Byzantine-only verse slot (absent from SR-GNT and earliest witnesses ℵ B D L Θ f¹ 33 it syrˢ copˢᵃ,ᵇᵒ; note papyrus 𝔓⁷⁷ is extant only for 23:30–39 and Codex Z is lacunose in 23:4–14). This slot arises from a famous textual-critical and versification split: later scribes imported the Mark 12:40 / Luke 20:47 woe about devouring widows’ houses (‘Woe to you, scribes and Pharisees, hypocrites, because you devour widows’ houses, and for a pretense make long prayers; therefore you will receive greater judgment’). Most Byzantine manuscripts (including Robinson-Pierpont 𝔐 and Codex W) inserted the widows’-houses woe BEFORE the kingdom-shutting woe—making widows’-houses v. 13 and shifting the kingdom-shutting woe to v. 14 (translated verbatim above from RP ch_23.json in double brackets)—whereas f¹³ and the printed Textus Receptus inserted the widows’-houses woe AFTER v. 13 as traditional v. 14. The very instability of its position confirms the widows’-houses woe as a secondary scribal interpolation, leaving Matthew’s original sevenfold woe structure intact."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you compass the sea and the dry-land to make one proselyte, and whenever he becomes [one], you make him [a] son of Gehenna twofold-more than yourselves.",
+      "literary": "Woe to you, scribes and Pharisees, hypocrites! Because you cross sea and dry land to make a single proselyte, and when he becomes one, you make him twice as much a child of Gehenna as yourselves.",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You travel across oceans and continents just to win a single convert—and once you win him, you turn him into twice as much a son of Gehenna, ripe for fiery judgment, as you are yourselves!",
+      "exegetical_note": "Second authentic woe. Locked lemmas: γραμματεῖς, Φαρισαῖοι, ὑποκριταί, and crucially Γέεννα (‘Gehenna’, Aram. גֵּיהִנָּם, Valley of the Son of Hinnom—NEVER flattened into ‘hell’). Proselytes (προσήλυτος) were full Gentile converts to Judaism. Semitic idiom υἱὸν Γεέννης (‘son of Gehenna’) means someone marked out for final fiery judgment because zeal disconnected from true obedience to God only multiplies corrupt rigidity."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, blind guides, the [ones] saying, “Whoever may swear by the sanctuary [inner-temple], it is nothing; yet whoever may swear by the gold of the sanctuary [inner-temple], he is-bound [owes].”",
+      "literary": "Woe to you, blind guides, who say, “If anyone swears by the sanctuary, it means nothing; yet if anyone swears by the gold of the sanctuary, that person is bound by the oath.”",
+      "dynamic": "How terrible for you, blind guides! You teach people, “Swearing an oath by the inner sanctuary counts for nothing, yet swearing by the gold adorning the inner sanctuary makes the oath binding.”",
+      "exegetical_note": "Third woe, exposing sophistical oath loopholes (cf. 5:33–37). Crucial locked lexical distinction: Matthew uses ὁ ναός (‘the inner sanctuary’—the sacred Holy Place and Most Holy Place housing God’s presence, distinct from the outer temple courts τὸ ἱερόν in ch. 21). Verb ὀφείλει literally means ‘he owes / is legally obligated’."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Fools and blind [ones]! For which is greater, the gold or the sanctuary [inner-temple] that sanctified the gold?",
+      "literary": "You blind fools! Which is greater—the gold, or the sanctuary that has made the gold sacred?",
+      "dynamic": "How foolish and blind you are! Which is truly greater—the gold itself, or the inner sanctuary that makes that gold holy?",
+      "exegetical_note": "Locked lemma ναός (‘sanctuary / inner sanctuary’). Exposes inverted values that prize gleaming gold plate above the sacred dwelling of God that confers all holiness upon it. Textual note: SR-GNT reads aorist participle ὁ ἁγιάσας (‘that sanctified’, ℵ B D Z), whereas Byzantine 𝔐 reads present ὁ ἁγιάζων (‘that sanctifies’, L W Θ), harmonizing to v. 19."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And, “Whoever may swear by the altar, it is nothing; yet whoever may swear by the gift upon it, he is-bound [owes].”",
+      "literary": "And you say, “If anyone swears by the altar, it means nothing; yet if anyone swears by the offering on it, that person is bound by the oath.”",
+      "dynamic": "And you also say, “Swearing by the altar means nothing, yet swearing by the sacrificial gift placed on top of the altar makes the oath binding.”",
+      "exegetical_note": "Parallels v. 16’s casuistry with the great bronze altar of burnt offering (θυσιαστήριον) standing in the priests’ court directly before the sanctuary. Minor textual note: SR-GNT reads Ὃς ἂν (ℵ B D L) vs. Byzantine Ὃς ἐὰν (C W Θ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Fools and blind [ones]! For which [is] greater, the gift or the altar that sanctifies the gift?",
+      "literary": "You blind fools! Which is greater—the offering, or the altar that makes the offering sacred?",
+      "dynamic": "How blind and senseless you are! Which is greater—the offering, or the altar that consecrates that offering?",
+      "exegetical_note": "Directly echoes Exod 29:37 (‘whatever touches the altar shall become holy’), overturning their upside-down sacred priorities."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] therefore having-sworn by the altar swears by it and by all the [things] upon it;",
+      "literary": "Therefore whoever swears by the altar swears by it and by everything on it;",
+      "dynamic": "So anyone who swears by the altar swears not only by the altar itself, but by every offering laid upon it;",
+      "exegetical_note": "Demonstrates that no sacred object can be isolated from God’s overarching holiness to manufacture a ‘non-binding’ oath. Minor spelling diff: SR-GNT reads πᾶσι vs. Byzantine πᾶσιν."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the [one] having-sworn by the sanctuary [inner-temple] swears by it and by the [One] dwelling-in it;",
+      "literary": "and whoever swears by the sanctuary swears by it and by the One who dwells in it;",
+      "dynamic": "and anyone who swears by the inner sanctuary swears both by the sanctuary and by the God who dwells within it;",
+      "exegetical_note": "Locked lemma ναός (‘sanctuary / inner sanctuary’). Affirms God’s real covenantal dwelling (κατοικέω, echoing 1 Kgs 8:13; Ps 132:13–14) inside the temple prior to its impending desolation (v. 38). Significant textual note: SR-GNT reads present participle τῷ κατοικοῦντι (‘the One who dwells in it’, ℵ B L W Θ), whereas Byzantine 𝔐 shifts to aorist τῷ κατοικήσαντι (‘the One who dwelt / took up residence in it’, C D), likely influenced by later post-70 memory of the destroyed temple."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the [one] having-sworn by heaven swears by the throne of God and by the [One] sitting upon it.",
+      "literary": "and whoever swears by heaven swears by the throne of God and by the One who sits upon it.",
+      "dynamic": "and anyone who swears by heaven swears by God’s own throne and by the Sovereign One seated upon it.",
+      "exegetical_note": "Echoes Isa 66:1 and Matt 5:34: every evasively pious oath ultimately invokes the living God himself."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you tithe the mint and the dill and the cumin, and you left-aside the weightier [matters] of the Law: the justice, and the mercy, and the faithfulness. Now these [things] it-was-necessary to do, and those not to leave-aside.",
+      "literary": "Woe to you, scribes and Pharisees, hypocrites! Because you tithe mint and dill and cumin, yet have neglected the weightier matters of the Law: justice and mercy and faithfulness. These you ought to have practiced, without neglecting the others.",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You carefully measure out a tenth of tiny garden herbs like mint, dill, and cumin, while ignoring the matters of real weight in the Law: justice, mercy, and faithful loyalty to God. You should have practiced those essentials without neglecting the smaller duties either.",
+      "exegetical_note": "Fourth woe. Unites an extraordinary cluster of locked lemmas: γραμματεῖς, Φαρισαῖοι, ὑποκριταί, ἀφίημι (‘neglect / leave undone’, 2×), νόμος (‘the Law’), ἔλεος (‘mercy’), πίστις (here covenantal ‘faithfulness’, echoing Heb. אֱמוּנָה and Mic 6:8’s triad of justice, mercy, and humble loyalty), and ἔδει (‘it was necessary / you ought to have’). Lev 27:30 and Deut 14:22 commanded tithes of grain, wine, and oil; scrupulous Pharisees extended tithing even to miniature kitchen spices while starving covenant ethics. Minor textual note: SR-GNT reads neuter τὸ ἔλεος and aorist ἀφεῖναι (ℵ B C L), whereas Byzantine 𝔐 reads masculine τὸν ἔλεον and present ἀφιέναι (W Θ)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Blind guides! The [ones] straining-out the gnat, yet the camel swallowing-down!",
+      "literary": "You blind guides, straining out a gnat yet swallowing a camel!",
+      "dynamic": "You blind guides—you filter a tiny gnat out of your drink, and then gulp down a whole camel!",
+      "exegetical_note": "Brilliant hyperbolic satire resting on Levitical purity laws (Lev 11:4, 41–42) and a sharp Aramaic pun between gnat (גַּלְמָא galmā) and camel (גַּמְלָא gamlā)—the smallest and largest unclean creatures in Palestine."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you cleanse the outside of the cup and of the dish, yet inside they are-full from greed [plunder] and self-indulgence.",
+      "literary": "Woe to you, scribes and Pharisees, hypocrites! Because you clean the outside of the cup and the plate, yet inside they are filled with greed and self-indulgence.",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You scrub the outside of your cup and dinner dish spotless, while on the inside they are brimming with extortion and unrestrained greed.",
+      "exegetical_note": "Fifth woe, targeting first-century halakhic debates (e.g., Houses of Shammai and Hillel, m. Kelim 25) over ritual purity of the outside versus inside of tableware. Locked lemmas γραμματεῖς, Φαρισαῖοι, ὑποκριταί. Substantive textual variant: SR-GNT reads ἀκρασίας (‘lack of self-control / self-indulgence’, ℵ B D L Θ), whereas Byzantine 𝔐 substitutes the more common ethical term ἀδικίας (‘unrighteousness / injustice’, C W)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Blind Pharisee! Cleanse first the inside of the cup and of the dish, in-order-that may-become also the outside of them clean.",
+      "literary": "You blind Pharisee! First clean the inside of the cup and the plate, so that the outside of them may also become clean.",
+      "dynamic": "You blind Pharisee! Clean out the inside of the cup and dish first—then the outside will truly be clean as well.",
+      "exegetical_note": "Sudden shift to piercing singular vocative Φαρισαῖε τυφλέ (‘Blind Pharisee!’) presses the challenge home to each individual conscience: moral cleansing of the inner heart (cf. 15:11, 18–20) produces authentic outward purity."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you are-like tombs having-been-whitewashed, which outside indeed appear beautiful, yet inside are-full of bones of dead [people] and of all uncleanness.",
+      "literary": "Woe to you, scribes and Pharisees, hypocrites! Because you resemble whitewashed tombs, which look attractive on the outside, yet inside are filled with dead bones and every uncleanness.",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You are just like freshly whitewashed tombs—gleaming and handsome on the outside, yet packed inside with rotting human bones and total filth.",
+      "exegetical_note": "Sixth woe. Each spring before Passover, Judean roadside graves were coated with lime whitewash (m. Sheqalim 1:1) to warn festival pilgrims against accidental contact that would inflict seven days of corpse defilement (Num 19:16). Ironically, the very leaders obsessed with ritual purity act like gleaming graves spreading inward corruption."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Thus also you—outside indeed you appear to humans righteous, yet inside you are full of hypocrisy and lawlessness.",
+      "literary": "In the same way, you also appear outwardly righteous to others, yet within you are full of hypocrisy and lawlessness.",
+      "dynamic": "In the exact same way, on the outside you put on an impressive show of righteousness before people, while inside you are packed with play-acting hypocrisy and disregard for God’s Law.",
+      "exegetical_note": "Unpacks the whitewashed-tomb metaphor directly. Noun ὑπόκρισις (cognate of locked ὑποκριτής) paired with ἀνομία (‘lawlessness’, a favorite Matthean indictment: 7:23; 13:41; 24:12) delivers the devastating irony that the Law’s professional guardians are inwardly lawless. Minor word-order diff: SR-GNT reads ἐστε μεστοί (ℵ B D L) vs. Byzantine μεστοί ἐστε (C W Θ)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, scribes and Pharisees, hypocrites [play-actors]! Because you build the tombs of the prophets and adorn the monuments of the righteous,",
+      "literary": "Woe to you, scribes and Pharisees, hypocrites! Because you build the tombs of the prophets and decorate the monuments of the righteous,",
+      "dynamic": "How terrible it will be for you, teachers of the Law and Pharisees, you hypocrites! You construct grand tombs for the prophets and ornament the memorials of the righteous,",
+      "exegetical_note": "Seventh and culminating woe. Locked lemmas γραμματεῖς, Φαρισαῖοι, ὑποκριταί, and προφήτης (‘prophet’). Monumental rock-cut tombs in Jerusalem’s Kidron Valley directly opposite the Temple Mount were being lavishly renovated in the first century—safe honors for safely dead prophets."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and you say, “If we had-been in the days of our fathers, we would not have-been partners with them in the blood of the prophets.”",
+      "literary": "and you say, “If we had lived in the days of our ancestors, we would not have shared with them in shedding the blood of the prophets.”",
+      "dynamic": "claiming, “If we had been alive back in our ancestors’ days, we never would have joined them in murdering the prophets!”",
+      "exegetical_note": "Locked lemma προφήτης (‘prophet’). Noun κοινωνοί (‘partners / accomplices’) exposes their self-flattering confidence even as they plot to kill Jesus. Note that early papyrus 𝔓⁷⁷ (c. 200 CE) begins preserving Matt 23:30–39 here. Minor morphological diff: SR-GNT preserves Hellenistic middle imperfect ἤμεθα (ℵ B C D L) vs. Byzantine classical ἦμεν (W Θ)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So-that you bear-witness against yourselves that sons you are of the [ones] having-murdered the prophets.",
+      "literary": "Thus you testify against yourselves that you are descendants of those who murdered the prophets.",
+      "dynamic": "By saying that, you actually testify against yourselves that you are the true offspring of the very people who murdered the prophets!",
+      "exegetical_note": "Locked lemmas μαρτυρέω (‘bear witness / testify’) and προφήτης (‘prophet’). Semitic idiom ‘sons of’ (υἱοί) signifies not merely biological descent but shared moral character and spiritual solidarity with their forebears’ violence."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And you—fill-up the measure of your fathers!",
+      "literary": "Go ahead, then, and fill up the measure of your ancestors!",
+      "dynamic": "Go right ahead, then—fill the cup of your ancestors’ guilt all the way to the brim!",
+      "exegetical_note": "Locked lemma πληρόω (here ‘fill up to the brim’). Bitterly ironic prophetic imperative echoing Amos 4:4 and Gen 15:16 (‘the iniquity of the Amorites is not yet complete’): by crucifying Jesus and persecuting his messengers, they will bring Israel’s long history of prophet-rejection to its overflowing climax."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Serpents, brood of vipers, how shall you flee from the judgment of Gehenna?",
+      "literary": "You serpents, you brood of vipers! How will you escape being sentenced to Gehenna?",
+      "dynamic": "You snakes! You nest of vipers! How do you imagine you will ever escape the judgment of Gehenna?",
+      "exegetical_note": "Locked lemma Γέεννα (‘Gehenna’—final fiery judgment, NEVER flattened into ‘hell’). Directly revives John the Baptist’s scorching denunciation (3:7; cf. 12:34). Deliberative aorist subjunctive φύγητε expresses stark rhetorical impossibility apart from repentance."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "On-account-of this, behold, I send-out to you prophets and wise [men] and scribes; some of them you will kill and crucify, and some of them you will flog in your synagogues and persecute from city to city,",
+      "literary": "Therefore, behold, I am sending you prophets and wise men and scribes; some of them you will kill and crucify, and some you will flog in your synagogues and pursue from town to town,",
+      "dynamic": "For that very reason, listen: I myself am sending prophets, wise teachers, and scholars of Scripture to you. Some of them you will murder and crucify; others you will whip inside your synagogues and hound from one town to the next.",
+      "exegetical_note": "Startling Christological claim: where Luke 11:49 attributes this sending to ‘the Wisdom of God’, Matthew places emphatic ἐγὼ ἀποστέλλω (‘I myself send’) directly on Jesus’s own lips! Packed with locked lemmas: ἰδού (‘behold’), προφήτης (‘prophet’), γραμματεύς (‘scribe’—here used positively for Christian Torah-scholars, matching 13:52), σταυρόω (‘crucify’), and συναγωγή (‘synagogue’—where disciplinary thirty-nine-lash floggings occurred, cf. 10:17; 2 Cor 11:24). Minor textual note: SR-GNT omits καί before Ἐξ αὐτῶν (ℵ B L), added by Byzantine 𝔐 (C D W Θ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "so-that may-come upon you all righteous blood being-poured-out upon the earth, from the blood of Abel the righteous unto the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary [inner-temple] and the altar.",
+      "literary": "so that upon you may come all the righteous blood shed on earth, from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar.",
+      "dynamic": "As a result, the guilt for all the innocent, righteous blood ever spilled on earth will fall upon you—from the murder of righteous Abel all the way to Zechariah son of Barachiah, whom you struck down between the inner sanctuary and the altar.",
+      "exegetical_note": "Locked lemma ναός (‘sanctuary / inner sanctuary’—the inner sacred building facing the bronze altar in the priests’ court). Spans the entire Hebrew Bible canon from first book to last: Abel (Gen 4:8) to Zechariah the priest, stoned in the temple court in 2 Chr 24:20–22 (Chronicles being the final book of the traditional Hebrew Tanakh). Identifying him as ‘son of Barachiah’ merges or connects the martyred Zechariah son of Jehoiada (2 Chr 24:20) with the writing prophet Zechariah son of Berechiah (Zech 1:1; note Codex Sinaiticus ℵ* omits υἱοῦ Βαραχίου). Minor spelling diff: SR-GNT reads ἐκχυννόμενον vs. Byzantine ἐκχυνόμενον."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MAT-23-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Amen [truly], I say to you, will come all these [things] upon this generation.",
+      "literary": "Truly I tell you, all these things will come upon this generation.",
+      "dynamic": "I tell you the truth: the full weight of all these things will fall on this very generation.",
+      "exegetical_note": "Locked lemma ἀμήν (‘Amen [truly]’ OAV, ‘Truly’ OLV, ‘I tell you the truth’ ODV). ‘This generation’ (τὴν γενεὰν ταύτην, matching 24:34) points directly to the contemporaries who would live through the catastrophic siege and fall of Jerusalem in 70 CE. Minor textual note: SR-GNT omits recitative ὅτι (ℵ B D L), supplied in Byzantine 𝔐 (C W Θ)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MAT-23-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Jerusalem, Jerusalem, the [one] killing the prophets and stoning the [ones] having-been-sent to her! How-often I willed to gather-together your children, in-the-way [a] hen gathers-together her chicks under the wings, and you were not willing!",
+      "literary": "Jerusalem, Jerusalem, who kills the prophets and stones those sent to her! How many times I desired to gather your children together, the way a hen gathers her chicks under her wings—and you refused!",
+      "dynamic": "O Jerusalem, Jerusalem—city that murders the prophets and stones the messengers God sends to you! How many times I have longed to gather your children close to me, just as a mother hen gathers her chicks beneath her wings, yet you refused!",
+      "exegetical_note": "Anguished maternal lament shifting from stern courtroom verdict to brokenhearted grief. Locked lemma προφήτης (‘prophet’). Sheltering wings (ὑπὸ τὰς πτέρυγας) invokes YHWH’s tender covenant refuge throughout the OT (Deut 32:11; Ruth 2:12; Ps 17:8; 36:7; 91:4)—once more placing Jesus in the very role of Israel’s God. Notice the poignant pronoun contrast: ἠθέλησα (‘I willed/longed’) vs. οὐκ ἠθελήσατε (‘you were not willing’). Minor textual note: SR-GNT reads Ἰερουσαλήμ ... ἀποκτείνουσα ... ὄρνις ἐπισυνάγει τὰ νοσσία αὐτῆς (ℵ B D L), whereas Byzantine 𝔐 reads Ἱερουσαλήμ ... ἀποκτένουσα ... ἐπισυνάγει ὄρνις τὰ νοσσία ἑαυτῆς (W Θ)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MAT-23-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Behold, is-left to you your house desolate!",
+      "literary": "Behold, your house is left desolate to you!",
+      "dynamic": "Look, your house is now left to you empty and abandoned!",
+      "exegetical_note": "Locked lemmas ἰδού (‘behold’) and ἀφίημι (‘is left’). ‘Your house’ (ὁ οἶκος ὑμῶν—no longer ‘My house’, 21:13!) announces the departure of God’s presence from the Jerusalem temple, echoing Jer 12:7 (‘I have forsaken my house’) and Jer 22:5 (‘this house shall become a desolation’). Important textual note: SR-GNT retains ἔρημος (‘desolate’, supported by ℵ C D W Θ 𝔐), whereas Codex Vaticanus (B) and L omit ἔρημος."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MAT-23-P3",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "For I say to you, by-no-means shall you see me from now until you say,\n“Blessed [is] the [one] coming\nin [the] name of [the] Lord!”’",
+      "literary": "For I tell you, from now on you will by no means see me until you say,\n“Blessed is the one who comes\nin the name of the Lord!”’",
+      "dynamic": "For I tell you, from this moment on you will not see me again until the day you welcome me with the words,\n“Blessed is the one who comes\nin the name of the Lord!”’",
+      "exegetical_note": "Closes the lament not in hopeless doom, but on a prophetic horizon of future welcome, quoting Ps 118:26 (117:26 LXX)—the exact Hallel blessing shouted at the Triumphal Entry (21:9)—anticipating the Messiah’s glorious return (Parousia). Emphatic double negation οὐ μή underscores solemn certainty. Locked lemma Κύριος (‘Lord’). Early papyri 𝔓⁷⁷ (c. 200 CE) and 𝔓⁸³ (6th c.) are both extant at this closing verse."
+    }
+  ]
+}

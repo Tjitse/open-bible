@@ -1,0 +1,580 @@
+{
+  "book_code": "LUK",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-11-P1",
+      "title": "The Lord’s Prayer",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "LUK-11-P2",
+      "title": "Persistence in Prayer and the Father’s Gift of the Holy Spirit",
+      "start_verse": 5,
+      "end_verse": 13
+    },
+    {
+      "id": "LUK-11-P3",
+      "title": "Jesus and Beelzebul, the Returning Unclean Spirit, and True Blessedness",
+      "start_verse": 14,
+      "end_verse": 28
+    },
+    {
+      "id": "LUK-11-P4",
+      "title": "The Sign of Jonah and the Lamp of the Body",
+      "start_verse": 29,
+      "end_verse": 36
+    },
+    {
+      "id": "LUK-11-P5",
+      "title": "Woes Against the Pharisees and Experts in the Law",
+      "start_verse": 37,
+      "end_verse": 54
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-11-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be during his being in a certain place praying, when he ceased, one of his disciples said to him, ‘Lord, teach us to pray, just-as John also taught his disciples.’",
+      "literary": "Now it happened that he was praying in a certain place, and when he finished, one of his disciples said to him, ‘Lord, teach us to pray, just as John taught his disciples.’",
+      "dynamic": "One day Jesus was praying in a quiet place. When he finished, one of his disciples asked him, ‘Lord, teach us how to pray, just as John taught his disciples.’",
+      "exegetical_note": "Characteristic Lukan prayer frame (cf. 3:21; 6:12; 9:18, 28): the disciple’s request reflects the Jewish practice in which a master composed a distinctive summary prayer defining his community’s identity (just as John the Baptist did). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-11-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Whenever you pray, be saying,\n“Father,\nlet your name be-made-holy [hallowed];\nlet your kingdom [reign] come.",
+      "literary": "He said to them, ‘When you pray, say:\n“Father,\nmay your name be held holy;\nmay your kingdom come.",
+      "dynamic": "Jesus told them, ‘Whenever you pray, say:\n“Father,\nmay your name be honored as holy;\nmay your royal reign arrive.",
+      "exegetical_note": "Major textual crux (Lukan Lord’s Prayer, vv. 2–4; note 𝔓⁴⁵ is lacunose across 11:2–5, while 𝔓⁷⁵ is fully extant!). SR-GNT follows the earliest, unharmonized Alexandrian witnesses (𝔓⁷⁵ and B, backed by ℵ* for the opening address, L for the second omission, plus Origen and the Vulgate) in preserving Luke’s starkly intimate five-petition prayer: unadorned Πάτερ (‘Father’, reflecting Aramaic אַבָּא ʾAbbā) followed directly by ‘let your name be hallowed’ (divine passive ἁγιασθήτω) and ‘let your kingdom come’ (Hellenistic aorist imperative Ἐλθάτω, vs. Byzantine Ἐλθέτω). Later scribes harmonized Luke’s shorter liturgy to Matthew 6:9–10—A, C, D, W, and Byzantine 𝔐 expand Πάτερ with ἡμῶν ὁ ἐν τοῖς οὐρανοῖς (‘our [Father] who is in the heavens’), and ℵ, A, C, D, W, and 𝔐 append Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ, καὶ ἐπὶ τῆς γῆς (‘may your will be done, as in heaven, so also on the earth’). A remarkable ancient minor variant (attested by Gregory of Nyssa, Marcion, and minuscules 162, 700) replaces the kingdom petition with ‘May your Holy Spirit come upon us and cleanse us.’"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-11-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "Our bread, the [bread] for-the-coming-day,\nbe giving to us day by day.",
+      "literary": "Give us day by day\nour bread for the coming day.",
+      "dynamic": "Keep providing us each day\nwith the food we need to live.",
+      "exegetical_note": "Where Matt 6:11 uses aorist imperative δός (‘give’) with σήμερον (‘today’), Luke characteristically shifts to continuous present imperative δίδου (‘keep giving’) with distributive τὸ καθʼ ἡμέραν (‘day by day’, echoing Israel’s daily manna dependence in Exod 16:4). Rare adjective ἐπιούσιος (occurring in surviving antiquity almost solely here and Matt 6:11) spans ‘sufficient for existence’ (ἐπί + οὐσία) and ‘for the coming day’ (ἡ ἐπιοῦσα [ἡμέρα]). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-11-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "And forgive [release] to us our sins,\nfor we ourselves also forgive everyone indebted to us;\nand do not lead us into testing.”’",
+      "literary": "And forgive us our sins,\nfor we ourselves forgive everyone indebted to us;\nand do not bring us into testing.”’",
+      "dynamic": "Forgive us our sins,\nsince we ourselves forgive everyone who owes us a debt;\nand do not lead us into overwhelming trial.”’",
+      "exegetical_note": "Luke clarifies Aramaic חוֹבָא (‘debt / moral guilt’) for Gentile hearers by naming τὰς ἁμαρτίας ἡμῶν (‘our sins’) in the first clause while keeping financial ὀφείλοντι (‘everyone indebted to us’) in the second, paired with continuous present ἀφίομεν (SR-GNT Hellenistic spelling vs. Byzantine ἀφίεμεν). Major textual crux: earliest witnesses (𝔓⁷⁵ ℵ* B L, Origen, Vulgate, Syriacˢ) close the prayer crisply at εἰς πειρασμόν (‘into testing / trial’), whereas A, C, D, W, and Byzantine 𝔐 append ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ (‘but rescue us from the evil one’, harmonizing with Matt 6:13)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Which of you will have a friend, and will go to him at midnight, and say to him, “Friend, lend to me three loaves,",
+      "literary": "Then he said to them, ‘Suppose one of you has a friend and goes to him at midnight and says to him, “Friend, lend me three loaves of bread,",
+      "dynamic": "Then Jesus went on to say, ‘Imagine one of you has a friend, and you go to his house at midnight and call out, “Friend, lend me three loaves of bread!",
+      "exegetical_note": "Opens a long rhetorical question running through v. 7 (‘Which of you... will say... and he answers...? — Impossible!’), illustrating God’s readiness to answer prayer by an a fortiori contrast with a reluctant human neighbor. Three small flat loaves constituted an expected single-guest hospitality meal in village culture. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "since a friend of mine arrived off a journey to me, and I do not have [anything] which I shall set-before him.”",
+      "literary": "for a friend of mine has arrived from a journey, and I have nothing to set before him.”",
+      "dynamic": "A friend of mine has just arrived from a journey, and I have nothing in the house to serve him.”",
+      "exegetical_note": "In first-century Palestinian village ethics, hospitality to an unexpected traveler who journeyed at night to avoid midday heat was a sacred communal duty shared by the whole neighborhood. Note 𝔓⁴⁵ resumes extant text here at 11:6; earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) include possessive μου (‘a friend of mine’, omitted by Byzantine 𝔐)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And that [one] from inside, having answered, should say, “Do not cause me troubles! Already the door has been shut [bolted], and my little-children are with me in the bed; I am not able, having risen-up, to give to you.”",
+      "literary": "And the one inside answers, “Do not trouble me! The door is already bolted, and my children are with me in bed; I cannot get up and give you anything.”",
+      "dynamic": "Suppose your friend answers from inside, “Stop bothering me! The door is already locked for the night, and my children are asleep in bed with me; I cannot get up to hand you anything.”",
+      "exegetical_note": "A one-room peasant dwelling meant the entire family slept together on a raised sleeping mat (εἰς τὴν κοίτην), and unbolting the heavy wooden bar (κέκλεισται, perfect passive ‘stands bolted’) would wake every child. Yet no self-respecting villager would actually answer this way—making the rhetorical ‘Surely not!’ self-evident. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I say to you, even if he will not give to him having risen-up because-of being his friend, because-of at-least his shameless-boldness, having been-roused, he will give to him as-many-things-as he needs.",
+      "literary": "I tell you, even if he will not get up and give him anything because he is his friend, yet because of his shameless persistence he will rouse himself and give him whatever he needs.",
+      "dynamic": "I assure you, even if friendship alone will not get him out of bed, because of the man’s shameless boldness he will get up and give him everything he needs.",
+      "exegetical_note": "NT hapax legomenon ἀναίδεια (‘shamelessness / refusal to be embarrassed / bold persistence’) can refer either to the caller’s brazen midnight knocking or to the sleeper’s concern to avoid social disgrace in the village if he refuses hospitality. Either way, the parable argues from lesser to greater: if even a sleepy neighbor yields, how much more freely will the heavenly Father respond! SR-GNT reads plural ὅσων (‘as many things as’, 𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) and φίλον αὐτοῦ vs. Byzantine singular ὅσον and αὐτοῦ φίλον."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And I myself say to you: be asking, and it will be given to you; be seeking, and you will find; be knocking, and it will be opened to you.",
+      "literary": "So I tell you: ask steadily, and it will be given to you; seek, and you will find; knock, and it will be opened for you.",
+      "dynamic": "So I tell you: keep asking, and you will receive; keep seeking, and you will find; keep knocking, and the door will be opened for you.",
+      "exegetical_note": "Three ascending continuous present imperatives (Αἰτεῖτε, ζητεῖτε, κρούετε) each meet a divine passive or sure future promise (δοθήσεται ‘will be given [by God]’, εὑρήσετε, ἀνοιγήσεται ‘will be opened [by God]’). Emphatic Κἀγὼ ὑμῖν λέγω (‘And I myself tell you’) stakes Jesus’s own authority on the Father’s generosity. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For everyone who asks receives, and the [one] seeking finds, and to the [one] knocking it will be opened.",
+      "literary": "For everyone who asks receives, and the one who seeks finds, and to the one who knocks it will be opened.",
+      "dynamic": "Because everyone who asks receives, everyone who seeks finds, and for everyone who knocks, the door will open.",
+      "exegetical_note": "Gnomic present participles (ὁ αἰτῶν, ὁ ζητῶν, τῷ κρούοντι) reinforce the unconditional fidelity of the Father’s listening ear. SR-GNT reads future passive ἀνοιγήσεται (matching v. 9; note B D read present ἀνοίγεται, while 𝔓⁴⁵ 𝔓⁷⁵ ℵ A C L W 𝔐 read future ἀνοιγήσεται)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now which father among you will the son ask [for] a fish, and instead-of a fish he will hand him a serpent?",
+      "literary": "What father among you, if his son asks for a fish, will hand him a snake instead of a fish?",
+      "dynamic": "Which father among you would hand his son a snake when the boy asks for a fish,",
+      "exegetical_note": "Important textual variant: SR-GNT follows 𝔓⁴⁵, 𝔓⁷⁵, and B in reading the tighter twofold Lukan pair—fish vs. snake (v. 11) and egg vs. scorpion (v. 12)—without the bread-vs.-stone pair. Most later witnesses (ℵ A C D L W 𝔐) insert ἄρτον, μὴ λίθον ἐπιδώσει αὐτῷ; ἢ καί (‘[asks for] bread, will he hand him a stone? Or also...’), assimilating Luke to Matt 7:9. Notice the visual irony: a wriggling water-snake or eel resembles a fish, and a coiled pale scorpion resembles an egg."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Or also [if] he will ask [for] an egg, will he hand him a scorpion?",
+      "literary": "Or if he asks for an egg, will he hand him a scorpion?",
+      "dynamic": "or hand him a scorpion if he asks for an egg?",
+      "exegetical_note": "Earliest Alexandrian witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) read brisk paratactic ἢ καὶ αἰτήσει ᾠόν, ἐπιδώσει αὐτῷ σκορπίον; without conditional ἐάν or interrogative μή, whereas Byzantine 𝔐 (A C D W) smooths the syntax to Ἢ καὶ ἐὰν αἰτήσῃ ᾠόν, μὴ ἐπιδώσει αὐτῷ σκορπίον;"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-11-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "If therefore you yourselves, being evil, know [how] to give good gifts to your children, by how much more will the Father, the [One] from heaven, give [the] Holy Spirit to those asking him?’",
+      "literary": "If you then, evil though you are, know how to give good gifts to your children, how much more will the Father from heaven grant the Holy Spirit to those who ask him?’",
+      "dynamic": "So if you, flawed and sinful as you are, still know how to give good gifts to your children, how much more surely will your Father in heaven give the Holy Spirit to those who ask him?’",
+      "exegetical_note": "The dramatic Lukan climax of the entire prayer discourse: whereas Matt 7:11 concludes with ‘good things’ (ἀγαθά), Luke specifies the supreme eschatological gift—anarthrous Πνεῦμα Ἅγιον (‘the Holy Spirit’, locked glossary term; note 𝔓⁴⁵ (with minor early witnesses) reads πνεῦμα ἀγαθόν, while 𝔓⁷⁵ ℵ A B C D L W 𝔐 unite on Πνεῦμα Ἅγιον). Idiomatic ὁ Πατὴρ ὁ ἐξ οὐρανοῦ (‘the Father from heaven’) emphasizes the divine source from which the Spirit is poured out (cf. 24:49; Acts 2:33). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was casting-out a mute demon; and it came-to-be when the demon had gone-out, the mute [man] spoke, and the crowds marveled.",
+      "literary": "Now he was casting out a demon that was mute. When the demon had gone out, the mute man spoke, and the crowds were amazed.",
+      "dynamic": "On another occasion Jesus was driving out a demon that had made a man unable to speak. Once the demon left, the man began to speak, and the crowds marveled.",
+      "exegetical_note": "Periphrastic imperfect ἦν ἐκβάλλων (‘was casting out’, locked exorcism verb) sets the stage for the Beelzebul controversy. Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ* B L) read concise δαιμόνιον κωφόν (‘a mute demon’, i.e., causing muteness), whereas Byzantine 𝔐 (A C D W) expands to δαιμόνιον, καὶ αὐτὸ ἦν κωφόν (‘a demon, and it was mute’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet some of them said, ‘By Beelzebul, the ruler of the demons, he casts-out the demons.’",
+      "literary": "But some of them said, ‘It is by Beelzebul, the ruler of the demons, that he casts out demons.’",
+      "dynamic": "Yet some in the crowd said, ‘He is driving out demons only through Beelzebul, the prince of demons!’",
+      "exegetical_note": "Unable to deny the visible liberation, hostile skeptics malign its source as Βεελζεβούλ (probably from Hebrew בַּעַל זְבוּל ‘Lord of the lofty dwelling / house’, punning on Ekron’s deity Baal-zebub in 2 Kgs 1:2 and echoed in Jesus’s ‘house’ imagery in vv. 17, 21, 24). SR-GNT retains the article τῷ before ἄρχοντι (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L; Byzantine 𝔐 omits τῷ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And others, testing [him], were seeking from him a sign out of heaven.",
+      "literary": "Others, to test him, kept demanding from him a sign from heaven.",
+      "dynamic": "Still others, hoping to trap him, demanded a miraculous sign straight from the sky.",
+      "exegetical_note": "Conative imperfect ἐζήτουν (‘kept seeking / demanding’) pairs testing hostility (πειράζοντες) with locked σημεῖον (‘authenticating cosmic sign from heaven’, answered later in vv. 29–32). Byzantine 𝔐 reorders παρ’ αὐτοῦ before ἐζήτουν."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet he himself, knowing their thoughts, said to them, ‘Every kingdom [reign] having been divided against itself is laid-waste, and house upon house falls.",
+      "literary": "But Jesus, knowing their thoughts, said to them, ‘Every kingdom divided against itself is laid waste, and house falls upon house.",
+      "dynamic": "Knowing exactly what they were thinking, Jesus replied, ‘Any kingdom torn apart by civil war ends in ruin, and house collapses upon house.",
+      "exegetical_note": "Luke’s vivid phrase καὶ οἶκος ἐπὶ οἶκον πίπτει (‘and house falls upon house’—either a household divided against itself or one collapsing house toppling its neighbor in chain-reaction ruin) exposes the absurdity of Satan warring against his own forces. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now if Satan also was divided against himself, how will his kingdom [reign] stand? Because you say [that] by Beelzebul I cast-out the demons.",
+      "literary": "And if Satan also is divided against himself, how will his kingdom stand? For you say that I cast out demons by Beelzebul.",
+      "dynamic": "So if Satan is fighting against himself, how could his kingdom possibly survive? I ask because you claim I drive out demons by Beelzebul.",
+      "exegetical_note": "Jesus explicitly equates Beelzebul with locked ὁ Σατανᾶς (‘Satan’, the personal cosmic adversary) and uses a first-class condition (Εἰ ... διεμερίσθη, assuming their premise for the sake of argument) to demolish their slander. SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet if I myself by Beelzebul cast-out the demons, your sons—by whom do they cast [them] out? Because-of this, they themselves will be your judges.",
+      "literary": "Now if I cast out demons by Beelzebul, by whom do your own sons cast them out? Therefore they themselves will be your judges.",
+      "dynamic": "And if I drive out demons by Beelzebul, by whose power do your own Jewish exorcists drive them out? They themselves will stand as your judges!",
+      "exegetical_note": "Semitic expression οἱ υἱοὶ ὑμῶν (‘your sons’, i.e., Jewish exorcists from the Pharisees’ and critics’ own ranks, cf. Acts 19:13; Josephus Ant. 8.45–48) turns their double standard back on them. Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) place emphatic αὐτοί first (αὐτοὶ ὑμῶν κριταὶ ἔσονται), whereas Byzantine 𝔐 reorders to κριταὶ ὑμῶν αὐτοὶ ἔσονται."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet if by [the] finger of God I myself cast-out the demons, then the kingdom [reign] of God has-already-come upon you!",
+      "literary": "But if it is by the finger of God that I cast out demons, then the kingdom of God has already come upon you!",
+      "dynamic": "But if I drive out demons by the very finger of God, then God’s kingdom has already broken in upon you!",
+      "exegetical_note": "Landmark verse of realized eschatology! Where Matt 12:28 reads ‘by the Spirit of God’, Luke preserves the vivid Exodus metaphor ἐν δακτύλῳ Θεοῦ (‘by the finger of God’—the exact exclamation of Pharaoh’s stunned magicians in Exod 8:19 [8:15 LXX], Δάκτυλος θεοῦ ἐστιν τοῦτο, and the finger inscribing Sinai’s tablets in Exod 31:18!). Aorist ἔφθασεν (‘has arrived / overtaken you ahead of expectation’) proves that Jesus’s exorcisms are the inaugural arrival of locked ἡ Βασιλεία τοῦ Θεοῦ. Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) include emphatic ἐγώ before ἐκβάλλω (omitted by Byzantine 𝔐)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Whenever the strong [man], fully-armed, guards his own palace-courtyard, his possessions are in peace;",
+      "literary": "When a strong man, fully armed, guards his own palace, his possessions are safe;",
+      "dynamic": "When a strong warrior, fully armed, stands guard over his own fortress, his possessions stay secure.",
+      "exegetical_note": "Mini-parable of spiritual warfare: perfect passive participle καθωπλισμένος (‘clad in full battle armor’, NT hapax) depicts Satan guarding his αὐλή (‘fortified courtyard / palace’) and τὰ ὑπάρχοντα (‘possessions / captives’) in unchallenged sway (ἐν εἰρήνῃ). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "yet as-soon-as [one] stronger than him, having come-upon [him], conquers him, he takes-away his full-armor upon which he had relied, and distributes his spoils.",
+      "literary": "but when one stronger than he attacks and overpowers him, he strips away the full armor in which he trusted and divides his plunder.",
+      "dynamic": "But when someone stronger attacks and defeats him, the victor strips away the armor he trusted in and hands out the plunder.",
+      "exegetical_note": "Directly echoes Isaiah 49:24–25 and 53:12 LXX (the Servant dividing the spoils of the mighty) alongside John the Baptist’s heraldic title for Jesus—‘the One stronger than I’ (ὁ ἰσχυρότερός μου, Luke 3:16). Notice πανοπλία (‘complete suit of armor’, cf. Eph 6:11, 13) and pluperfect ἐπεποίθει (‘had put his settled trust in’). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ* B D L) read anarthrous ἰσχυρότερος (‘one stronger’), whereas Byzantine 𝔐 (A C W) inserts article ὁ."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] not being with me is against me, and the [one] not gathering with me scatters.",
+      "literary": "The one who is not with me stands against me, and the one who does not gather with me scatters.",
+      "dynamic": "Anyone who does not stand with me is working against me, and anyone who does not gather with me is scattering the flock.",
+      "exegetical_note": "In cosmic conflict between God’s reign and Satan’s fortress, neutrality is impossible—complementary to 9:50 (which protected a genuine exorcist acting in Jesus’s name). Verbs συνάγων (‘gathering harvest/sheep’) and σκορπίζει (‘scatters’) evoke Israel’s eschatological ingathering. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Whenever the unclean spirit goes-out from the person, it passes-through waterless places seeking rest, and not finding [any], says, “I will return to my house from-where I went-out.”",
+      "literary": "When an unclean spirit has gone out of a person, it wanders through waterless regions looking for rest; and finding none, it says, “I will return to my house from which I came.”",
+      "dynamic": "When an impure spirit leaves someone, it roams across barren, waterless wilderness looking for a resting place. Finding none, it says, “I will go back to the home I left.”",
+      "exegetical_note": "Locked phrase τὸ ἀκάθαρτον πνεῦμα (‘the unclean spirit’) reflects ancient Jewish lore associating desert wastelands (ἀνύδρων τόπων, cf. Isa 13:21; 34:14) with demonic habitation. The warning confronts a generation swept clean of overt evil yet refusing to welcome God’s sovereign occupancy. SR-GNT and 𝔐 agree verbatim (note 𝔓⁴⁵ has a lacuna at 11:27)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having come, it finds [it] having-been-swept and having-been-put-in-order.",
+      "literary": "And when it arrives, it finds the house swept clean and put in order.",
+      "dynamic": "When it arrives, it finds the house freshly swept and neatly arranged.",
+      "exegetical_note": "Twin perfect passive participles σεσαρωμένον (‘swept clean’) and κεκοσμημένον (‘put in trim order / furnished’) depict moral tidiness without the indwelling presence of the Stronger One—unlike Matt 12:44, Luke omits σχολάζοντα (‘unoccupied’) in earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ* B L 𝔐, though ℵ² C add it from Matthew)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then it goes and takes-along seven other spirits more-wicked than itself, and having entered, they dwell there; and the last [states] of that person become worse than the first.’",
+      "literary": "Then it goes and brings seven other spirits more wicked than itself, and they enter and settle there; and the final condition of that person becomes worse than the first.’",
+      "dynamic": "Then it goes off and brings back seven other spirits even more wicked than itself, and they move in and live there—leaving that person far worse off at the end than at the start.’",
+      "exegetical_note": "Compound κατοικεῖ (‘take up permanent residence’) seals the tragic outcome of halfway reform without covenant allegiance to Jesus. Earliest witnesses (𝔓⁷⁵ ℵ B L) place emphatic ἑπτά at the end of the phrase (ἕτερα πνεύματα πονηρότερα ἑαυτοῦ ἑπτά) and read εἰσελθόντα (‘having entered’), whereas Byzantine 𝔐 (A C D W) puts ἑπτά first and reads ἐλθόντα (‘having come’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it came-to-be while he was saying these-things, a certain woman from the crowd, having lifted-up [her] voice, said to him, ‘Blessed [favored] [is] the womb that bore you and breasts which you nursed!’",
+      "literary": "As he was saying these things, a woman from the crowd raised her voice and called out to him, ‘Blessed is the womb that bore you and the breasts that nursed you!’",
+      "dynamic": "While Jesus was speaking, a woman in the crowd raised her voice and called out, ‘Blessed is the mother who carried you in her womb and nursed you!’",
+      "exegetical_note": "A uniquely Lukan spontaneous beatitude (locked Μακαρία, echoing Elizabeth’s blessing of Mary in 1:42, 45) honors Jesus by praising his mother’s biological privilege. SR-GNT places φωνὴν before γυνή (𝔓⁷⁵ ℵ B L; Byzantine 𝔐 reorders γυνὴ φωνήν)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-11-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet he himself said, ‘Rather, blessed [favored] [are] those hearing the word of God and keeping [it]!’",
+      "literary": "But he replied, ‘Rather, blessed indeed are those who hear God’s word and guard it!’",
+      "dynamic": "‘Even more blessed,’ Jesus answered, ‘are those who listen to God’s word and faithfully put it into practice!’",
+      "exegetical_note": "Corrective particle Μενοῦν (‘Nay rather / Yes, and still more’, 𝔓⁴⁵ 𝔓⁷⁵ ℵ* B* L, vs. Byzantine intensified Μενοῦνγε) does not demean Mary—who is Luke’s premier model of hearing and keeping God’s word (1:38, 45; 2:19; 8:21)—but locates true blessedness in faithful obedience rather than mere physical kinship. Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ* B L) end crisply at καὶ φυλάσσοντες without object pronoun αὐτόν (supplied by Byzantine 𝔐)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now as the crowds were thronging-together, he began to say, ‘This generation is an evil generation; it seeks a sign, and a sign will not be given to it except the sign of Jonah.",
+      "literary": "As the crowds pressed in even closer, he began to say, ‘This generation is an evil generation; it demands a sign, yet no sign will be given to it except the sign of Jonah.",
+      "dynamic": "As the crowds swelled around him, Jesus began to speak: ‘This is a wicked generation! It keeps demanding a miraculous sign, yet no sign will be given to it except the sign of Jonah.",
+      "exegetical_note": "Answering the hostile sign-seekers of v. 16, Jesus refuses spectacle on demand (locked σημεῖον). Note NT hapax participle ἐπαθροιζομένων (‘piling / crowding in even more thickly’). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B D L) repeat emphatic γενεά (‘This generation is an evil generation’), read simple ζητεῖ, and end cleanly at Ἰωνᾶ, whereas Byzantine 𝔐 (A C W) drops the second γενεά, reads compound ἐπιζητεῖ, and adds τοῦ προφήτου (‘the prophet’, assimilating to Matt 12:39)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For just-as Jonah became a sign to the Ninevites, so also will the Son of Man be to this generation.",
+      "literary": "For just as Jonah became a sign to the people of Nineveh, so also will the Son of Man be to this generation.",
+      "dynamic": "Just as Jonah himself stood as a living sign to the people of Nineveh, so the Son of Man will stand as a sign to this generation.",
+      "exegetical_note": "Whereas Matt 12:40 specifies Jonah’s three days in the great fish, Luke leaves the focus on Jonah’s own person—rescued from the depths of death and preaching urgent repentance—as the living parallel to the Son of Man (locked title). Byzantine 𝔐 transposes σημεῖον ahead of τοῖς Νινευΐταις."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "A queen of [the] south will be raised in the judgment with the men of this generation and will condemn them, because she came from the ends of the earth to hear the wisdom of Solomon—and behold, [something] greater than Solomon [is] here!",
+      "literary": "The Queen of the South will be raised at the judgment with the people of this generation and condemn them, because she came from the ends of the earth to hear the wisdom of Solomon—and behold, something greater than Solomon is here!",
+      "dynamic": "On judgment day, the Queen of the South will stand up alongside this generation and condemn it, for she traveled from the farthest corners of the earth just to listen to Solomon’s wisdom—and look, someone greater than Solomon is standing right here!",
+      "exegetical_note": "The Gentile Queen of Sheba (1 Kgs 10:1–10) rises in the resurrection courtroom (divine passive ἐγερθήσεται, locked ἐγείρω) to indict Israel’s refusal of Jesus. Notice the striking neuter comparative πλεῖον Σολομῶνος (‘something more/greater than Solomon’—encompassing Jesus’s person, wisdom, and inaugurating kingdom). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Men of Nineveh will stand-up in the judgment with this generation and will condemn it, because they repented [changed-mind] at the proclamation of Jonah—and behold, [something] greater than Jonah [is] here!",
+      "literary": "The men of Nineveh will rise up at the judgment with this generation and condemn it, because they repented at Jonah’s proclamation—and behold, something greater than Jonah is here!",
+      "dynamic": "The citizens of Nineveh will rise up at the judgment alongside this generation and condemn it, because they repented when they heard Jonah’s proclamation—and look, someone greater than Jonah is right here!",
+      "exegetical_note": "Israel’s ancient Assyrian enemies put an unbelieving generation to shame by responding in repentance (μετενόησαν, locked glossary) to Jonah’s brief κήρυγμα (‘heralded proclamation’, cognate with locked κηρύσσω). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ A B C D L W) read gentilic Νινευῖται (‘Ninevites’), whereas Byzantine 𝔐 reads indeclinable city-name Νινευΐ."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "No one, having lit a lamp, puts [it] into a cellar nor under the grain-measure, but upon the lampstand, so-that those entering-in may see the light.",
+      "literary": "No one after lighting a lamp puts it in a cellar or under a grain basket, but on a lampstand, so that those who enter may see the light.",
+      "dynamic": "Nobody lights an oil lamp and hides it down in a cellar or under a measuring basket; they set it up on a lampstand so that everyone walking in can see the light.",
+      "exegetical_note": "Jesus’s ministry is not hidden in obscurity—it shines openly like an oil lamp on its stand; the blindness lies in the onlooker’s eye (vv. 34–36). Noun κρύπτη (NT hapax, ‘vaulted cellar / concealed recess’) pairs with μόδιος (‘dry grain-measure basket holding roughly nine liters’). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B D L) omit δέ after Οὐδείς and read τὸ φῶς (‘the light’), whereas Byzantine 𝔐 (A C W) inserts δέ and substitutes rare literary τὸ φέγγος (‘the radiance’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The lamp of the body is your eye. Whenever your eye is single [healthy], your whole body also is full-of-light; yet as-soon-as it is evil [diseased], your body also [is] full-of-darkness.",
+      "literary": "Your eye is the lamp of your body. When your eye is sound, your whole body is full of light; but when it is bad, your body is also full of darkness.",
+      "dynamic": "Your eye serves as the lamp for your entire body. When your eye is clear and healthy, your whole self is flooded with light; but when your eye is diseased and clouded, your whole life sits in darkness.",
+      "exegetical_note": "Ancient physiology viewed the eye as the portal letting light into the body, while Hebrew idiom paired ‘single / clear eye’ (ἁπλοῦς, ‘sound / undivided / generous’) against ‘evil eye’ (πονηρός, ‘diseased / stingy / suspicious’, cf. Deut 15:9; Prov 23:6). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B D L) include σου after the first ὀφθαλμός and omit οὖν after Ὅταν (Byzantine 𝔐 omits σου and inserts οὖν)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Watch therefore, lest the light that [is] in you is darkness.",
+      "literary": "Take care therefore that the light within you is not actually darkness.",
+      "dynamic": "So watch yourself carefully, to be sure that what you think is light inside you is not really darkness!",
+      "exegetical_note": "Indicative ἐστίν after μή (‘see to it whether—as I fear—the supposed light in you is in fact darkness!’) delivers a piercing warning against religious self-deception that mistakes its own prejudices for enlightenment. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-11-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "If therefore your whole body [is] full-of-light, not having any dark part, it will be wholly full-of-light, as when the lamp with its bright-gleam illuminates you.’",
+      "literary": "If then your whole body is full of light, with no part of it dark, it will be wholly radiant, as when a lamp shines upon you with its bright beam.’",
+      "dynamic": "If your whole life is open to the light, with no dark shadow left inside, you will shine through and through, just as when a lamp bathes you in its bright glow.’",
+      "exegetical_note": "Unique to Luke, this luminous climax closes the discourse with a shimmering word-picture: noun ἀστραπή (‘flash / bright beam of a lamp’) promises undivided radiance to those who receive Jesus’s revelation without hidden resistance (note D and Old Latin omit v. 36 due to its tautological appearance, while 𝔓⁴⁵ 𝔓⁷⁵ ℵ A B C L W 𝔐 firmly preserve it; Byzantine 𝔐 reverses μέρος τι to τι μέρος)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when he had spoken, a Pharisee asks him that he might dine at his [house]; and having entered, he reclined-at-table.",
+      "literary": "When he had finished speaking, a Pharisee invited him to dine with him; so Jesus went in and reclined at table.",
+      "dynamic": "As soon as Jesus finished speaking, a Pharisee invited him over for a midday meal, so Jesus went inside and took his place at the table.",
+      "exegetical_note": "Rare Lukan historical present ἐρωτᾷ (‘asks / invites’, preserved in OAV and converted to natural past tense in OLV/ODV per Charter Rule 1; attested by 𝔓⁴⁵ 𝔓⁷⁵ ℵ B L, whereas Byzantine 𝔐 with A C D W smooths to imperfect ἠρώτα and adds indefinite τις). Verb ἀριστήσῃ denotes the mid-morning/midday meal (ἄριστον, cf. v. 38)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet the Pharisee, having seen, marveled that he did not first wash-ritually before the midday-meal.",
+      "literary": "The Pharisee was astonished to see that he did not first perform the ritual washing before the meal.",
+      "dynamic": "His Pharisee host was shocked when he noticed that Jesus had not first gone through the ceremonial hand-washing before eating.",
+      "exegetical_note": "Verb ἐβαπτίσθη (‘washed / dipped ritually’, cf. Mark 7:3–4) refers not to hygiene or Christian baptism, but to the Pharisaic oral halakha extending priestly washing rules (Exod 30:19–21) to ordinary meals so lay Israelites could eat in priestly purity. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the Lord said to him, ‘Now you Pharisees cleanse the outside of the cup and of the dish, yet the inside of you is-full of greed [plunder] and wickedness.",
+      "literary": "Then the Lord said to him, ‘Now you Pharisees clean the outside of the cup and the dish, yet inside you are full of greed and wickedness.",
+      "dynamic": "The Lord replied to him, ‘You Pharisees carefully polish the outside of the cup and the platter, while on the inside you yourselves are brimming with greed and wickedness!",
+      "exegetical_note": "Notice the biting shift in Luke’s metaphor: not merely the inside of the dishes, but τὸ δὲ ἔσωθεν ὑμῶν (‘the inside of you yourselves!’) overflows with ἁρπαγή (‘rapacious greed / extortion’) and πονηρία (‘moral malice’). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Fools! Did not the [One] having made the outside make the inside also?",
+      "literary": "You fools! Did not the One who made the outside make the inside as well?",
+      "dynamic": "How foolish you are! Did not God, who crafted the outside, craft the inside too?",
+      "exegetical_note": "Vocative Ἄφρονες (‘senseless / foolish ones’, cf. 12:20) appeals to creation theology: because God is Creator of both outer body and inner heart, ritual scrupulosity divorced from inward integrity mocks the Maker. SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Nevertheless, give as alms the [things] inside, and behold, all-things are clean to you!",
+      "literary": "Rather, give as alms what is within, and behold, everything will be clean for you!",
+      "dynamic": "Instead, give generously to the poor from what is inside, and look—everything will be clean for you!",
+      "exegetical_note": "Participle τὰ ἐνόντα (‘the things within’) carries a rich double resonance: concretely, the food and wealth filling their cups and bowls; morally, the inner generosity of heart—turning grasping greed (v. 39) into compassionate almsgiving (ἐλεημοσύνην, echoing Dan 4:27; Prov 16:6; Tob 12:9). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But woe to you, the Pharisees! Because you tithe the mint and the rue and every garden-herb, and pass-by the justice and the love of God. Yet these-things it-was-necessary [ought] to do, and those not to leave-undone.",
+      "literary": "But woe to you Pharisees! For you tithe mint and rue and every garden herb, yet you bypass justice and the love of God. Yet these it was necessary to do, without leaving the others undone.",
+      "dynamic": "How terrible for you Pharisees! You carefully measure out a tenth of your mint, your rue, and every tiny garden herb, yet you walk right past justice and the love of God. You should have practiced these weighty things without neglecting the others.",
+      "exegetical_note": "First of three woes to the Pharisees (vv. 42–44): scrupulous tithing even of wild backyard herbs like ἡδύοσμον (‘mint’) and NT hapax πήγανον (‘rue’, a bitter medicinal herb not even mandated by the Mishnah) while bypassing τὴν κρίσιν καὶ τὴν ἀγάπην τοῦ Θεοῦ (‘justice and the love of God’, echoing Mic 6:8). Notice locked ἔδει (‘it was necessary / binding’). Earliest witnesses (𝔓⁷⁵ B* L) read infinitive παρεῖναι (‘to leave undone / omit’, from παρίημι), whereas Byzantine 𝔐 (A C D W; also ℵ) substitutes ἀφιέναι (assimilating to Matt 23:23) and omits δέ after Ταῦτα."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, the Pharisees! Because you love the chief-seat in the synagogues and the greetings in the marketplaces.",
+      "literary": "Woe to you Pharisees! For you love the seats of honor in the synagogues and respectful greetings in the marketplaces.",
+      "dynamic": "How terrible for you Pharisees! You crave the front seats of prestige in the synagogues and deferential greetings out in the town squares.",
+      "exegetical_note": "Second woe exposes status-craving piety: τὴν πρωτοκαθεδρίαν (‘the prominent front bench facing the congregation beside the Torah scroll chest’ in locked συναγωγαῖς) and public honorific titles in the ἀγοραῖς (‘marketplaces / public squares’). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you! Because you are like the unmarked tombs, and the people walking-about on-top do not know [it].’",
+      "literary": "Woe to you! For you are like unmarked graves, and people walk over them without ever knowing it.’",
+      "dynamic": "How terrible for you! You are like hidden, unmarked graves—people walk right over you without ever realizing they are being defiled.’",
+      "exegetical_note": "Third woe delivers biting irony to purity-obsessed Pharisees: contact with a grave incurred seven-day corpse impurity (Num 19:16), which is why graves were whitewashed before Passover (Matt 23:27); Luke’s sharper image (τὰ μνημεῖα τὰ ἄδηλα, ‘unseen / unmarked graves’) charges that their unseen inward corruption quietly defiles everyone who follows them! Important textual variant: earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B C L) read bare Οὐαὶ ὑμῖν, whereas Byzantine 𝔐 (A D W) expands with Matt 23:27’s refrain γραμματεῖς καὶ Φαρισαῖοι, ὑποκριταί (‘scribes and Pharisees, hypocrites’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now one of the legal-experts, having answered, says to him, ‘Teacher, saying these-things, you insult us also.’",
+      "literary": "Then one of the experts in the Law spoke up and said to him, ‘Teacher, in saying these things you insult us as well.’",
+      "dynamic": "At that, one of the legal scholars spoke up: ‘Teacher, when you say things like that, you are insulting us too!’",
+      "exegetical_note": "Second rare Lukan historical present in this dinner scene—λέγει (‘says’, preserved in OAV and converted to past tense ‘said’ in OLV/ODV per Charter Rule 1). The legal scholar (νομικός, locked Διδάσκαλε ‘Teacher’) objects to the sharp reproach (ὑβρίζεις, ‘you treat us with public outrage’), inadvertently inviting three targeted woes directly upon his own profession (vv. 46–52). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet he said, ‘To you also, the legal-experts, woe! Because you load people [with] burdens hard-to-bear, and you yourselves do not touch the burdens with one of your fingers.",
+      "literary": "He replied, ‘Woe to you experts in the Law as well! For you load people down with burdens hard to bear, yet you yourselves will not lift a single finger to touch those burdens.",
+      "dynamic": "Jesus answered, ‘How terrible for you experts in the Law as well! You pile crushing legal burdens onto other people’s backs, while refusing to lift even a single finger to help carry them.",
+      "exegetical_note": "First woe to the legal scholars (vv. 46–52) uses vivid pack-animal vocabulary: φορτίζετε ... φορτία δυσβάστακτα (‘pile oppressive loads onto’, contrasting with Jesus’s light yoke in Matt 11:30) and NT hapax προσψαύετε (‘even lightly touch’). SR-GNT and 𝔐 agree verbatim."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you! Because you build the tombs of the prophets, yet your fathers killed them.",
+      "literary": "Woe to you! For you build tombs for the prophets, yet it was your ancestors who killed them.",
+      "dynamic": "How terrible for you! You construct grand monuments for the prophets, when it was your own ancestors who murdered them.",
+      "exegetical_note": "Second woe exposes the morbid irony of venerating dead prophets with monumental tombs (such as the Herodian-era tombs in the Kidron Valley) while rejecting God’s living messenger standing at their table (note 𝔓⁴⁵ has a lacuna across 11:47–49). SR-GNT and Byzantine 𝔐 agree verbatim."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "So-then you bear-witness and give-full-approval to the deeds of your fathers, because they indeed killed them, yet you yourselves build [them].",
+      "literary": "Thus you bear witness and give your approval to the deeds of your ancestors, for they killed them, and you build their tombs.",
+      "dynamic": "In doing so, you testify that you endorse what your ancestors did: they killed the prophets, and you finish the job by building their graves!",
+      "exegetical_note": "Locked μαρτυρεῖτε (‘you testify / act as courtroom witnesses’) joins συνευδοκεῖτε (‘heartily approve’, the exact verb Luke later uses of Saul approving Stephen’s murder in Acts 8:1; 22:20!): building tombs completes the interment of prophetic voices. Earliest witnesses (𝔓⁷⁵ ℵ B D L) end with pungent ellipsis ὑμεῖς δὲ οἰκοδομεῖτε (‘and you build’), whereas Byzantine 𝔐 (A C W) supplies αὐτῶν τὰ μνημεῖα (‘their tombs’)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Because-of this also the wisdom of God said, “I will send into them prophets and apostles, and some of them they will kill and persecute,",
+      "literary": "Therefore the Wisdom of God also said, “I will send them prophets and apostles, some of whom they will kill and persecute,",
+      "dynamic": "That is why the Wisdom of God declared, “I will send them prophets and apostles, and they will murder some and persecute others,",
+      "exegetical_note": "Personified ἡ σοφία τοῦ Θεοῦ (‘the Wisdom of God’, echoing Prov 1:20–33 and 2 Chr 24:19 while bridging to Jesus himself as Wisdom’s voice in Matt 23:34) foretells the entire persecution storyline of Luke–Acts against locked προφήτας καὶ ἀποστόλους (‘prophets and apostles’). Earliest witnesses (𝔓⁷⁵ ℵ B D L) read simple διώξουσιν (‘persecute’), whereas Byzantine 𝔐 (A C W) intensifies to ἐκδιώξουσιν (‘chase out / drive away’)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "so-that the blood of all the prophets, the [blood] being-poured-out from [the] foundation of [the] world, may be required from this generation—",
+      "literary": "so that this generation may be held accountable for the blood of all the prophets shed since the foundation of the world,",
+      "dynamic": "so that this very generation will be called to account for the blood of every prophet shed since the world began—",
+      "exegetical_note": "Forensic passive ἐκζητηθῇ (‘be sought out / demanded in blood-reckoning’, echoing Gen 9:5; 2 Chr 24:22 LXX) marks this climactic generation (which rejects the Messiah himself) as inheriting the accumulated guilt of prophetic martyrdom. Note 𝔓⁴⁵ resumes extant text here at 11:50; SR-GNT reads Hellenistic present passive participle ἐκχυννόμενον (double nu, matching Byzantine 𝔐)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "from [the] blood of Abel unto [the] blood of Zechariah, the [one] having perished between the altar and the house.” Yes, I say to you, it will be required from this generation!",
+      "literary": "from the blood of Abel to the blood of Zechariah, who perished between the altar and the sanctuary.” Yes, I tell you, it will be required of this generation!",
+      "dynamic": "from the blood of Abel all the way to the blood of Zechariah, who was struck down between the altar and the sanctuary.” Yes, I tell you, this generation will answer for it all!",
+      "exegetical_note": "A canonical A-to-Z span across the Hebrew Scriptures: from Abel, the first innocent martyr in Genesis (Gen 4:8–10), to the priest-prophet Zechariah son of Jehoiada, stoned in the Temple court in 2 Chronicles 24:20–22—the final book of the traditional Hebrew canon—whose dying prayer was ‘May the LORD see and avenge [ἐκζητήσαι]!’ Noun οἶκος here designates the Temple sanctuary building (opposite the outer bronze altar of burnt offering). Earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) omit the article τοῦ before the first αἵματος (Byzantine 𝔐 inserts τοῦ)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Woe to you, the legal-experts! Because you took-away the key of knowledge; you yourselves did not enter, and those entering you hindered.’",
+      "literary": "Woe to you experts in the Law! For you have taken away the key of knowledge; you did not enter yourselves, and you hindered those who were trying to enter.’",
+      "dynamic": "How terrible for you experts in the Law! You have snatched away the key that unlocks true knowledge; you refused to walk through the door yourselves, and you blocked everyone who tried to enter!’",
+      "exegetical_note": "Third and final woe to the legal scholars indicts them as gatekeepers who locked out God’s people by hoarding τὴν κλεῖδα τῆς γνώσεως (‘the key of knowledge’—true understanding of Scripture pointing to God’s salvation, cf. Luke 1:77; 24:27, 45). Conative present participle τοὺς εἰσερχομένους (‘those attempting to enter’) sharpens the tragedy. SR-GNT reads Hellenistic aorist εἰσήλθατε vs. Byzantine classical εἰσήλθετε."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when he had gone-out from-there, the scribes and the Pharisees began fiercely to press-in [against him] and to cross-examine him about many-things,",
+      "literary": "When he went out from there, the scribes and the Pharisees began to press him fiercely and to interrogate him relentlessly about many things,",
+      "dynamic": "When Jesus left the house, the teachers of the Law and the Pharisees began to hound him furiously, bombarding him with hostile questions on subject after subject,",
+      "exegetical_note": "Intense hunting and interrogation metaphors close the chapter: δεινῶς ἐνέχειν (‘hold a bitter grudge / press relentlessly’) and NT hapax ἀποστοματίζειν (‘ply with rapid-fire oral quizzing to provoke an incriminating slip’). Major textual variant: earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B C L) open with Κἀκεῖθεν ἐξελθόντος αὐτοῦ (‘And when he went out from there’), marking his departure from the Pharisee’s house, whereas Byzantine 𝔐 (A D W) reads Λέγοντος δὲ αὐτοῦ ταῦτα πρὸς αὐτούς (‘And as he was saying these things to them’)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "LUK-11-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "lying-in-ambush for him to hunt-down something out of his mouth.",
+      "literary": "lying in ambush to catch something from his own mouth.",
+      "dynamic": "laying a trap to catch him in something from his own mouth.",
+      "exegetical_note": "Vivid hunter’s imagery pairs ἐνεδρεύοντες (‘setting an ambush’, cf. Acts 23:21) with NT hapax θηρεῦσαι (‘to hunt down / snare like wild game’). Textual note: earliest witnesses (𝔓⁴⁵ 𝔓⁷⁵ ℵ B L) read the stark, concise eight-word clause without explanatory expansions, whereas Byzantine 𝔐 (A C W) inserts ζητοῦντες (‘seeking’) before θηρεῦσαι and appends ἵνα κατηγορήσωσιν αὐτοῦ (‘so that they might accuse him’)."
+    }
+  ]
+}

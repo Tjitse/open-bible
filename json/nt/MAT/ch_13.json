@@ -1,0 +1,650 @@
+{
+  "book_code": "MAT",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "MAT-13-P1",
+      "title": "The Parable of the Sower by the Sea",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "MAT-13-P2",
+      "title": "The Purpose of Parables and the Prophecy of Isaiah",
+      "start_verse": 10,
+      "end_verse": 17
+    },
+    {
+      "id": "MAT-13-P3",
+      "title": "The Meaning of the Parable of the Sower",
+      "start_verse": 18,
+      "end_verse": 23
+    },
+    {
+      "id": "MAT-13-P4",
+      "title": "The Parable of the Wheat and the Weeds",
+      "start_verse": 24,
+      "end_verse": 30
+    },
+    {
+      "id": "MAT-13-P5",
+      "title": "The Parables of the Mustard Seed and the Yeast",
+      "start_verse": 31,
+      "end_verse": 33
+    },
+    {
+      "id": "MAT-13-P6",
+      "title": "Fulfillment of Prophecy Through Parables",
+      "start_verse": 34,
+      "end_verse": 35
+    },
+    {
+      "id": "MAT-13-P7",
+      "title": "The Explanation of the Parable of the Weeds",
+      "start_verse": 36,
+      "end_verse": 43
+    },
+    {
+      "id": "MAT-13-P8",
+      "title": "The Hidden Treasure and the Priceless Pearl",
+      "start_verse": 44,
+      "end_verse": 46
+    },
+    {
+      "id": "MAT-13-P9",
+      "title": "The Parable of the Dragnet and Treasures New and Old",
+      "start_verse": 47,
+      "end_verse": 52
+    },
+    {
+      "id": "MAT-13-P10",
+      "title": "Rejection in Jesus’s Hometown",
+      "start_verse": 53,
+      "end_verse": 58
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "In that day, Jesus, having-gone-out from the house, was-sitting beside the sea.",
+      "literary": "That same day Jesus went out of the house and sat beside the sea.",
+      "dynamic": "Later that very day, Jesus left the house and sat down along the shore of the lake.",
+      "exegetical_note": "Links the Parable Discourse directly to the controversies of ch. 12 (‘that same day’, cf. 12:46). Imperfect ἐκάθητο (‘was sitting’) signals the formal seated posture of a Jewish teacher (cf. 5:1). Textual note: SR-GNT omits conjunction δέ and preposition ἀπό (reading bare genitive of separation ἐξελθὼν ... τῆς οἰκίας, ℵ B), whereas the Byzantine text supplies both (Ἐν δὲ τῇ ἡμέρᾳ ... ἀπὸ τῆς οἰκίας, C D L W Θ 𝔐)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And great crowds were-gathered toward him, so-that he, having-stepped into [a] boat, sat-down, and all the crowd stood upon the beach.",
+      "literary": "Such large crowds gathered around him that he stepped into a boat and sat down, while the whole crowd stood along the shore.",
+      "dynamic": "Huge crowds pressed in around him, so he climbed into a boat and sat offshore while the entire multitude stood listening along the beach.",
+      "exegetical_note": "Pluperfect εἱστήκει acts as a stative imperfect (‘was standing’). Sheltered coves along Galilee’s northwestern shore created natural acoustic amphitheaters over calm water. Textual note: SR-GNT reads anarthrous εἰς πλοῖον (‘into a boat’, ℵ B C D), whereas the Byzantine text inserts the article εἰς τὸ πλοῖον (‘into the boat’, assimilating to Mark 4:1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he spoke to them many-things in parables [comparisons], saying, ‘Behold, the [one] sowing went-out to sow.",
+      "literary": "He spoke many things to them in parables, saying, ‘Look, the sower went out to sow.",
+      "dynamic": "He taught them many lessons through parables, beginning with this one: ‘Look, a farmer went out to scatter seed across his field.",
+      "exegetical_note": "Opens Matthew’s great Parable Discourse (locked lemmas παραβολή ‘parable [comparison]’ and ἰδού ‘Behold’). Articular genitive infinitive τοῦ σπείρειν expresses clear purpose (‘in order to sow’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in his sowing, some [seeds] fell beside the road, and the birds came and devoured them.",
+      "literary": "As he sowed, some seeds dropped along the footpath, and the birds came and devoured them.",
+      "dynamic": "As he cast the seed, some landed along the hard-packed footpath, and birds swooped down and devoured it.",
+      "exegetical_note": "Locked lemma ὁδός (‘road / path’). In first-century Galilee, narrow public footpaths ran directly across unenclosed grain plots; broadcast seed landing on trodden soil remained exposed for flocks of wild birds."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And other [seeds] fell upon the rocky-places, where it did not have much soil, and immediately it sprang-up because-of the not having depth of soil;",
+      "literary": "Other seeds fell on rocky ground, where they did not have much soil, and at once they sprang up because the soil had no depth;",
+      "dynamic": "Other seed fell on thin, rocky patches with barely any topsoil. It sprouted right away because the earth was so shallow,",
+      "exegetical_note": "Locked lemma εὐθέως (‘immediately / at once’). Limestone shelves just beneath thin Galilean topsoil warmed quickly, causing rapid germination with no room for deep root systems."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "but [the] sun having-risen, it was-scorched, and because-of the not having root, it was-withered.",
+      "literary": "yet when the sun rose, they were scorched, and because they had no root, they withered away.",
+      "dynamic": "but once the fierce sun climbed high, the shoots were scorched, and without roots they dried up and died.",
+      "exegetical_note": "Concise classical genitive absolute ἡλίου δὲ ἀνατείλαντος (‘when the sun rose’) tightens Mark 4:6’s paratactic clause; passive ἐξηράνθη (‘was withered / dried completely’) portrays rapid collapse under heat."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And other [seeds] fell upon the thorns, and the thorns came-up and choked them.",
+      "literary": "Other seeds dropped among thorns, and the thorns shot up and choked them.",
+      "dynamic": "Still other seed fell where thornbushes lay dormant; the thorns shot up and strangled the young stalks.",
+      "exegetical_note": "Deep-rooted perennial Palestinian thistles and brambles regenerate rapidly after plowing, crowding out grain stalks for water and sunlight (ἀπέπνιξαν, ‘choked off completely’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet other [seeds] fell upon the good soil and were-giving fruit—one indeed [a] hundred, and one sixty, and one thirty.",
+      "literary": "But other seeds fell on good soil and brought forth grain—some a hundredfold, some sixty, and some thirty.",
+      "dynamic": "Yet other seed fell into fertile soil and produced a rich harvest—yielding a hundred, sixty, or thirty times what was sown!",
+      "exegetical_note": "Imperfect ἐδίδου (‘kept yielding’) portrays sustained abundance. Whereas Mark 4:8 counts upward (30, 60, 100), Matthew opens with the breathtaking hundredfold return first (echoing Isaac’s blessed harvest in Gen 26:12) before descending to sixty and thirty—all extraordinary yields compared with typical ancient Galilean averages of seven- to tenfold."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAT-13-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The [one] having ears, let him keep-hearing.’",
+      "literary": "Let the one who has ears hear.’",
+      "dynamic": "Anyone with ears—really listen!’",
+      "exegetical_note": "Present imperative ἀκουέτω summons ongoing moral attentiveness. Textual note: SR-GNT reads terse Ὁ ἔχων ὦτα, ἀκουέτω (omitting infinitive ἀκούειν, ℵ* B L, likewise at 13:43), whereas the Byzantine text adds ἀκούειν (‘ears to hear’, C D W Θ 𝔐, harmonizing with 11:15 and Mark 4:9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-approached, the disciples said to him, ‘Because-of what in parables [comparisons] do you speak to them?’",
+      "literary": "Then the disciples came to him and asked, ‘Why do you speak to them in parables?’",
+      "dynamic": "Then the disciples came over and asked Jesus, ‘Why do you use parables when you speak to the crowds?’",
+      "exegetical_note": "Locked lemmas μαθητής (‘disciple’) and παραβολή (‘parable’). Notice the disciples’ question focuses directly on Jesus’s new pedagogical shift toward the crowds (‘to them’, αὐτοῖς) following the hardened opposition of ch. 12. Textual note: SR-GNT preserves Hellenistic aorist εἶπαν (ℵ B D) vs. Byzantine εἶπον."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-answered, he said to them, ‘Because to you it-has-been-given to know the mysteries [secrets] of the kingdom [reign] of the heavens, but to those [people] it has not been-given.",
+      "literary": "He answered them, ‘Because to you it has been given to know the mysteries of the kingdom of heaven, yet to them it has not been given.",
+      "dynamic": "He replied to them, ‘Because God has granted you the privilege of knowing the hidden secrets of the kingdom of heaven, whereas to them it has not been granted.",
+      "exegetical_note": "Locked lemma βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Perfect divine passive δέδοται (‘has been given’) underscores that kingdom perception is an abiding gift of divine grace. Plural τὰ μυστήρια (Danielic apocalyptic rāzîm, ‘divine counsels once hidden, now revealed’, Dan 2:18–47) contrasts with Mark 4:11’s singular τὸ μυστήριον."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For whoever has, it will-be-given to him and he will-be-made-to-abound; yet whoever does not have, even what he has will-be-taken-away from him.",
+      "literary": "For whoever has will be given more, and will have an abundance; yet whoever does not have, even what they have will be taken away from them.",
+      "dynamic": "Those who have will be given even more until they overflow; yet those who do not have will lose even the little they have.",
+      "exegetical_note": "A spiritual law of responsiveness (repeated in the Parable of the Talents, 25:29): receptive openness to initial revelation yields overflowing insight (future passive περισσευθήσεται), while stubborn rejection erodes even prior spiritual privilege."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Because-of this in parables [comparisons] to them I speak, because seeing they do not see, and hearing they do not hear nor do they understand.",
+      "literary": "For this reason I speak to them in parables: because seeing they fail to see, and hearing they fail to hear or understand.",
+      "dynamic": "That is why I teach them in parables—because they look right at things without truly seeing, and they hear the words without truly listening or understanding.",
+      "exegetical_note": "Locked lemma παραβολή (‘parable’). Crucially, whereas Mark 4:12 uses telic ἵνα (‘so that seeing they may not perceive’), Matthew employs causal ὅτι (‘because seeing they do not see’): the parables respond to an already hardened refusal of Jesus’s clear works and words."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "And there is-completely-fulfilled for them the prophecy of Isaiah, the [one] saying,\n“With hearing you will hear and by-no-means understand,\nand seeing you will see and by-no-means perceive.",
+      "literary": "And in them Isaiah’s prophecy is completely fulfilled, saying:\n“With hearing you will listen, yet never understand,\nand while looking you will see, yet never perceive.",
+      "dynamic": "In them the prophecy of Isaiah is coming completely true:\n“You will listen and listen, yet never grasp the meaning;\nyou will look and look, yet never truly see.",
+      "exegetical_note": "Compound ἀναπληροῦται (‘is filled up / completely fulfilled’, unique to this verse in the Gospels) introduces an exact LXX citation of Isa 6:9–10. Cognate dative Ἀκοῇ ἀκούσετε renders the Hebrew infinitive absolute (šāmôaʿ šimʿû, ‘keep on hearing’), paired with emphatic double negation οὐ μή (‘by no means / never’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "For the heart of this people was-made-fat [dull],\nand with [their] ears heavily they heard,\nand their eyes they shut-tight,\nlest-ever they should see with [their] eyes,\nand with [their] ears hear,\nand with [their] heart understand and turn-back,\nand I will heal them.”",
+      "literary": "For this people’s heart has grown thick and dull,\ntheir ears hear heavily,\nand their own eyes they have shut tight—\nlest with their eyes they should see,\nand with their ears hear,\nand with their heart comprehend and turn back,\nand I should heal them.”",
+      "dynamic": "For the heart of this people has grown calloused and thick,\ntheir ears can barely hear,\nand they have squeezed their own eyes shut—\notherwise their eyes might see,\ntheir ears might hear,\ntheir heart might understand and turn back to me,\nand I would heal them.”",
+      "exegetical_note": "Continues Isa 6:10 LXX verbatim (also cited at the climax of Acts 28:26–27). Strictly enforces locked lemmas καρδία (‘heart’, occurring twice), λαός (‘people’, Israel), and ἰάομαι (‘heal’). Notice the LXX shifts Isaiah’s Hebrew imperatives into active past culpability (‘they shut their own eyes’, ἐκάμμυσαν), underscoring human responsibility alongside divine judicial hardening."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet blessed [favored] [are] your eyes because they see, and your ears because they hear.",
+      "literary": "Yet blessed are your eyes, because they see, and your ears, because they hear.",
+      "dynamic": "How deeply blessed are your eyes, though, because they truly see—and your ears, because they truly hear!",
+      "exegetical_note": "Locked lemma μακάριος (‘blessed’). Emphatic fronted Ὑμῶν δέ (‘Yet as for your eyes!’) sets the receptive disciples in shining contrast to the calloused unbelief of Isa 6:9–10. Textual note: SR-GNT reads plural verb ἀκούουσιν with neuter plural τὰ ὦτα (ℵ B C D), whereas the Byzantine text restores classical Attic singular concord ἀκούει (L W Θ 𝔐)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "MAT-13-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For Amen [truly], I say to you that many prophets and righteous [people] longed to see what-things you are-seeing and did not see, and to hear what-things you are-hearing and did not hear.",
+      "literary": "For truly I tell you, many prophets and righteous ones yearned to behold what you are seeing and never saw it, and to listen to what you are hearing and never heard it.",
+      "dynamic": "I tell you the truth: many prophets and faithful people of old yearned to see what you are witnessing now and never saw it, and to hear what you are hearing and never heard it.",
+      "exegetical_note": "Locked lemmas ἀμήν (‘Amen [truly]’ / ‘truly’) and προφήτης (‘prophet’). Places the disciples at the turning point of redemptive history, beholding the messianic fulfillment that Israel’s ancient saints could only await from afar. Textual note: SR-GNT preserves Hellenistic first-aorist εἶδαν (ℵ B D) vs. Byzantine εἶδον."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You therefore, hear the parable [comparison] of the [one] who-sowed:",
+      "literary": "Listen then to the parable of the sower:",
+      "dynamic": "Now listen carefully to what the parable of the sower means:",
+      "exegetical_note": "Emphatic fronted Ὑμεῖς οὖν (‘You therefore’) contrasts the receptive disciples with the unhearing crowd; locked lemma παραβολή (‘parable’). Textual note: SR-GNT reads aorist participle τοῦ σπείραντος (‘of the one who sowed’, ℵ B), whereas the Byzantine text reads present participle τοῦ σπείροντος (‘of the sower’, C D L W Θ 𝔐)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Of everyone hearing the word of the kingdom [reign] and not understanding, the evil [one] comes and snatches-away what has-been-sown in his heart; this [one] is the [one] sown beside the road.",
+      "literary": "When anyone hears the word of the kingdom and does not understand it, the evil one comes and snatches away what has been sown in their heart; this is what was sown along the path.",
+      "dynamic": "Whenever someone hears the message of the kingdom and fails to take it in, the evil one swoops in and snatches away what was planted in their heart. That is the seed sown along the footpath.",
+      "exegetical_note": "Locked lemmas βασιλεία (‘kingdom’), καρδία (‘heart’), and ὁδός (‘road / path’). Notice Matthew calls the adversary ὁ πονηρός (‘the evil one’, matching 5:37; 6:13; 13:38), where Mark 4:15 reads ‘Satan’ and Luke 8:12 reads ‘the devil’. Perfect passive participle τὸ ἐσπαρμένον stresses that the word genuinely landed in the hearer’s heart before being snatched away (ἁρπάζει)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [one] sown upon the rocky-places, this [one] is the [one] hearing the word and immediately with joy receiving it;",
+      "literary": "As for what was sown on rocky ground, this is the one who hears the word and immediately receives it with joy,",
+      "dynamic": "The seed scattered on rocky soil represents the person who hears the message and immediately welcomes it with delight,",
+      "exegetical_note": "Locked lemma εὐθύς (‘immediately’). Vividly fuses the seed and the hearer (masculine ὁ ... σπαρείς, ‘the one sown’), showing that warm initial emotion without inward depth cannot withstand crisis."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "yet he does not have root in himself, rather he is temporary [short-lived]; and affliction or persecution having-arisen because-of the word, immediately he is-made-to-stumble.",
+      "literary": "yet has no root within and endures only for a little while; when hardship or persecution arises on account of the word, that person immediately stumbles.",
+      "dynamic": "but has no deep roots within and lasts only a short time. The moment trouble or persecution hits because of the message, that person quickly stumbles and falls away.",
+      "exegetical_note": "Locked lemma εὐθύς (‘immediately’). Adjective πρόσκαιρος means literally ‘lasting only for a season’; passive σκανδαλίζεται (‘is tripped up / made to fall away’) echoes the warning of 11:6."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the [one] sown into the thorns, this [one] is the [one] hearing the word, and the anxiety of the age and the deceitfulness of wealth choke the word, and it becomes unfruitful.",
+      "literary": "As for what was sown among the thorns, this is the one who hears the word, yet the anxieties of the age and the deceitfulness of wealth choke the word, and it proves unfruitful.",
+      "dynamic": "The seed dropped among thorns represents the person who hears the message, yet worldly worries and the empty allure of wealth strangle the word, leaving it completely fruitless.",
+      "exegetical_note": "Verb συμπνίγει (‘chokes tightly’) portrays two opposite spiritual hazards—anxious scarcity (μέριμνα, cf. 6:25–34) and seductive abundance (ἀπάτη τοῦ πλούτου, ‘the illusion of riches’)—both competing for undivided loyalty. Textual note: SR-GNT reads concise τοῦ αἰῶνος (‘of the age’, ℵ B D), whereas the Byzantine text adds demonstrative τούτου (‘of this age’, C L W Θ 𝔐)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "MAT-13-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet the [one] sown upon the good soil, this [one] is the [one] hearing the word and understanding [it], who indeed bears-fruit and produces—one [a] hundred, and one sixty, and one thirty.’",
+      "literary": "But as for what was sown on good soil, this is the one who hears the word and understands it, who indeed bears fruit and yields in one case a hundredfold, in another sixty, and in another thirty.’",
+      "dynamic": "Finally, the seed planted in fertile soil represents the person who hears the message and truly understands it. That person indeed bears a rich harvest—producing a hundred, sixty, or thirty times what was sown.’",
+      "exegetical_note": "Emphatic particle δή (‘indeed / unmistakably’) crowns Matthew’s distinctive hallmark of true discipleship: συνιείς (‘understanding’, reversing Isaiah 6:9’s blindness in vv. 13–15) expressed in active, abundant fruitfulness (καρποφορεῖ). Textual note: SR-GNT reads τὴν καλὴν γῆν, participle συνιείς, and neuter correlatives ὃ μέν ... ὃ δέ (ℵ B C), whereas the Byzantine text reads τὴν γῆν τὴν καλὴν, participle συνιών, and masculine correlatives ὁ μέν ... ὁ δέ (D L W Θ 𝔐)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Another parable [comparison] he set-before them, saying, ‘The kingdom [reign] of the heavens has-been-likened to [a] man who-sowed good seed in his field.",
+      "literary": "He set another parable before them, saying, ‘The kingdom of heaven may be compared to a man who sowed good seed in his field.",
+      "dynamic": "Jesus presented another parable to the crowd: ‘The kingdom of heaven is like a landowner who planted good seed in his field.",
+      "exegetical_note": "Unique to Matthew (vv. 24–30, explained in vv. 36–43). Locked lemmas παραβολή (‘parable’) and βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Verb παρέθηκεν (‘set before’, like food placed on a table) is Matthew’s evocative verb for offering parables (cf. v. 31). Textual note: SR-GNT reads aorist participle σπείραντι (‘who sowed’, ℵ B C D) vs. Byzantine present σπείροντι (‘sowing’, L W Θ 𝔐)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now while people were-sleeping, his enemy came and sowed-over weeds right-through the-middle of the wheat, and went-away.",
+      "literary": "But while everyone was sleeping, his enemy came, sowed weeds among the wheat, and slipped away.",
+      "dynamic": "Yet under cover of night while everyone lay asleep, his enemy crept in, scattered noxious weeds right over the wheat, and vanished.",
+      "exegetical_note": "Greek ζιζάνια designates bearded darnel (Lolium temulentum), a poisonous ryegrass virtually indistinguishable from true wheat while green, whose roots intertwine tightly with wheat roots until the grain heads mature; sowing darnel over a rival’s field was a known crime under Roman agricultural law (Digest 9.2.27.14). Textual note: SR-GNT reads precise compound ἐπέσπειρεν (‘over-sowed’, ℵ B C D) vs. Byzantine simplex ἔσπειρεν (L W Θ 𝔐)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now when the blade sprouted and produced fruit, then also the weeds appeared.",
+      "literary": "When the grain sprouted and formed heads, the weeds became visible as well.",
+      "dynamic": "When the wheat grew tall and began forming ears of grain, the weeds showed up right alongside it.",
+      "exegetical_note": "Noun χόρτος here denotes the green stalk/blade of young wheat; only when heading out into grain (καρπὸν ἐποίησεν) did the slender gray-black ears of darnel distinguish themselves unmistakably from golden wheat."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-approached, the slaves of the householder said to him, “Master, did you not sow good seed in your field? From-where then does it have weeds?”",
+      "literary": "So the householder’s slaves came to him and asked, “Sir, did you not sow good seed in your field? Where then have these weeds come from?”",
+      "dynamic": "The landowner’s slaves came to him and asked, “Sir, didn’t you plant good seed in your field? Where on earth did all these weeds come from?”",
+      "exegetical_note": "Locked lemmas δοῦλος (‘slaves’) and Κύριος (used here in its respectful parabolic/household register ‘Master / Sir’, never divine ‘Lord’). Compound οἰκοδεσπότης denotes the master of an agricultural estate."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, “An enemy man did this.” And the slaves say to him, “Do you wish then [that] having-gone-off, we should-gather them?”",
+      "literary": "He answered them, “An enemy has done this.” The slaves replied to him, “Then do you want us to go and pull them up?”",
+      "dynamic": "He told them, “An enemy is behind this.” “Would you like us to go out and pull them up?” the slaves asked.",
+      "exegetical_note": "Locked lemma δοῦλος (‘slaves’). Semitic appositional phrase Ἐχθρὸς ἄνθρωπος (‘an enemy man’) highlights personal hostile malice. Textual note: SR-GNT reads vivid parabolic present λέγουσιν (‘say’, preserved in OAV and shifted to past ‘replied’ in OLV/ODV) and deliberative aorist subjunctive συλλέξωμεν (ℵ B C D), whereas the Byzantine text reads aorist εἶπον and future indicative συλλέξομεν."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he says, “No, lest-ever, gathering the weeds, you uproot together-with them the wheat.",
+      "literary": "“No,” he replied, “for in gathering the weeds you might uproot the wheat along with them.",
+      "dynamic": "“No,” he answered, “because if you pull up the weeds now, you will tear out the wheat right along with them.",
+      "exegetical_note": "Textual note: SR-GNT preserves vivid parabolic present φησιν (‘says’, retained in OAV and rendered past ‘replied’ in OLV/ODV, ℵ B), whereas the Byzantine text smooths to imperfect ἔφη (C D L W Θ 𝔐). Because darnel and wheat roots entangle underground, premature weeding destroys the crop itself."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "MAT-13-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Let both grow-together until the harvest; and in [the] season of the harvest I will say to the reapers, ‘Gather first the weeds and bind them into bundles in-order to burn them up, yet the wheat gather into my barn.’”’",
+      "literary": "Let both grow together until the harvest; and at harvest time I will tell the reapers, ‘First collect the weeds and tie them in bundles to be burned, then gather the wheat into my barn.’”’",
+      "dynamic": "Let both grow side by side until the harvest arrives. When harvest time comes, I will instruct the harvesters: ‘First gather the weeds and tie them into bundles for the fire, then bring the wheat safely into my barn.’”’",
+      "exegetical_note": "Locked lemma ἀφίημι (aorist imperative Ἄφετε, ‘Let / Allow’). Note the three-tier embedded speech structure—Jesus quoting the estate owner quoting his future harvest command—and the sharp eschatological warning against premature human purging of the mixed community before God’s final harvest judgment (explained in vv. 39–43)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "MAT-13-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Another parable [comparison] he set-before them, saying, ‘The kingdom [reign] of the heavens is like [a] grain of mustard, which [a] man having-taken sowed in his field;",
+      "literary": "He set another parable before them, saying, ‘The kingdom of heaven is like a mustard seed that someone took and sowed in his field.",
+      "dynamic": "Jesus offered them another parable: ‘The kingdom of heaven is like a tiny mustard seed that a farmer took and planted in his field.",
+      "exegetical_note": "Locked lemmas παραβολή (‘parable’) and βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Black mustard (Brassica nigra) grew wild and cultivated in Galilee, prized as the proverbial emblem of tiny beginnings (cf. 17:20)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "MAT-13-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "which indeed is smallest of all the seeds, yet whenever it has-grown, it is larger than the garden-plants and becomes [a] tree, so-that the birds of the heaven come and pitch-dwellings in its branches.’",
+      "literary": "Though it is the smallest of all seeds, when it has grown it is larger than all garden plants and becomes a tree, so that the birds of the air come and make their nests in its branches.’",
+      "dynamic": "It is the smallest of all the seeds farmers plant, yet once it grows up, it towers over every garden plant and becomes a tree large enough for the birds of the sky to come and nest in its branches.’",
+      "exegetical_note": "Proverbial hyperbole (not botanical taxonomy) spotlights the staggering disproportion between the kingdom’s humble Galilean launch and its worldwide culmination. Closing phrase ‘the birds of heaven nest (κατασκηνοῦν) in its branches’ deliberately evokes the royal cosmic tree of Dan 4:12, 21 and Ezek 17:23; 31:6, symbolizing the nations finding shelter under God’s reign."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "MAT-13-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Another parable [comparison] he spoke to them: ‘The kingdom [reign] of the heavens is like leaven, which [a] woman having-taken hid-inside into three measures of flour, until [the] whole was-leavened.’",
+      "literary": "He told them another parable: ‘The kingdom of heaven is like leaven that a woman took and worked into three measures of flour until the entire batch was leavened.’",
+      "dynamic": "Then he told them another parable: ‘The kingdom of heaven is like yeast that a woman took and kneaded deep into three huge measures of flour until every bit of the dough had risen.’",
+      "exegetical_note": "Locked lemmas παραβολή (‘parable’) and βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Three seahs (σάτα τρία, roughly 36–40 liters or 50 pounds of flour—the exact festive quantity Sarah baked for the heavenly visitors in Gen 18:6!) could feed well over a hundred people, depicting the quiet, unstoppable, all-pervading transformation of God’s reign. Textual note: SR-GNT reads vivid compound ἐνέκρυψεν (‘hid inside / worked deeply into’, ℵ B C L) vs. Byzantine simplex ἔκρυψεν (D W Θ 𝔐)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "MAT-13-P6",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "All these-things Jesus spoke in parables [comparisons] to the crowds, and without [a] parable nothing was he speaking to them,",
+      "literary": "All these things Jesus taught the crowds in parables, and without a parable he spoke nothing to them,",
+      "dynamic": "Jesus used parables to tell all these things to the crowds; in fact, he taught them nothing on that occasion without using a parable,",
+      "exegetical_note": "Locked lemma παραβολή (occurring twice). Imperfect ἐλάλει summarizes his entire public shoreline discourse on that day. Textual note: SR-GNT reads emphatic οὐδὲν ἐλάλει (‘he was speaking nothing’, ℵ B C), whereas the Byzantine text reads simple negation οὐκ ἐλάλει (D L W Θ 𝔐)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "MAT-13-P6",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "so-that what was-spoken through the prophet might-be-fulfilled, saying,\n‘I will open in parables [comparisons] my mouth,\nI will pour-forth things having-been-hidden from [the] foundation of [the] world.’",
+      "literary": "so that what was spoken through the prophet might be fulfilled:\n‘In parables I will open my mouth;\nI will pour forth things hidden from the founding of the world.’",
+      "dynamic": "fulfilling what was spoken through the prophet:\n‘I will speak aloud in parables;\nI will pour out truths hidden since the very creation of the world.’",
+      "exegetical_note": "Cites Ps 78:2 (77:2 LXX, a psalm of Asaph, called a seer/prophet in 2 Chr 29:30), pairing locked lemmas πληρόω (‘fulfill’), προφήτης (‘prophet’), and παραβολή (‘parable’). Verb ἐρεύξομαι (‘pour forth / utter abundantly’, Heb. ʾabbîʿâ) portrays Jesus as revealer of primordial divine mysteries. Double text-critical crux: (1) SR-GNT reads διὰ τοῦ προφήτου (‘through the prophet’, following ℵ² B C D L W 𝔐), omitting the scribal insertion Ἠσαΐου (‘through Isaiah the prophet’) found in ℵ* Θ f¹ f¹³ 33 (likely assimilated from 13:14); (2) SR-GNT retains κόσμου at the close (ἀπὸ καταβολῆς κόσμου, ‘from the foundation of the world’, matching ℵ² C D L W Θ 𝔐 and the Byzantine text), whereas ℵ* B omit κόσμου to read simply ἀπὸ καταβολῆς (‘from the foundation’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then having-left the crowds, he came into the house. And his disciples approached him, saying, ‘Explain-clearly to us the parable [comparison] of the weeds of the field.’",
+      "literary": "Then he left the crowds and went into the house. His disciples came to him and said, ‘Explain to us the parable of the weeds in the field.’",
+      "dynamic": "Then Jesus dismissed the crowds and went back inside the house. His disciples came over and asked him, ‘Please explain to us the parable of the weeds in the field.’",
+      "exegetical_note": "Marks the midpoint structural shift of ch. 13 from public shoreline crowds back into private indoor instruction for the disciples (locked lemmas ἀφίημι, μαθητής, παραβολή). Textual note: SR-GNT omits explicit subject ὁ Ἰησοῦς and reads vivid compound imperative Διασάφησον (‘make thoroughly clear’, ℵ* B Θ), whereas the Byzantine text inserts ὁ Ἰησοῦς and substitutes Φράσον (‘tell / declare’, ℵ² C D L W 𝔐)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-answered, he said, ‘The [one] sowing the good seed is the Son of Man;",
+      "literary": "He answered, ‘The one who sows the good seed is the Son of Man;",
+      "dynamic": "Jesus replied, ‘The farmer who sows the good seed is the Son of Man.",
+      "exegetical_note": "Locked lemma υἱὸς τοῦ ἀνθρώπου (‘Son of Man’), identifying Jesus himself as the sovereign owner and planter of the kingdom’s faithful people. Textual note: SR-GNT omits indirect object αὐτοῖς after εἶπεν (ℵ B D), whereas the Byzantine text adds αὐτοῖς (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the field is the world; and the good seed—these are the sons of the kingdom [reign]; and the weeds are the sons of the evil [one];",
+      "literary": "the field is the world, and the good seed stands for the children of the kingdom; the weeds are the children of the evil one,",
+      "dynamic": "The field represents the whole world, and the good seed represents the people who belong to the kingdom. The weeds represent those who belong to the evil one,",
+      "exegetical_note": "Crucially, Jesus explicitly defines the field as ‘the world’ (ὁ κόσμος)—not merely the church—grounding patient endurance amid a mixed world until the final judgment. Locked lemma βασιλεία (‘kingdom’). Semitic idiom ‘sons of’ (υἱοί) denotes spiritual belonging and character (‘children / people of’ in OLV/ODV)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and the enemy, the [one] who-sowed them, is the devil; and the harvest is [the] completion of [the] age; and the reapers are angels.",
+      "literary": "and the enemy who sowed them is the devil. The harvest is the close of the age, and the reapers are angels.",
+      "dynamic": "and the enemy who planted them is the devil. The harvest is the end of this age, and the harvesters are the angels.",
+      "exegetical_note": "Strictly enforces locked lemma διάβολος (‘the devil’—distinct from Σατανᾶς ‘Satan’). Phrase συντέλεια αἰῶνος (‘completion / consummation of the age’) is distinctively Matthean (13:39, 40, 49; 24:3; 28:20), marking the decisive boundary between the present age and God’s consummated reign. Textual note: SR-GNT reads anarthrous συντέλεια αἰῶνος (ℵ B D) vs. Byzantine articular τοῦ αἰῶνος."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Just-as therefore the weeds are-gathered and with-fire are-burned-up, so it will be in the completion of the age.",
+      "literary": "Just as the weeds are gathered and burned up with fire, so will it be at the close of the age.",
+      "dynamic": "Just as those weeds are pulled together and consumed in the fire, that is how it will be at the end of the age.",
+      "exegetical_note": "Textual note: SR-GNT reads intensive compound κατακαίεται (‘are completely burned up’) and concise τοῦ αἰῶνος (ℵ B D), whereas the Byzantine text reads simplex καίεται and adds demonstrative τούτου (‘of this age’, C L W Θ 𝔐)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The Son of Man will send-forth his angels, and they will-gather out-of his kingdom [reign] all the stumbling-traps and the [ones] practicing lawlessness,",
+      "literary": "The Son of Man will send out his angels, and they will gather out of his kingdom all causes of stumbling and all who practice lawlessness,",
+      "dynamic": "The Son of Man will send forth his angels to clear out of his kingdom everything that leads others to stumble and everyone who lives in lawlessness,",
+      "exegetical_note": "Locked lemmas υἱὸς τοῦ ἀνθρώπου (‘Son of Man’) and βασιλεία (‘kingdom’). Calling the angels ‘his angels’ and the realm ‘his kingdom’ ascribes sovereign divine authority directly to the Son of Man (echoing Zeph 1:3 LXX and Dan 7:14). Noun σκάνδαλα encompasses both traps that cause others to fall and those who lay them."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they will-cast them into the furnace of fire; there will be the weeping and the gnashing of the teeth.",
+      "literary": "and throw them into the fiery furnace; in that place there will be weeping and gnashing of teeth.",
+      "dynamic": "and cast them into the blazing furnace, where there will be bitter weeping and grinding of teeth.",
+      "exegetical_note": "‘The furnace of fire’ (τὴν κάμινον τοῦ πυρός) echoes Dan 3:6 and Mal 4:1, while Matthew’s recurring solemn refrain ‘the weeping and the gnashing of teeth’ (8:12; 13:42, 50; 22:13; 24:51; 25:30) uses definite articles to underscore supreme anguish and remorse."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "MAT-13-P7",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then the righteous will-shine-forth like the sun in the kingdom [reign] of their Father. The [one] having ears, let him keep-hearing.",
+      "literary": "Then the righteous will blaze forth like the sun in the kingdom of their Father. Let the one who has ears hear.",
+      "dynamic": "Then the righteous will blaze like the sun in the kingdom of their Father. Anyone who has ears—take this to heart!",
+      "exegetical_note": "Alludes directly to Dan 12:3 (‘the wise shall shine like the brightness of the sky’) and Judg 5:31; locked lemma βασιλεία (‘kingdom’). Notice how ‘his kingdom’ (v. 41) seamlessly merges with ‘the kingdom of their Father’ (v. 43). Textual note: SR-GNT again omits infinitive ἀκούειν (Ὁ ἔχων ὦτα, ἀκουέτω, ℵ* B Θ, as in v. 9), whereas the Byzantine text inserts ἀκούειν (ℵ² C D L W 𝔐)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "MAT-13-P8",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "The kingdom [reign] of the heavens is like [a] treasure having-been-hidden in the field, which [a] man having-found hid, and from his joy he goes-off and sells all-things as-many-as he has, and buys that field.",
+      "literary": "The kingdom of heaven resembles treasure buried in a field, which someone uncovered and concealed again; then out of joy he goes, sells all he possesses, and purchases that field.",
+      "dynamic": "The kingdom of heaven is like a priceless treasure buried in a field. When someone stumbles across it, he hides it again and, overflowing with joy, goes off and sells everything he owns just to buy that field.",
+      "exegetical_note": "Locked lemma βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). In a world without public banks, burying coins or jewels in earthenware jars underground during wartime was commonplace (cf. Josephus, War 7.114–115). Notice the decisive motivation is not grim sacrifice but ‘from his joy’ (ἀπὸ τῆς χαρᾶς αὐτοῦ), captured in vivid parabolic presents (ὑπάγει ... πωλεῖ ... ἀγοράζει). Textual note: SR-GNT omits opening Πάλιν and orders πωλεῖ πάντα ὅσα ἔχει (ℵ B D), whereas the Byzantine text adds Πάλιν (assimilating to vv. 45, 47) and fronts πάντα ὅσα ἔχει πωλεῖ (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "MAT-13-P8",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Again, the kingdom [reign] of the heavens is like [a] merchant man seeking fine pearls;",
+      "literary": "Again, the kingdom of heaven is like a merchant in search of fine pearls;",
+      "dynamic": "Again, the kingdom of heaven is like a traveling gem merchant who spent his life searching for fine pearls.",
+      "exegetical_note": "Locked lemma βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Unlike the worker who stumbled accidentally upon buried treasure (v. 44), the wholesale merchant (ἔμπορος) actively seeks supreme beauty—yet both reach the same all-in response."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "MAT-13-P8",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-found one very-costly pearl, having-gone-off, he has-sold all-things as-many-as he was-having, and bought it.",
+      "literary": "upon finding one priceless pearl, he departed, sold all he possessed, and purchased it.",
+      "dynamic": "When he discovered one pearl of extraordinary worth, he went straight away, sold off everything he possessed, and bought it.",
+      "exegetical_note": "Dramatic perfect indicative πέπρακεν (‘he has sold [decisively]’, preserved in OAV) spotlights the irreversible, wholehearted surrender of every lesser asset to possess the single surpassing treasure of God’s reign. Textual note: SR-GNT reads εὑρὼν δέ (ℵ B D) vs. Byzantine relative ὃς εὑρών (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Again, the kingdom [reign] of the heavens is like [a] dragnet having-been-cast into the sea and gathering from every kind;",
+      "literary": "Again, the kingdom of heaven is like a dragnet cast into the sea that gathered fish of every kind.",
+      "dynamic": "Again, the kingdom of heaven is like a huge fishing dragnet cast into the lake, sweeping up fish of every sort.",
+      "exegetical_note": "Locked lemma βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’). Noun σαγήνη (a large weighted seine net stretched across the water and hauled to shore) was immediately familiar to Galilean fishermen, gathering clean and unclean species alike (Lev 11:9–12)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "which, when it was-filled, having-drawn-up upon the beach and having-sat-down, they collected the good into containers, but the bad they threw outside.",
+      "literary": "When it was full, they hauled it ashore, sat down, and sorted the good fish into baskets, while throwing the bad away.",
+      "dynamic": "Once the net was full, the fishermen dragged it up onto the beach, sat down, and sorted the catch—putting the good fish into baskets and throwing the worthless ones away.",
+      "exegetical_note": "Locked lemma πληρόω here carries its concrete spatial sense ‘was filled’. Adjective σαπρά (‘rotten / unfit’, also 12:33) denotes inedible, scaleless, or spoiled fish discarded on the beach. Textual note: SR-GNT reads classical noun ἄγγη (‘vessels / containers’, ℵ B C D) vs. Byzantine diminutive ἀγγεῖα (L W Θ 𝔐)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Thus it will be in the completion of the age: the angels will-go-out and separate the evil from [the] midst of the righteous,",
+      "literary": "So will it be at the close of the age: the angels will go forth and separate the wicked from among the righteous,",
+      "dynamic": "That is how it will be at the end of the age: the angels will go out and separate the wicked from the righteous,",
+      "exegetical_note": "Parallels the Parable of the Weeds (vv. 39–42) to close the seven-parable cycle on a note of solemn eschatological accountability: universal inclusion in the net now does not bypass final separation (ἀφοριοῦσιν) at the consummation of the age."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they will-cast them into the furnace of fire; there will be the weeping and the gnashing of the teeth.",
+      "literary": "and cast them into the fiery furnace; in that place there will be weeping and gnashing of teeth.",
+      "dynamic": "and throw them into the blazing furnace, where there will be bitter weeping and grinding of teeth.",
+      "exegetical_note": "Verbatim echo of v. 42, reinforcing the grave warning that closes Jesus’s parable collection."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Have you understood all these-things?’ They say to him, ‘Yes.’",
+      "literary": "Have you understood all these things?’ They answered him, ‘Yes.’",
+      "dynamic": "Have you grasped all of this?’ ‘Yes,’ they replied.",
+      "exegetical_note": "Narrative historical present Λέγουσιν (‘They say’) is retained in OAV and rendered as past tense (‘answered / replied’) in OLV/ODV per Charter Rule 1. In contrast to the uncomprehending crowds (vv. 13–15), the disciples affirm understanding (Συνήκατε). Substantive textual note: SR-GNT begins abruptly inside Jesus’s ongoing speech without an introductory clause and ends tersely with Ναί (ℵ B D), whereas the Byzantine text inserts Λέγει αὐτοῖς ὁ Ἰησοῦς at the opening and polite vocative κύριε (‘Yes, Lord’) at the close (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "MAT-13-P9",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Because-of this, every scribe having-been-discipled to the kingdom [reign] of the heavens is like [a] householder man, who brings-out [casts-out] out-of his treasure new-things and old.’",
+      "literary": "He said to them, ‘Therefore every scribe who has been trained as a disciple for the kingdom of heaven resembles a householder who draws from his treasury things both new and old.’",
+      "dynamic": "Then Jesus told them, ‘For that reason, every teacher of the Law who becomes a disciple of the kingdom of heaven is like the owner of a house who brings both fresh new treasures and valued old ones out of his storeroom.’",
+      "exegetical_note": "Widely viewed as Matthew’s self-portrait of the Christian Torah scholar: locked lemmas γραμματεύς (‘scribe’ OAV/OLV, ‘teacher of the Law’ ODV), βασιλεία τῶν οὐρανῶν (‘kingdom of heaven’), and ἐκβάλλω (‘bring out’, non-violent sense as in 12:35). Verb μαθητευθείς (cognate of μαθητής, ‘discipled’) unites the ‘new’ fulfillment in Jesus with the ‘old’ covenant Scriptures of Israel—placing ‘new’ first! Textual note: SR-GNT reads dative τῇ Βασιλείᾳ τῶν Οὐρανῶν (ℵ B C) vs. Byzantine prepositional εἰς τὴν βασιλείαν τῶν οὐρανῶν (L W Θ 𝔐)."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be when Jesus finished these parables [comparisons], he moved-on from-there.",
+      "literary": "When Jesus had finished these parables, he departed from that place.",
+      "dynamic": "Once Jesus finished telling these parables, he left that area",
+      "exegetical_note": "Third of Matthew’s five structural discourse-closing formulas (Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς, matching 7:28; 11:1; 19:1; 26:1), closing the Parable Discourse (locked lemma παραβολή)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-come into his homeland, he was-teaching them in their synagogue, so-that they were-being-astonished and saying, ‘From-where [comes] to this [fellow] this wisdom and the mighty-deeds [acts-of-power]?",
+      "literary": "Coming to his hometown, he taught them in their synagogue, so that they were astonished and said, ‘Where did this man get such wisdom and these mighty works?",
+      "dynamic": "and returned to his hometown. As he taught the people in their synagogue, they were utterly amazed and began asking, ‘Where did this man get such wisdom and the power to perform these miracles?",
+      "exegetical_note": "Locked lemmas διδάσκω (‘teach’), συναγωγή (‘synagogue’), and δύναμις (‘mighty works / acts of power’). Noun πατρίς denotes Jesus’s hometown of Nazareth (cf. 2:23; Mark 6:1). Textual note: SR-GNT uses Hellenistic σσ spelling ἐκπλήσσεσθαι (ℵ B C D) vs. Attic/Byzantine ττ spelling ἐκπλήττεσθαι."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Is not this [fellow] the craftsman’s son? Is not his mother called Mary, and his brothers James and Joseph and Simon and Judas?",
+      "literary": "Is this not the carpenter’s son? Is his mother not named Mary, and are his brothers not James and Joseph and Simon and Judas?",
+      "dynamic": "Isn’t he just the carpenter’s son? Isn’t his mother’s name Mary, and aren’t his brothers James, Joseph, Simon, and Judas?",
+      "exegetical_note": "Locked lemma ἀδελφοί here refers unambiguously to Jesus’s four named biological brothers (‘brothers’ across all three tiers; James later led the Jerusalem church, Acts 15:13; Gal 1:19). Noun τέκτων denotes a skilled artisan/craftsman working primarily in wood and construction (traditionally ‘carpenter’). Substantive textual note: SR-GNT reads Οὐχ and the name Ἰωσήφ (‘Joseph’, ℵ² B C), whereas the Byzantine text reads Οὐχί and Ἰωσῆς (‘Joses’, K L W 𝔐, harmonizing with Mark 6:3; ℵ* D read Ἰωάννης)."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And his sisters—are they not all with us? From-where then [come] to this [fellow] all these-things?’",
+      "literary": "And are not all his sisters here with us? Where then did this man get all these things?’",
+      "dynamic": "And don’t all his sisters still live right here among us? Where on earth did he get all of this?’",
+      "exegetical_note": "Plural πᾶσαι (‘all [his sisters]’) indicates at least three sisters living in Nazareth. Contemptuous repeated τούτῳ (‘to this fellow’, vv. 54, 56) reveals how small-town familiarity bred defensive dismissal rather than faith."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they were-being-caused-to-stumble in him. Now Jesus said to them, ‘[A] prophet is not without-honor except in the homeland and in his household.’",
+      "literary": "And they took offense at him. Yet Jesus told them, ‘Nowhere does a prophet go unhonored except in his homeland and inside his own household.’",
+      "dynamic": "So they were deeply offended by him and refused to accept him. Jesus told them, ‘A prophet is honored everywhere except in his own hometown and among his own family.’",
+      "exegetical_note": "Imperfect passive ἐσκανδαλίζοντο (‘kept stumbling / taking offense’) echoes the beatitude of 11:6. Locked lemma προφήτης (‘prophet’). Textual note: SR-GNT omits the first possessive αὐτοῦ after πατρίδι (ἐν τῇ πατρίδι καὶ ἐν τῇ οἰκίᾳ αὐτοῦ, ℵ B D, reflected literally in OAV), whereas the Byzantine text supplies αὐτοῦ in both phrases (C L W Θ 𝔐)."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "MAT-13-P10",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he did not do there many mighty-deeds [acts-of-power] because-of their unbelief.",
+      "literary": "And he did not perform many mighty works there because of their unbelief.",
+      "dynamic": "And because of their stubborn unbelief, he performed very few miracles there.",
+      "exegetical_note": "Locked lemma δύναμις (plural δυνάμεις, ‘mighty works / miracles’). Whereas Mark 6:5 candidly writes ‘he could not do any mighty work there, except laying hands on a few sick people’, Matthew frames it reverently as Jesus’s deliberate restraint (‘he did not do many mighty works’) in the face of willful unbelief (ἀπιστία)."
+    }
+  ]
+}

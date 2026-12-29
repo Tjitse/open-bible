@@ -1,0 +1,570 @@
+{
+  "book_code": "LUK",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-24-P1",
+      "title": "The Empty Tomb, the Angels’ Announcement, and Peter’s Witness",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "LUK-24-P2",
+      "title": "The Walk to Emmaus and the Breaking of Bread",
+      "start_verse": 13,
+      "end_verse": 35
+    },
+    {
+      "id": "LUK-24-P3",
+      "title": "The Risen Jesus Appears to the Disciples in Jerusalem",
+      "start_verse": 36,
+      "end_verse": 43
+    },
+    {
+      "id": "LUK-24-P4",
+      "title": "Opening the Scriptures and Commissioning the Witnesses",
+      "start_verse": 44,
+      "end_verse": 49
+    },
+    {
+      "id": "LUK-24-P5",
+      "title": "The Ascension Near Bethany and Worship in the Temple Courts",
+      "start_verse": 50,
+      "end_verse": 53
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now on the first [day] of the week, at deep dawn, they came to the tomb, carrying [the] aromatic-spices which they had-prepared.",
+      "literary": "At earliest dawn on the first day of the week, the women reached the tomb carrying the spices they had prepared.",
+      "dynamic": "At the very first light of dawn on Sunday morning, the women returned to the tomb carrying the burial spices they had prepared.",
+      "exegetical_note": "Locks σάββατον in the weekly idiom τῇ μιᾷ τῶν σαββάτων (‘the first day of the week’, Sunday). Phrase ὄρθρου βαθέως (‘at deep dawn / earliest twilight’) marks the very first moment light allowed travel after Sabbath ended. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, L) reads ἐπὶ τὸ μνημεῖον ἦλθαν and ends at ἀρώματα, whereas 𝔐 (A, D, W, 𝔐) reads ἦλθον ἐπὶ τὸ μνῆμα and appends καί τινες σὺν αὐταῖς (‘and certain others with them’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they found the stone having-been-rolled-away from the tomb,",
+      "literary": "They found the stone rolled away from the tomb,",
+      "dynamic": "When they arrived, they found that the heavy stone had already been rolled away from the tomb entrance,",
+      "exegetical_note": "Perfect passive participle ἀποκεκυλισμένον (‘standing rolled away’) emphasizes the already-accomplished state greeting the women on arrival."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "yet having-entered, they did not find the body of the Lord Jesus.",
+      "literary": "and when they went inside, they did not find the body of the Lord Jesus.",
+      "dynamic": "yet when they stepped inside, they did not find the body of the Lord Jesus.",
+      "exegetical_note": "Locks Κύριος (‘Lord’). The compound title τοῦ Κυρίου Ἰησοῦ appears here for the first time in Luke’s Gospel—foreshadowing the apostolic proclamation of Acts (Acts 1:21; 4:33; 16:31). Textual note: SR-GNT retains τοῦ Κυρίου Ἰησοῦ with 𝔓⁷⁵, ℵ, A, B, C, L, W, and 𝔐 (against Western Codex Bezae D and Old Latin witnesses that omit it—one of Westcott-Hort’s ‘Western non-interpolations’ now decisively answered by 𝔓⁷⁵). 𝔐 also begins with Καί instead of δέ."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be while they were being-at-a-loss concerning this, even behold, two men stood-suddenly beside them in flashing [dazzling] apparel.",
+      "literary": "While they stood utterly perplexed about this, suddenly two men in dazzling apparel stood beside them.",
+      "dynamic": "While they stood bewildered over what had happened, two men in garments gleaming like lightning suddenly appeared beside them.",
+      "exegetical_note": "Locks ἰδού (‘behold / suddenly’). Vivid participle ἀστραπτούσῃ (‘flashing like lightning’, Abbott-Smith G797) and sudden verb ἐπέστησαν (‘stood suddenly upon/beside them’, Luke’s signature verb for angelic epiphanies, cf. 2:9; Acts 12:7) identify the two messengers as heavenly angels (explicitly called ‘angels’ in v. 23 and paired again at the ascension in Acts 1:10). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads simple ἀπορεῖσθαι and collective singular ἐσθῆτι ἀστραπτούσῃ, whereas 𝔐 reads compound διαπορεῖσθαι and plural ἐσθήσεσιν ἀστραπτούσαις."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now as they became terrified and were-bowing [their] faces to the ground, they said to them, ‘Why are you seeking the living [one] with the dead?",
+      "literary": "Struck with terror, they bent their faces to the earth; and the men asked them, ‘Why do you search among the dead for him who lives?",
+      "dynamic": "Startled with awe, the women bowed their faces toward the ground. The two men asked them, ‘Why are you searching among the dead for the one who is alive?",
+      "exegetical_note": "Substantive participle τὸν ζῶντα (‘the Living One’) contrasts starkly with τῶν νεκρῶν (‘the dead’), echoing the Old Testament title of ‘the living God’ and proclaiming that death has no hold over Jesus (cf. Acts 2:24; Rev 1:18). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, L) reads plural τὰ πρόσωπα (and εἶπαν), whereas 𝔐 reads collective singular τὸ πρόσωπον (and εἶπον)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "He is not here, rather he was-raised! Remember how he spoke to you while still being in Galilee,",
+      "literary": "He is not here; rather, he was raised! Recall what he spoke to you back while he was still in Galilee,",
+      "dynamic": "He is not here—God has raised him to life! Remember what he told you back while he was still in Galilee:",
+      "exegetical_note": "Locks ἐγείρω divine passive (aorist passive ἠγέρθη, ‘he was raised [by God]’, preserved strictly in OAV and OLV). Unlike Mark 16:7 and Matt 28:7, which direct disciples north to Galilee, Luke centers Easter appearances in and around Jerusalem, so the angels summon the women to recall Jesus’s Galilean prophecies (9:22, 44). Textual note: SR-GNT retains Οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη with 𝔓⁷⁵, ℵ, A, B, C, L, W, and 𝔐 (omitted only by Western D and Old Latin manuscripts)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "saying, “The Son of Man—that it-is-necessary [must] to be-handed-over into hands of sinful men, and to be-crucified, and on the third day to rise-again.”’",
+      "literary": "saying, “The Son of Man must be handed over into the hands of sinful men, be crucified, and on the third day rise again.”’",
+      "dynamic": "“The Son of Man must be handed over to sinful men, be crucified, and rise from the dead on the third day.”’",
+      "exegetical_note": "Locks υἱὸς τοῦ ἀνθρώπου (‘Son of Man’), δεῖ (‘it is necessary / must’), ἁμαρτωλός (‘sinful / sinners’), and σταυρόω (‘crucify’). Synthesizes Jesus’s passion prophecies (9:22, 44; 18:31–33) under the banner of divine necessity (δεῖ). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L; Codex Ephraemi C is lacunose across 24:7–45) fronts emphatic Τὸν Υἱὸν τοῦ Ἀνθρώπου before ὅτι δεῖ, whereas 𝔐 normalizes word order to ὅτι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they remembered his spoken-words.",
+      "literary": "And they remembered his words.",
+      "dynamic": "Then his words came flooding back to them.",
+      "exegetical_note": "Aorist passive ἐμνήσθησαν (‘they recalled to mind’) marks the first spark of Easter understanding—not through sight of the risen Jesus yet, but through remembering his spoken promise (τῶν ῥημάτων αὐτοῦ)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-returned from the tomb, they reported all these-things to the eleven and to all the rest.",
+      "literary": "Returning from the tomb, they reported all these things to the Eleven and to all the rest.",
+      "dynamic": "Hurrying back from the tomb, the women told all of this to the Eleven and to every other disciple gathered there.",
+      "exegetical_note": "The women become the very first heralds of the resurrection (ἀπήγγειλαν, ‘announced / reported’), addressing ‘the Eleven’ (τοῖς ἕνδεκα, minus Judas) and the wider circle of disciples (πᾶσιν τοῖς λοιποῖς, foreshadowing the Emmaus pair in v. 13 and the 120 in Acts 1:15)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now they were Mary Magdalene and Joanna and Mary the [mother] of James; and the rest [of the women] with them were-telling these-things to the apostles.",
+      "literary": "It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told these things to the apostles.",
+      "dynamic": "The women who brought this news to the apostles were Mary Magdalene, Joanna, Mary the mother of James, and the other women who had gone with them.",
+      "exegetical_note": "Locks ἀπόστολος (‘apostle’). Reconnects with 8:2–3, naming Joanna (wife of Chuza, steward of Herod Antipas) alongside Mary Magdalene and Mary of James as faithful eyewitnesses. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, W) retains article ἡ before Ἰακώβου and omits relative pronoun αἵ before ἔλεγον, whereas 𝔐 omits ἡ and inserts αἵ (‘who kept telling’) to smooth the syntax."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And these spoken-words appeared before them as-if idle-talk [nonsense], and they were-disbelieving them.",
+      "literary": "Yet these words seemed to them like idle nonsense, and they did not believe the women.",
+      "dynamic": "Yet to the apostles their story sounded like delirious nonsense, and they refused to believe them.",
+      "exegetical_note": "NT hapax λῆρος (‘nonsense / delirious ramblings’, used in Greek medical prose for fevered talk; Abbott-Smith G3026) and imperfect ἠπίστουν (‘kept disbelieving’) provide candid historical realism—the apostles did not expect or invent a resurrection, and first dismissed the women’s testimony out of hand. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads ταῦτα (‘these words’), whereas 𝔐 reads αὐτῶν (‘their words’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-24-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet Peter, having-risen-up, ran to the tomb, and having-stooped-to-look-in, he sees the linen-cloths alone; and he went-away to himself [home], marveling-at what had-happened.",
+      "literary": "Peter, however, jumped up and ran to the tomb; stooping to look inside, he saw the linen burial cloths by themselves, and he went home marveling at what had taken place.",
+      "dynamic": "Peter, however, sprang up and ran straight to the tomb. Bending down to peer inside, he saw nothing but the linen strips lying there, and he walked back home amazed at what had happened.",
+      "exegetical_note": "Narrative historical present βλέπει (‘sees’ in OAV) is rendered naturally in English past tense (‘saw’) in OLV and ODV per Charter Rule 1. Perfect participle τὸ γεγονός (‘what has come to pass’) leaves Peter poised between shock and wonder (preparing for Jesus’s private appearance to him noted in v. 34). Major textual crux: SR-GNT retains the entire verse with 𝔓⁷⁵ (c. 175–225), ℵ, A, B, L, W, Θ, Ψ, and 𝔐, whereas Western Codex Bezae (D) and Old Latin witnesses omit v. 12 altogether (a classic ‘Western non-interpolation’ whose authenticity 𝔓⁷⁵ powerfully confirmed). Note also 𝔐 adds κείμενα (‘lying’) before μόνα, omitted by 𝔓⁷⁵, ℵ, B."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And behold, two from among them on that very day were-going to [a] village being-distant sixty stadia from Jerusalem, whose name [was] Emmaus.",
+      "literary": "Now on that very same day, two of them were traveling to a village named Emmaus, about seven miles from Jerusalem.",
+      "dynamic": "That very same day, two of Jesus’s followers were walking to a village called Emmaus, roughly seven miles outside Jerusalem.",
+      "exegetical_note": "Locks ἰδού (‘behold / now’). Periphrastic imperfect ἦσαν πορευόμενοι (‘were making their way’) opens one of the literary masterpieces of the New Testament. Sixty stadia equals roughly 11 kilometers or 7 miles (note ℵ and a few witnesses read ‘160 stadia’, probably trying to match later Emmaus-Nicopolis; 𝔓⁷⁵, B, A, D, L, W, 𝔐 all read ‘sixty’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) places ἐν αὐτῇ τῇ ἡμέρᾳ before ἦσαν πορευόμενοι, whereas 𝔐 places it after."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they themselves were-conversing with one-another concerning all these-things that had-occurred.",
+      "literary": "And they were talking together about all these events that had happened.",
+      "dynamic": "As they walked, they talked deeply with each other about everything that had just unfolded.",
+      "exegetical_note": "Imperfect ὡμίλουν (‘were conversing intimately’, exclusively Lukan in the NT: vv. 14–15; Acts 20:11; 24:26) with perfect participle τῶν συμβεβηκότων (‘things that stand happened’) captures their stunned rehashing of Friday’s tragedy and Sunday morning’s rumor."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be while they were conversing and discussing-together, even Jesus himself, having-drawn-near, was-journeying-along-with them;",
+      "literary": "While they were talking and debating together, Jesus himself drew near and walked alongside them;",
+      "dynamic": "While they were talking and trying to make sense of it all, Jesus himself caught up with them and fell into step beside them;",
+      "exegetical_note": "Compound imperfect συνεπορεύετο (‘kept walking along together with them’) portrays the risen Lord quietly joining grieving disciples right on the road of their disillusionment. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads anarthrous αὐτὸς Ἰησοῦς, whereas 𝔐 prefixes article ὁ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "yet their eyes were-being-held-back from recognizing him.",
+      "literary": "yet their eyes were restrained from knowing who he was.",
+      "dynamic": "yet something held their eyes back so that they could not recognize who he was.",
+      "exegetical_note": "Imperfect divine passive ἐκρατοῦντο (‘were being held fast / restrained’) signals sovereign purpose: Jesus withholds visual recognition until he first opens the Scriptures to their hearts (vv. 27, 31–32), teaching the church how he will forever be known after his ascension."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘What [are] these words which you are-exchanging with one-another while walking?’ And they stood-still, gloomy-faced.",
+      "literary": "He asked them, ‘What are these matters you are exchanging with one another as you walk along?’ And they came to a halt, their faces heavy with grief.",
+      "dynamic": "He asked them, ‘What is this intense conversation you are having with each other along the road?’ They stopped dead in their tracks, faces downcast with sorrow.",
+      "exegetical_note": "NT hapax ἀντιβάλλετε (‘toss back and forth / exchange in lively discussion’) invites them to voice their grief. Major expressive variant: SR-GNT follows the earliest Alexandrian witnesses (𝔓⁷⁵, ℵ, B, L) in reading narrative aorist Καὶ ἐστάθησαν σκυθρωποί (‘And they stood still, gloomy-faced’—a vivid cinematic pause on the highway!), whereas 𝔐 (A, D, W, Θ, Ψ, 𝔐) folds it into Jesus’s question as καί ἐστε σκυθρωποί; (‘...as you walk and look gloomy?’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, one by-name Cleopas said to him, ‘Do you alone sojourn-in Jerusalem and did not come-to-know the-things that happened in it in these days?’",
+      "literary": "Then one of them, named Cleopas, replied to him, ‘Are you the lone traveler in Jerusalem who has not learned what happened in it these past days?’",
+      "dynamic": "Then one of them, named Cleopas, answered him, ‘Are you the only visitor in all of Jerusalem who hasn’t heard about everything that has happened there over the last few days?’",
+      "exegetical_note": "Dramatic irony peaks: Cleopas asks the one person who knows the events from the inside whether he alone is an ignorant pilgrim (παροικεῖς, ‘staying temporarily as a Passover visitor’). Cleopas (shortened Greek form of Cleopatros) appears nowhere else in the NT, while his unnamed companion may be his wife or another disciple from the Jerusalem fellowship. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads terse εἷς ὀνόματι Κλεοπᾶς, whereas 𝔐 expands to ὁ εἷς, ᾧ ὄνομα Κλεοπᾶς."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘What-sort-of-things?’ And they said to him, ‘The-things concerning Jesus the Nazarene, who became [a] man, [a] prophet mighty in deed and word before God and all the people,",
+      "literary": "He asked them, ‘What things?’ And they replied, ‘The events concerning Jesus of Nazareth, a prophet powerful in deed and word in the sight of God and all the people,",
+      "dynamic": "‘What things?’ Jesus asked them. They replied, ‘Everything about Jesus of Nazareth—a man who proved himself a prophet mighty in both deeds and words before God and all the people,",
+      "exegetical_note": "Locks προφήτης (‘prophet’) and λαός (‘people’). Jesus’s single-word prompt Ποῖα; (‘What sort of things?’) draws out their entire disillusioned creed. Calling Jesus ἀνὴρ προφήτης δυνατὸς ἐν ἔργῳ καὶ λόγῳ echoes Moses in Acts 7:22 and Deut 18:15—high honor, yet still speaking of him in the tragic past tense (ἐγένετο). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads Ναζαρηνοῦ, whereas 𝔐 reads Ναζωραίου."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and how our chief-priests and rulers handed him over to [a] sentence of death and crucified him.",
+      "literary": "and how our chief priests and leaders delivered him over to a death sentence and crucified him.",
+      "dynamic": "and how our leading priests and rulers handed him over to be sentenced to death and had him crucified.",
+      "exegetical_note": "Locks plural ἀρχιερεῖς (‘chief priests’) and σταυρόω (‘crucify’). Summarizes the Passion starkly as the seeming triumph of Jerusalem’s leadership over Israel’s great prophet."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet we ourselves were-hoping that he himself is the [one] about to redeem Israel. Indeed besides all these-things, it brings this third day since these-things came-to-be.",
+      "literary": "As for us, we had been hoping that he was the one destined to redeem Israel. Besides all this, it is now the third day since those events occurred.",
+      "dynamic": "Yet we had been holding onto the hope that he was the one destined to rescue and redeem Israel! On top of all that, this is already the third day since all of this took place.",
+      "exegetical_note": "Emphatic pronoun Ἡμεῖς with imperfect ἠλπίζομεν (‘we had been hoping—and our hope died’) pours out their broken heart. Verb λυτροῦσθαι (‘redeem / ransom’, cf. 1:68; 2:38) reveals their expectation of political-messianic deliverance, while the poignant reference to ‘this third day’ (τρίτην ταύτην ἡμέραν ἄγει) unknowingly echoes Jesus’s own resurrection timetable (9:22; 18:33; 24:7)! Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) retains καί before σύν and omits σήμερον after ἄγει, whereas 𝔐 omits καί and inserts σήμερον."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Moreover even some women from among us astounded us, having-been early-at-dawn at the tomb,",
+      "literary": "More than that, some women from our own company astonished us: they went to the tomb at dawn,",
+      "dynamic": "Even stranger, some women from our own group completely stunned us! They went to the tomb at daybreak",
+      "exegetical_note": "Verb ἐξέστησαν (‘threw us out of ourselves / astounded us’) shows the women’s dawn report shook their settled grief without yet turning bewilderment into faith. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads Koine adjective ὀρθριναί (‘at dawn’), whereas 𝔐 reads Atticizing ὄρθριαι."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and not having-found his body, they came saying even to have-seen [a] vision of angels, who say him to be-alive.",
+      "literary": "and when they did not find his body, they came back saying they had even seen a vision of angels, who declared that he is alive.",
+      "dynamic": "and didn’t find his body there. They came back claiming they had even seen a vision of angels who announced that he is alive!",
+      "exegetical_note": "Noun ὀπτασίαν (‘supernatural vision / appearance’, recalling Zechariah’s temple vision in 1:22) paired with vivid present οἳ λέγουσιν αὐτὸν ζῆν (‘who say he is alive’) summarizes the angelic message of vv. 4–6 through Cleopas’s still-skeptical ears."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And some of those with us went-away to the tomb and found [it] just-as the women had-said, yet him they did not see.’",
+      "literary": "Then some of those who were with us went to the tomb and found it just as the women had reported—but him they did not see.’",
+      "dynamic": "Several of our companions went out to the tomb themselves and found everything just as the women had described—yet they never saw him.’",
+      "exegetical_note": "Confirms Peter’s visit in v. 12 (and possibly others, cf. John 20:3–10) while ending on the hollow note of unanswered absence: αὐτὸν δὲ οὐκ εἶδον (‘but HIM they did not see’—spoken unwittingly to the very One standing before them!). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) omits καί before αἱ γυναῖκες, added by 𝔐."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he himself said to them, ‘O foolish [uncomprehending] and slow in heart to believe upon all-things which the prophets spoke!",
+      "literary": "Then he spoke to them, ‘O dull-minded ones, so slow in heart to put trust in everything the prophets spoke!",
+      "dynamic": "Then Jesus spoke up: ‘How slow to grasp the truth you are, and how sluggish in heart to trust everything the prophets declared!",
+      "exegetical_note": "Locks καρδία (‘heart’), πιστεύω (‘believe / trust’), and προφήτης (‘prophet’). Emphatic Καὶ αὐτός (‘And he himself’) pivots the conversation: Jesus diagnoses their despair not as a lack of evidence, but as sluggishness of heart (βραδεῖς τῇ καρδίᾳ) toward Israel’s prophetic Scriptures."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Was-it-not-necessary [did not] for the Christ [Messiah] to suffer these-things and to enter into his glory?’",
+      "literary": "Was it not necessary for the Christ to endure these sufferings and enter into his glory?’",
+      "dynamic": "Didn’t the Messiah have to endure all this suffering before entering into his glory?’",
+      "exegetical_note": "Locks δεῖ (imperfect ἔδει, ‘was it not divinely necessary / had to’) and Χριστός (‘the Christ / Messiah’). Interrogative Οὐχί demands an unmistakable ‘Yes!’: far from refuting his messiahship, the cross was the divinely ordained pathway into messianic glory (cf. Isa 52:13–53:12; 1 Pet 1:11)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-begun from Moses and from all the prophets, he thoroughly-interpreted to them in all the Scriptures the-things concerning himself.",
+      "literary": "Starting from Moses and through all the prophets, he expounded to them from every Scripture what concerned himself.",
+      "dynamic": "Then, starting with the books of Moses and moving through all the prophets, he unfolded for them everything in all the Scriptures that pointed to himself.",
+      "exegetical_note": "Locks προφήτης (‘prophet’). Compound verb διερμήνευσεν (‘interpreted thoroughly / expounded’, root of ‘hermeneutics’) sets forth the foundational Christological key to the Old Testament: Moses and all the prophets converge on the suffering and glorified Messiah. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads aorist διερμήνευσεν (and spelling Μωϋσέως), whereas 𝔐 reads imperfect διηρμήνευεν (and Μωσέως)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they drew-near to the village where they were-going, and he himself acted-as-if to go farther;",
+      "literary": "As they drew near the village where they were heading, he gave the impression of going on farther.",
+      "dynamic": "As they neared the village they were bound for, Jesus acted as though he meant to keep walking down the road.",
+      "exegetical_note": "NT hapax προσεποιήσατο (‘made as though / acted as if’, Abbott-Smith G4364) portrays courteous restraint—the risen stranger waits to be freely welcomed rather than imposing himself. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads aorist προσεποιήσατο and comparative πορρώτερον, whereas 𝔐 reads imperfect προσεποιεῖτο and adverb πορρωτέρω."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they strongly-urged him, saying, ‘Remain with us, because it is toward evening and the day has already declined.’ And he entered to remain with them.",
+      "literary": "Yet they pressed him warmly, ‘Remain with us, for evening approaches and daylight has nearly declined.’ So he went in to remain with them.",
+      "dynamic": "They pressed him warmly to stop: ‘Please stay with us! Evening is setting in, and the daylight is almost gone.’ So he stepped inside to stay with them.",
+      "exegetical_note": "Strong verb παρεβιάσαντο (‘constrained by warm hospitality’, used in the NT only here and of Lydia welcoming Paul in Acts 16:15) echoes Abraham’s hospitality to the disguised Lord at Mamre (Gen 18:3–5). Perfect κέκλικεν (‘has sloped downward / declined’) paints the late-afternoon sun sinking low. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) retains ἤδη (‘already’), omitted by 𝔐."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be when he had-reclined-at-table with them, having-taken the bread [loaf], he blessed [it], and having-broken [it], he was-handing [it] to them.",
+      "literary": "And when he had taken his place at table with them, he took the loaf, spoke the blessing, broke it, and began handing it to them.",
+      "dynamic": "Once they had reclined at the table together, Jesus took the loaf of bread, offered the blessing, broke it apart, and began passing it to them.",
+      "exegetical_note": "Unexpectedly, the invited guest assumes the role of host! The fourfold rhythmic sequence—λαβὼν τὸν ἄρτον, εὐλόγησεν, κλάσας, ἐπεδίδου (‘taking bread, blessing, breaking, handing’)—consciously mirrors both the feeding of the five thousand (9:16) and the Last Supper (22:19), while imperfect ἐπεδίδου (‘began handing’) catches the exact split-second of revelation in v. 31."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And their eyes were-opened-wide, and they recognized him; and he himself became invisible [vanished] from them.",
+      "literary": "Suddenly their eyes were opened, and they knew him—and he vanished from before them.",
+      "dynamic": "In that instant their eyes flew open, and they recognized him! And right before their eyes he vanished from sight.",
+      "exegetical_note": "Divine passive διηνοίχθησαν (‘were completely opened’) directly reverses v. 16’s restraint and forms Luke’s great Easter triad of ‘opening’ (διανοίγω): opened eyes (v. 31), opened Scriptures (v. 32), and opened minds (v. 45). NT hapax ἄφαντος (‘invisible / gone from sight’) testifies to the transformed, non-bound materiality of Christ’s resurrection body."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they said to one-another, ‘Was not our heart burning as he was-speaking to us on the way [road], as he was-opening-up the Scriptures to us?’",
+      "literary": "They said to one another, ‘Was not our heart ablaze as he spoke with us along the road, as he opened the Scriptures to us?’",
+      "dynamic": "They turned to each other and exclaimed, ‘Didn’t our hearts catch fire as he walked and talked with us along the road, unfolding the Scriptures for us?’",
+      "exegetical_note": "Locks καρδία (‘heart’, distributive singular ἡ καρδία ἡμῶν) and ὁδός (‘way / road’). Periphrastic imperfect καιομένη ἦν (‘was burning steadily’) captures the warm, unmistakable interior fire kindled by the risen Lord’s exposition of Scripture (cf. Jer 20:9). Textual note: SR-GNT (B, D) omits ἐν ἡμῖν (‘within us’) after ἦν and omits καί before the second ὡς, whereas 𝔓⁷⁵, ℵ, A, L, W, and 𝔐 include ἐν ἡμῖν (and 𝔐 also adds καί)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-risen-up in that very hour, they returned to Jerusalem, and they found gathered-together the eleven and those with them,",
+      "literary": "Getting up that very hour, they hurried back to Jerusalem, where they found the Eleven and their companions gathered together,",
+      "dynamic": "Without waiting another moment, they got up that very hour and hurried all the way back to Jerusalem. There they found the Eleven and the rest of the companions gathered together,",
+      "exegetical_note": "Though night had already fallen (v. 29), resurrection joy drives them immediately back seven miles uphill to Jerusalem (αὐτῇ τῇ ὥρᾳ, ‘that very hour’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D, L) reads simple perfect passive participle ἠθροισμένους (‘assembled’), whereas 𝔐 reads compound συνηθροισμένους."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "saying, ‘Really, the Lord was-raised, and he appeared to Simon!’",
+      "literary": "declaring, ‘Truly the Lord was raised, and appeared to Simon!’",
+      "dynamic": "exclaiming, ‘It is true! The Lord really has been raised to life, and he appeared to Simon!’",
+      "exegetical_note": "Locks ἐγείρω divine passive (ἠγέρθη, ‘was raised’ in OAV/OLV) and Κύριος (‘Lord’). Before the two travelers can even tell their story, the Jerusalem community greets them with the earliest Easter confession—independently corroborated by Paul’s ancient kerygmatic tradition in 1 Cor 15:4–5 (‘he was raised on the third day ... he appeared to Cephas’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) fronts emphatic Ὄντως before ἠγέρθη ὁ Κύριος, whereas 𝔐 places ὄντως after ὁ κύριος."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-24-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they themselves were-recounting the-things on the way [road], and how he was-made-known to them in the breaking of the bread.",
+      "literary": "Then the two recounted what had happened along the road, and how he had become known to them in the breaking of the bread.",
+      "dynamic": "Then the two travelers poured out everything that had happened along the road, and how they had recognized him when he broke the bread.",
+      "exegetical_note": "Locks ὁδός (‘way / road’). Rich verb ἐξηγοῦντο (‘narrated / unfolded in detail’, cf. John 1:18; Acts 15:12, 14) pairs with ἐν τῇ κλάσει τοῦ ἄρτου (‘in the breaking of the bread’), directly linking Emmaus table fellowship to the church’s ongoing eucharistic gathering in Acts 2:42, 46."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now while they were speaking these-things, he himself stood in their midst and says to them, ‘Peace to you.’",
+      "literary": "While they were still speaking of these things, he himself stood right among them and said to them, ‘Peace be with you.’",
+      "dynamic": "While they were still talking about all this, he himself suddenly stood right in the middle of them and greeted them, ‘Peace to you.’",
+      "exegetical_note": "Narrative historical present λέγει (‘says’ in OAV) is rendered naturally in English past tense (‘said’ / ‘greeted’) in OLV and ODV per Charter Rule 1. Greeting Εἰρήνη ὑμῖν (Hebrew Šālôm lākem) brings full messianic wholeness—recalling the angels’ birth song in 2:14. Major textual crux: SR-GNT retains καὶ λέγει αὐτοῖς, Εἰρήνη ὑμῖν with 𝔓⁷⁵, ℵ, A, B, L, W, Θ, Ψ, and 𝔐 (against Western Codex Bezae D and Old Latin witnesses that omit it). Note also 𝔐 adds ὁ Ἰησοῦς after αὐτός."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet having-been-startled and having-become terrified, they were-supposing to be gazing-at [a] spirit.",
+      "literary": "Startled and gripped with terror, they thought they were seeing a ghost.",
+      "dynamic": "Startled and terrified, they thought they were staring at a ghost.",
+      "exegetical_note": "Paired participles Πτοηθέντες (‘terrified / thrown into alarm’) and ἔμφοβοι γενόμενοι (‘filled with dread’) with imperfect ἐδόκουν (‘kept supposing’) reveal their immediate assumption that the sudden visitor was a disembodied apparition (πνεῦμα, ‘ghost / disembodied spirit’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Why are you troubled, and why do inward-questionings arise in your heart?",
+      "literary": "He said to them, ‘Why are you so shaken, and why do doubts keep rising in your heart?",
+      "dynamic": "Jesus asked them, ‘Why are you so alarmed, and why are doubting thoughts crowding into your hearts?",
+      "exegetical_note": "Locks καρδία (‘heart’). Perfect passive participle τεταραγμένοι (‘standing deeply shaken / agitated’) and noun διαλογισμοί (‘skeptical reasonings / anxious doubts’) draw gentle pastoral reassurance from the risen Lord. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D) reads collective singular ἐν τῇ καρδίᾳ ὑμῶν (‘in your heart’), whereas 𝔐 (A, L, W, Θ, 𝔐) pluralizes to ἐν ταῖς καρδίαις ὑμῶν."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "See my hands and my feet, that I myself am he! Touch [handle] me and see, because [a] spirit does not have flesh and bones, just-as you gaze-at me having.’",
+      "literary": "Inspect my hands and my feet—it is truly I! Touch me and see, for a spirit possesses neither flesh nor bones as you behold me having.’",
+      "dynamic": "Look closely at my hands and my feet—it really is me! Reach out and touch me and see for yourselves: a ghost does not have solid flesh and bones like you see I have.’",
+      "exegetical_note": "Locks σάρξ (‘flesh’). Inviting them to examine his nail-marked hands and feet and to handle him physically (ψηλαφήσατε, ‘feel / touch with the hands’, cf. 1 John 1:1), Jesus decisively refutes any notion of a purely visionary or disembodied resurrection: his risen body possesses tangible ‘flesh and bones’ (σάρκα καὶ ὀστέα). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) orders ἐγώ εἰμι αὐτός, whereas 𝔐 orders αὐτὸς ἐγώ εἰμι."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-said this, he showed them [his] hands and [his] feet.",
+      "literary": "When he had said this, he showed them his hands and his feet.",
+      "dynamic": "As he spoke, he held out his hands and showed them his feet.",
+      "exegetical_note": "Major textual crux (Western non-interpolation): SR-GNT retains v. 40 with 𝔓⁷⁵ (c. 175–225), ℵ, A, B, L, W, Θ, Ψ, and 𝔐, whereas Western Codex Bezae (D), Old Latin manuscripts, and Old Syriac (syrᶜ,ˢ) omit the entire verse. Note also SR-GNT reads simple ἔδειξεν (𝔓⁷⁵, ℵ, B, L), whereas 𝔐 reads compound ἐπέδειξεν."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet while they were still disbelieving from the joy and marveling, he said to them, ‘Do you have anything eatable here?’",
+      "literary": "While they remained incredulous from sheer joy and stood marveling, he asked them, ‘Do you have any food here?’",
+      "dynamic": "Yet they were so overwhelmed with joy and amazement that they still could hardly believe their eyes! So Jesus asked them, ‘Do you have anything to eat right here?’",
+      "exegetical_note": "Masterful Lukan psychological insight: ἀπιστούντων αὐτῶν ἀπὸ τῆς χαρᾶς (‘still unable to believe out of sheer joy’) captures the breathless feeling that something is too glorious to be real. NT hapax βρώσιμον (‘something edible’) sets up the final empirical proof of bodily resurrection."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they handed to him [a] piece of broiled fish;",
+      "literary": "They handed him a piece of broiled fish,",
+      "dynamic": "They gave him a piece of broiled fish,",
+      "exegetical_note": "Simple Galilean-style fare offered in Jerusalem. Textual note: SR-GNT follows the earliest Alexandrian and Western witnesses (𝔓⁷⁵, ℵ, A, B, D, L, W) in reading simply ἰχθύος ὀπτοῦ μέρος (‘a piece of broiled fish’), whereas 𝔐 (Θ, Ψ, 𝔐, later versions) appends καὶ ἀπὸ μελισσίου κηρίου (‘and of a honeycomb’)—an early liturgical/scribal expansion reflecting honey’s role in early Christian baptismal and Easter meals."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LUK-24-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-taken [it], before them he ate [it].",
+      "literary": "and he took it and ate it right in front of them.",
+      "dynamic": "and he took it and ate it right before their eyes.",
+      "exegetical_note": "Eating visibly before eyewitnesses (ἐνώπιον αὐτῶν ἔφαγεν) seals the physical reality of his resurrection—later invoked by Peter as decisive apostolic proof in Acts 10:41 (‘we who ate and drank with him after he rose from the dead’)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘These [are] my words which I spoke to you while still being with you, that it-is-necessary [must] for all the-things having-been-written in the Law of Moses and the Prophets and Psalms concerning me to be-fulfilled [filled-full].’",
+      "literary": "Then he told them, ‘These are the words I spoke to you while still among you—that everything written concerning me in the Law of Moses, the Prophets, and the Psalms must be fulfilled.’",
+      "dynamic": "Then Jesus told them, ‘This is what I told you while I was still with you: everything written about me in the Law of Moses, the Prophets, and the Psalms had to be fulfilled.’",
+      "exegetical_note": "Locks δεῖ (‘it is necessary / must’), πληρόω (‘fulfill’), νόμος (‘the Law’), and προφήτης (‘Prophets’). This verse provides the earliest explicit New Testament witness to the tripartite Jewish canon (Tanakh: Torah = Law of Moses, Nevi’im = Prophets, Ketuvim = Psalms/Writings), anchoring the entire gospel story in Israel’s Scriptures. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L) reads πρὸς αὐτούς, οἱ λόγοι μου, and articular τοῖς προφήταις, whereas 𝔐 reads αὐτοῖς, omits μου, and omits τοῖς."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then he opened-wide their mind to understand the Scriptures, and he said to them,",
+      "literary": "Then he unlocked their minds so they could grasp the Scriptures, and told them,",
+      "dynamic": "Then he opened their minds so they could finally grasp the meaning of the Scriptures. And he told them,",
+      "exegetical_note": "Completes Luke’s Easter triad of διανοίγω (‘opening wide’, vv. 31, 32, 45): only the risen Lord’s illuminating grace unlocks human comprehension (νοῦς) to read the Scriptures rightly (cf. Lydia’s opened heart in Acts 16:14). Textual note: SR-GNT places Καὶ εἶπεν αὐτοῖς at the close of v. 45, whereas 𝔐 places it at the opening of v. 46."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Thus it stands-written: for the Christ [Messiah] to suffer and to rise-again from [the] dead on the third day,",
+      "literary": "‘Thus it stands written: that the Christ should suffer and rise again from the dead on the third day,",
+      "dynamic": "‘This is what the Scriptures foretold: the Messiah would suffer and rise from the dead on the third day,",
+      "exegetical_note": "Locks Χριστός (‘the Christ / Messiah’). Perfect passive γέγραπται (‘stands written’) grounds both Messiah’s passion and third-day resurrection (vv. 46) and the worldwide Gentile mission (v. 47) as one indivisible scriptural plan. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, D, L) reads compact Οὕτως γέγραπται παθεῖν τὸν Χριστόν, whereas 𝔐 (A, C², W, Θ, Ψ, 𝔐) expands with καὶ οὕτως ἔδει (‘and thus it was necessary’, harmonizing with v. 26)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and for repentance unto forgiveness [release] of sins to be-proclaimed [heralded] upon his name unto all the nations [Gentiles], beginning from Jerusalem.",
+      "literary": "and that repentance leading to forgiveness of sins should be heralded in his name among all nations, starting out from Jerusalem.",
+      "dynamic": "and that repentance leading to the forgiveness of sins would be publicly announced in his name to every nation on earth, starting right here in Jerusalem.",
+      "exegetical_note": "Locks κηρύσσω (‘proclaim / herald’), μετάνοια (‘repentance’), ἄφεσις (‘forgiveness / release’), and ἔθνος (‘nations / Gentiles’). Supplies the programmatic blueprint for the entire Book of Acts (Acts 1:8; 2:38; 10:43; 13:38; 26:20)—a message radiating outward from Jerusalem to all nations. Major textual note: SR-GNT follows 𝔓⁷⁵, ℵ, and B in reading prepositional εἰς ἄφεσιν (‘repentance unto / leading to forgiveness of sins’, matching Luke 3:3 and Acts 2:38), whereas 𝔐 (A, C, D, L, W, Θ, Ψ, 𝔐) reads coordinate καὶ ἄφεσιν (‘repentance and forgiveness of sins’)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You [are] witnesses of these-things.",
+      "literary": "You are witnesses of these things.",
+      "dynamic": "You are eyewitnesses to all these things.",
+      "exegetical_note": "Locks μάρτυς (‘witness / eyewitness’—its sole occurrence in Luke’s Gospel, launching its thirteen-fold apostolic theme across Acts 1:8, 22; 2:32; 3:15; 5:32; 10:39–41!). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, D) preserves the crisp verbless nominal clause Ὑμεῖς μάρτυρες τούτων, whereas 𝔐 inserts δέ ἐστε (‘and you are’)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LUK-24-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And behold, I myself send-forth the promise of my Father upon you; yet you stay [sit] in the city until you be-clothed-with power from on-high.’",
+      "literary": "And look, I send forth my Father’s promise upon you; remain in the city until you are arrayed with power from on high.’",
+      "dynamic": "Now watch—I am sending down upon you what my Father promised! Stay right here in the city until you are clothed with power from heaven above.’",
+      "exegetical_note": "Locks ἰδού (‘behold / watch’) and δύναμις (‘power’). Phrase τὴν ἐπαγγελίαν τοῦ Πατρός μου (‘my Father’s promise’) denotes the outpoured Holy Spirit (Acts 1:4–5, 8; 2:33), while vivid garment metaphor ἐνδύσησθε (‘be clothed with’, echoing Judg 6:34; 1 Chr 12:18; Isa 51:9) portrays divine empowerment enveloping the witnesses at Pentecost. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, D, L) reads simply ἐν τῇ πόλει and orders ἐξ ὕψους δύναμιν, whereas 𝔐 adds Ἱερουσαλήμ after πόλει and orders δύναμιν ἐξ ὕψους."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LUK-24-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he led them out as-far-as toward Bethany, and having-lifted-up his hands, he blessed them.",
+      "literary": "Then he led them out as far as the vicinity of Bethany, and lifting up his hands, he blessed them.",
+      "dynamic": "Then Jesus led them out of the city toward the village of Bethany. Lifting up his hands, he gave them his blessing.",
+      "exegetical_note": "Bethany lay on the eastern slope of the Mount of Olives (explicitly identified in Acts 1:12). Lifting both hands in blessing (ἐπάρας τὰς χεῖρας αὐτοῦ εὐλόγησεν αὐτούς) evokes the ancient Aaronic high-priestly benediction over Israel (Lev 9:22; Sir 50:20)—a striking reversal of Zechariah’s mute inability to bless the waiting people at the Gospel’s opening (1:21–22)! Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, L) reads ἕως πρὸς Βηθανίαν, whereas 𝔐 adds ἔξω (‘outside’) and reads ἕως εἰς Βηθανίαν."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "LUK-24-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be while he was blessing them, he parted from them and was-being-carried-up into heaven.",
+      "literary": "And while he was blessing them, he parted from them and was carried up into heaven.",
+      "dynamic": "While he was still pronouncing his blessing over them, he withdrew from their midst and was taken up into heaven.",
+      "exegetical_note": "Imperfect passive ἀνεφέρετο (‘was being borne upward’) captures the serene majesty of Christ’s ascension—leaving his disciples under raised hands of blessing while bridging directly into Acts 1:9–11 (which expands the forty-day timeline). Major textual crux: SR-GNT retains καὶ ἀνεφέρετο εἰς τὸν οὐρανόν with 𝔓⁷⁵ (c. 175–225), ℵᶜ, A, B, C, L, W, Θ, Ψ, and 𝔐, whereas ℵ*, Western Codex Bezae (D), Old Latin (a, b, d, e, ff², j, l), and Sinaitic Syriac (syrˢ) omit the clause—one of Westcott-Hort’s ‘Western non-interpolations’ strongly vindicated as original by 𝔓⁷⁵."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "LUK-24-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they themselves, having-worshiped him, returned to Jerusalem with great joy,",
+      "literary": "And they worshiped him and returned to Jerusalem with great joy,",
+      "dynamic": "Overcome with worship, they bowed before him and then returned to Jerusalem overflowing with joy.",
+      "exegetical_note": "Aorist participle προσκυνήσαντες αὐτόν (‘having worshiped him’) records the disciples’ first explicit act of divine worship offered to the ascended Lord in Luke’s Gospel—matching the ‘great joy’ (χαρᾶς μεγάλης) first announced by the angel at Bethlehem (2:10). Textual note: SR-GNT retains προσκυνήσαντες αὐτόν with 𝔓⁷⁵, ℵ, A, B, C, L, W, Θ, Ψ, and 𝔐, whereas Western Codex Bezae (D), Old Latin witnesses, and syrˢ omit it."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "LUK-24-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they were continually in the temple-complex, blessing God.",
+      "literary": "and they were continually in the temple courts, blessing God.",
+      "dynamic": "Day after day they gathered continuously in the temple courts, praising and blessing God.",
+      "exegetical_note": "Locks ἱερόν (‘temple-complex / temple courts’). Luke closes his Gospel with a breathtaking literary inclusio: the narrative that opened with Zechariah ministering in the temple amid silent longing (1:8–23) now concludes with the entire messianic community continually gathered in the temple courts blessing God (εὐλογοῦντες τὸν Θεόν), ready for the Spirit’s descent in Acts 2. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, C*, L) reads crisp εὐλογοῦντες τὸν Θεόν (without liturgical Amen), D reads αἰνοῦντες (‘praising’) alone, and 𝔐 (A, C², W, Θ, Ψ, 𝔐) conflates both verbs and appends a liturgical closing: αἰνοῦντες καὶ εὐλογοῦντες τὸν θεόν. Ἀμήν."
+    }
+  ]
+}

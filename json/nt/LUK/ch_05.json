@@ -1,0 +1,430 @@
+{
+  "book_code": "LUK",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-05-P1",
+      "title": "The Miraculous Catch and Call of the First Disciples",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "LUK-05-P2",
+      "title": "Cleansing a Man Covered with Leprosy",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "LUK-05-P3",
+      "title": "Forgiving and Healing a Paralyzed Man",
+      "start_verse": 17,
+      "end_verse": 26
+    },
+    {
+      "id": "LUK-05-P4",
+      "title": "The Call of Levi and Feast with Tax Collectors",
+      "start_verse": 27,
+      "end_verse": 32
+    },
+    {
+      "id": "LUK-05-P5",
+      "title": "Questioning Fasting: The Bridegroom, Garment, and Wineskins",
+      "start_verse": 33,
+      "end_verse": 39
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now it came-to-be, while the crowd was pressing-upon him and hearing the word of God, that he himself was standing beside the lake of Gennesaret,",
+      "literary": "One day, as the crowd pressed in upon him to hear the word of God, he stood beside the Lake of Gennesaret,",
+      "dynamic": "One day Jesus stood along the shore of Lake Gennesaret while a huge crowd pressed close around him to hear God’s word.",
+      "exegetical_note": "Lukan Septuagintal transition Ἐγένετο δὲ ἐν τῷ + articular infinitive (‘it came to be while...’) paired with periphrastic imperfect ἦν ἑστώς (‘was standing’). Luke consistently prefers the geographically exact Greek noun λίμνη (‘lake’, Gennesaret = Sea of Galilee) over Mark and Matthew’s Semitic θάλασσα (‘sea’). Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W) coordinates the two infinitives with καί (‘pressing upon him and hearing’), whereas 𝔐 (A, C, D, Θ) replaces καί with purpose genitive τοῦ (‘in order to hear’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and he saw two boats standing [moored] beside the lake, but the fishermen, having stepped-out from them, were washing the nets.",
+      "literary": "and he saw two boats moored at the water’s edge, while the fishermen had stepped out of them and were washing their nets.",
+      "dynamic": "He noticed two fishing boats drawn up at the edge of the water; the fishermen had already climbed out and were rinsing their nets.",
+      "exegetical_note": "Perfect participle ἑστῶτα (‘standing / moored’) echoes ἑστώς in v. 1, while imperfect ἔπλυνον (‘were washing’) depicts the tedious morning routine after a fruitless night’s labor. Textual note: SR-GNT (𝔓⁷⁵, B, D, L) preserves descriptive imperfect ἔπλυνον and word order ἀπʼ αὐτῶν ἀποβάντες, whereas 𝔐 (A, C, W) inverts the phrase and shifts to compound aorist ἀπέπλυναν (‘washed off’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having stepped into one of the boats, which was Simon’s, he asked him to put-out a little from the land. And having sat-down, he was teaching the crowds from the boat.",
+      "literary": "Stepping into one of the boats, the one belonging to Simon, he asked him to push out a short distance from the shore. Then he sat down and taught the crowds from the boat.",
+      "dynamic": "Jesus climbed into one of the boats—the one belonging to Simon—and asked him to push out a little way from shore. Sitting down in the boat, he began teaching the crowds.",
+      "exegetical_note": "Locks διδάσκω (‘teach’): inceptive/descriptive imperfect ἐδίδασκεν (‘was teaching’) paired with καθίσας (‘having sat down’, the traditional posture of a Jewish teacher) turns Simon’s boat into an acoustic amphitheater over the water. Textual note: SR-GNT (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L) omits the article before Σίμωνος and connects with Καθίσας δέ, whereas 𝔐 adds τοῦ before Σίμωνος and reads Καὶ καθίσας."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And when he ceased speaking, he said to Simon, ‘Put-out [sg.] into the deep, and let-down [pl.] your nets for a catch.’",
+      "literary": "When he finished speaking, he said to Simon, ‘Launch out toward deep water, and lower your nets for a haul.’",
+      "dynamic": "Once he finished teaching, he told Simon, ‘Now row out into the deep water and let down your nets for a catch.’",
+      "exegetical_note": "Notice the crisp shift in Greek number: aorist singular imperative Ἐπανάγαγε addresses Simon personally as helmsman (‘Put out’), whereas plural χαλάσατε τὰ δίκτυα ὑμῶν (‘let down your nets’) includes his crew. Deep-water daytime netting ran completely counter to Galilean fishermen’s expertise, since trammel nets were best worked in shallow water by night."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Simon said, ‘Master [overseer], having toiled through [an] entire night, we took nothing; yet upon your word I will let-down the nets.’",
+      "literary": "Simon answered, ‘Master, we labored the entire night and took in nothing; still, on the strength of your word I will lower the nets.’",
+      "dynamic": "‘Master,’ Simon replied, ‘we worked hard all through the night and did not catch a single thing. Still, because you say so, I will let down the nets.’",
+      "exegetical_note": "First of seven Lukan-exclusive occurrences of locked title ἐπιστάτης (‘Master / commander’, 5:5; 8:24 bis, 45; 9:33, 49; 17:13; strictly distinguished from διδάσκαλος ‘Teacher’). Simon defers to Jesus’s commanding word (ἐπὶ δὲ τῷ ῥήματί σου) despite expert skepticism. Textual note: SR-GNT (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L) reads anarthrous Σίμων, omits αὐτῷ and τῆς, and keeps plural τὰ δίκτυα (‘the nets’), whereas 𝔐 (A, C, W) adds ὁ, αὐτῷ, and τῆς and narrows to singular τὸ δίκτυον (‘the net’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having done this, they enclosed a great multitude of fish, and their nets were beginning-to-tear.",
+      "literary": "When they had done so, they enclosed such a vast shoal of fish that their nets began to tear.",
+      "dynamic": "They did as he told them, and they hauled in such a massive catch of fish that their nets started ripping apart.",
+      "exegetical_note": "Inceptive imperfect passive διερρήσσετο (‘were starting to tear / straining to rip’) captures the mounting crisis before the nets actually rupture. Textual note: SR-GNT (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L) reads plural τὰ δίκτυα with Hellenistic imperfect διερρήσσετο, whereas 𝔐 (A, C, W) harmonizes to v. 5’s singular τὸ δίκτυον with classical form διερρήγνυτο."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And they signaled to the partners in the other boat, that coming they might lend-a-hand to them; and they came, and they filled both the boats, so-that they were beginning-to-sink.",
+      "literary": "So they signaled to their partners in the other boat to come and help them. They came and filled both boats so full that they began to sink.",
+      "dynamic": "So they waved urgently to their partners in the other boat to come lend a hand. Their partners rushed over, and together they loaded both boats so heavily that they were almost going under.",
+      "exegetical_note": "Verb κατανεύω denotes gesturing or beckoning across the water (likely too far or too frantic to shout), and middle infinitive συλλαβέσθαι literally means ‘grasp alongside / take hold with’. Present passive infinitive βυθίζεσθαι conveys incipient peril (‘were starting to sink’). Textual note: 𝔐 adds a repeating article τοῖς before ἐν τῷ ἑτέρῳ πλοίῳ, absent in 𝔓⁴, 𝔓⁷⁵, ℵ, B, L."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having seen [this], Simon Peter fell-down at the knees of Jesus, saying, ‘Depart from me, because a sinful man I am, Lord!’",
+      "literary": "When Simon Peter saw it, he fell down at Jesus’s knees, saying, ‘Step away from me, for I am a sinful man, Lord!’",
+      "dynamic": "When Simon Peter saw what had happened, he dropped to his knees before Jesus and cried out, ‘Go away from me, Lord—I am a sinful man!’",
+      "exegetical_note": "Locks ἁμαρτωλός (‘sinner / sinful’) and Κύριος (‘Lord’). This is the sole occurrence of the double name Σίμων Πέτρος in Luke’s Gospel. Crucially, Simon’s address shifts from respectful Ἐπιστάτα (‘Master’, v. 5) to reverent Κύριε (‘Lord’), voicing the classic biblical dread of human unworthiness in the presence of divine holiness (cf. Isa 6:5; Judg 13:22)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "For astonishment seized him and all those with him, over the catch of the fish which they had-taken,",
+      "literary": "For awe had gripped him and all who were with him at the catch of fish they had taken,",
+      "dynamic": "Both he and everyone with him were overwhelmed with sheer amazement at the catch of fish they had brought in—",
+      "exegetical_note": "Noun θάμβος (‘awed astonishment / numinous dread’, echoed in Luke 4:36; Acts 3:10) with περιέσχεν (‘enveloped / gripped on all sides’) depicts an encounter with overwhelming divine power. Textual note: SR-GNT (𝔓⁷⁵, ℵ, B, L, W) reads plural relative ὧν attracted to genitive τῶν ἰχθύων, whereas 𝔐 (A, C, D, Θ) reads feminine singular ᾗ attracted to dative τῇ ἄγρᾳ (‘the catch’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and likewise also James and John, sons of Zebedee, who were partners with Simon. And Jesus said to Simon, ‘Do not keep-fearing; from the now [on], human-beings you will-be catching-alive.’",
+      "literary": "and so too James and John, sons of Zebedee, who were Simon’s partners. And Jesus said to Simon, ‘Do not be afraid; from now on you will be catching people alive.’",
+      "dynamic": "and the same astonishment seized Simon’s business partners, James and John, the sons of Zebedee. Then Jesus reassured Simon, ‘Do not be afraid. From this moment on, it is people you will be gathering in alive.’",
+      "exegetical_note": "Periphrastic future ἔσῃ ζωγρῶν (‘you will continually be catching alive’) uses the rare compound ζωγρέω (ζωός ‘alive’ + ἀγρεύω ‘capture’; elsewhere in the NT only 2 Tim 2:26). Unlike fish pulled from the water to die, Simon’s apostolic mission rescues human beings (ἀνθρώπους) into life. Note: 𝔓⁷⁵ reaches a codex lacuna after v. 10 (missing 5:11–36)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-05-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having brought-down the boats onto the land, having left all-things, they followed him.",
+      "literary": "And when they had brought their boats to shore, they left everything and followed him.",
+      "dynamic": "As soon as they beached their boats on shore, they left everything behind and followed him.",
+      "exegetical_note": "Locks ἀφίημι (‘leave’) and ἀκολουθέω (‘follow’). Luke sharpens the disciples’ renunciation to absolute πάντα (‘everything’—including the windfall catch itself!). Textual note: SR-GNT (ℵ, B, D, L, W) reads πάντα, whereas 𝔐 (A, C, Θ) substitutes intensive ἅπαντα (𝔓⁷⁵ is lacunose at 5:11–36)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-05-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be while he was in one of the cities, and behold, a man full of leprosy! And having seen Jesus, having fallen upon [his] face, he begged him, saying, ‘Lord, if you are-willing, you are-able to cleanse me.’",
+      "literary": "While he was in one of the towns, behold, there came a man covered with leprosy. Seeing Jesus, he fell with his face to the ground and begged him, ‘Lord, if you wish, you have power to cleanse me.’",
+      "dynamic": "While Jesus was in one of the towns, a man severely afflicted with leprosy appeared. The moment he saw Jesus, he threw himself facedown on the ground and pleaded, ‘Lord, if you are willing, you have the power to make me clean.’",
+      "exegetical_note": "Locks ἰδού (‘behold’) and Κύριος (‘Lord’). Luke’s vivid description πλήρης λέπρας (‘full of leprosy’) denotes an advanced ritual skin disease rendering the sufferer socially and cultically unclean under Lev 13–14 (not restricted to modern Hansen’s disease). Note ἐδεήθη is aorist passive deponent of δέομαι (‘beg / implore’), distinct from impersonal δεῖ. Textual note: SR-GNT (ℵ, B, L) reads ἰδὼν δέ, whereas 𝔐 reads καὶ ἰδών."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-05-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having stretched-out his hand, he touched him, saying, ‘I am-willing; be cleansed!’ And immediately the leprosy went-away from him.",
+      "literary": "Stretching out his hand, Jesus touched him and said, ‘I do wish it; be cleansed!’ Instantly the leprosy vanished from him.",
+      "dynamic": "Jesus reached out his hand and touched the man. ‘I am willing,’ he said. ‘Be clean!’ At once the leprosy vanished from him.",
+      "exegetical_note": "Locks εὐθέως (‘immediately / at once’). Under Lev 5:3, touching a leprous person transmitted ritual defilement, yet Jesus’s cleansing holiness flows outward instead—reversing contagion instantaneously. Textual note: SR-GNT (ℵ, B, D, L, W) reads present participle λέγων (‘saying’), whereas 𝔐 (A, C, Θ) reads aorist εἰπών."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-05-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he himself ordered him to tell no-one, ‘but having gone-away, show yourself to the priest, and offer concerning your cleansing just-as Moses commanded, for a testimony to them.’",
+      "literary": "Then Jesus instructed him to tell no one, ‘instead, go present yourself to the priest and offer what Moses prescribed for your cleansing, as a witness to them.’",
+      "dynamic": "Jesus strictly instructed him not to tell anyone, ‘but go straight to the priest, let him examine you, and present the offering Moses prescribed for your cleansing, as clear proof to them.’",
+      "exegetical_note": "Classic Greek dramatic shift from indirect infinitive (μηδενὶ εἰπεῖν, ‘to tell no one’) directly into vivid imperative speech (‘but go, show yourself...’). The priestly inspection and sacrificial offering follow Lev 14:2–32, serving εἰς μαρτύριον αὐτοῖς (‘as a testimony to them’—both confirming the man’s restoration to community life and testifying to the priests of God’s messianic work). Textual note: SR-GNT spells Μωϋσῆς with diaeresis vs. Byzantine Μωσῆς."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-05-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet the word concerning him was spreading-through all-the-more, and great crowds were coming-together to hear and to be-healed from their infirmities.",
+      "literary": "Yet word about him spread all the more, and large crowds kept gathering to hear him and to be healed of their ailments.",
+      "dynamic": "Even so, news about him spread even faster, and huge crowds kept gathering to listen to him and to be healed of their illnesses.",
+      "exegetical_note": "Locks θεραπεύω (‘heal’). Imperfects διήρχετο (‘kept spreading through’) and συνήρχοντο (‘kept assembling’) capture the surging momentum of Jesus’s Galilean fame. Textual note: SR-GNT (ℵ, B, L, Ξ) omits the agent phrase after θεραπεύεσθαι, whereas 𝔐 (A, C, D, W) explicitly inserts ὑπʼ αὐτοῦ (‘by him’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-05-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he himself was withdrawing in the desolate-places and praying.",
+      "literary": "But he himself would regularly withdraw to deserted places and pray.",
+      "dynamic": "Yet Jesus himself often slipped away into lonely places to pray.",
+      "exegetical_note": "Emphatic Αὐτὸς δέ (‘but he himself’) paired with periphrastic imperfect ἦν ὑποχωρῶν ... καὶ προσευχόμενος portrays Jesus’s habitual rhythm of solitary prayer amid intense public demand—a defining theme of Luke’s portrait of Jesus (cf. 3:21; 6:12; 9:18, 28; 11:1)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And it came-to-be on one of the days that he himself was teaching, and there were sitting Pharisees and teachers-of-the-law who had come from every village of Galilee and Judea and Jerusalem. And [the] power of [the] Lord was [present] for him to heal.",
+      "literary": "On one of those days, as he was teaching, Pharisees and teachers of the law were sitting there, having come from every village of Galilee and Judea and from Jerusalem. And the power of the Lord was with him to heal.",
+      "dynamic": "One day while Jesus was teaching, Pharisees and experts in the Law sat watching—men who had traveled from every village of Galilee and Judea as well as from Jerusalem. And the Lord’s power was present with Jesus to heal the sick.",
+      "exegetical_note": "Locks διδάσκω (‘teach’), Φαρισαῖος (‘Pharisee’), δύναμις (‘power’), Κύριος (‘Lord’), and ἰάομαι (‘heal’). Compound νομοδιδάσκαλος (‘teacher of the law’) occurs elsewhere in the NT only at Acts 5:34 and 1 Tim 1:7. Major textual crux: SR-GNT (ℵ, B, L, W, Ξ, 33; note 𝔓⁷⁵ is lacunose at 5:11–36) reads singular accusative αὐτόν as the subject of infinitive ἰᾶσθαι (‘for him [Jesus] to heal’), whereas 𝔐 (A, C, D, Θ, Ψ) shifts to plural object αὐτούς (‘to heal them’, referring to the gathered sick)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And behold, men carrying upon a bed a man who was paralyzed; and they were seeking to bring him in and to place [him] before him.",
+      "literary": "And behold, some men came carrying on a stretcher a man who was paralyzed, and they tried to bring him inside and lay him before Jesus.",
+      "dynamic": "Just then, several men arrived carrying a paralyzed man on a mat, trying to get him inside and lay him down in front of Jesus.",
+      "exegetical_note": "Locks ἰδού (‘behold’). Perfect passive participle παραλελυμένος (lit. ‘having been loosed/disabled at the side’) is Luke’s preferred medical term for paralysis (cf. Acts 8:7; 9:33), replacing Mark’s popular adjective παραλυτικός."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And not having found by-what-way they might bring him in because-of the crowd, having gone-up onto the housetop, through the roof-tiles they let him down with the little-cot into the midst in-front-of Jesus.",
+      "literary": "Finding no way to bring him in because of the crowd, they went up onto the roof and lowered him on his cot through the tiles right into the middle of the gathering, in front of Jesus.",
+      "dynamic": "Unable to push through the packed crowd, they climbed up onto the roof, removed some of the tiles, and lowered him on his mat right into the center of the room in front of Jesus.",
+      "exegetical_note": "Writing for Greco-Roman urban readers, Luke describes lowering the man διὰ τῶν κεράμων (‘through the terracotta roof tiles’) rather than digging through a Galilean mud-and-branch roof (cf. Mark 2:4). Diminutive κλινίδιον (‘small cot / pallet’) highlights portability."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having seen their faith, he said, ‘Man, your sins have-been-forgiven [to] you.’",
+      "literary": "Seeing their faith, he said, ‘My friend, your sins have been forgiven.’",
+      "dynamic": "Seeing their determined faith, Jesus said to him, ‘My friend, your sins are completely forgiven.’",
+      "exegetical_note": "Locks πίστις (‘faith’) and ἀφίημι (‘forgive’). Doric/Koine perfect passive ἀφέωνται (‘have been forgiven [and stand forgiven]’) functions as a divine passive announcing God’s accomplished pardon, cutting straight past physical need to spiritual restoration. Vocative Ἄνθρωπε (‘Man / Friend’) is respectful yet direct. Textual note: SR-GNT (ℵ, B, L, W) omits αὐτῷ after εἶπεν, whereas 𝔐 (A, C, D, Θ) supplies it."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the scribes and the Pharisees began to reason-within-themselves, saying, ‘Who is this [one] who speaks blasphemies? Who is-able to forgive sins except God alone?’",
+      "literary": "Then the scribes and the Pharisees began to question within themselves, ‘Who is this man voicing blasphemies? Who holds power to forgive sins apart from God alone?’",
+      "dynamic": "At once the teachers of the Law and the Pharisees began thinking to themselves, ‘Who does this man think he is, talking such blasphemy? Who has the power to forgive sins except God alone?’",
+      "exegetical_note": "Locks γραμματεύς (‘scribe’ / ODV ‘teacher of the Law’), Φαρισαῖος (‘Pharisee’), and ἀφίημι (‘forgive’). Their theological premise is completely orthodox under Israel’s Scriptures (Exod 34:6–7; Isa 43:25): forgiving sin belongs strictly to YHWH alone—precisely why Jesus’s claim forces a decisive Christological verdict."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus, having perceived their reasonings, answering said to them, ‘Why are you reasoning in your hearts?",
+      "literary": "Perceiving their inward thoughts, Jesus answered them, ‘Why do you raise such questions in your hearts?",
+      "dynamic": "Jesus knew exactly what they were thinking and confronted them: ‘Why are you brooding over these questions in your hearts?",
+      "exegetical_note": "Locks καρδία (‘heart’, the biblical center of intellect and moral deliberation). Compound participle ἐπιγνούς (‘having fully perceived / known directly’) underscores Jesus’s supernatural discernment of unspoken thoughts (τοὺς διαλογισμοὺς αὐτῶν)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Which is easier, to say, “Your sins have-been-forgiven [to] you,” or to say, “Rise and walk”?",
+      "literary": "Which comes easier: to declare, “Your sins have been forgiven,” or to command, “Stand up and walk”?",
+      "dynamic": "Which is easier to say: “Your sins are forgiven,” or “Get up and walk”?",
+      "exegetical_note": "Locks ἀφίημι (‘forgive’) and ἐγείρω (‘rise’). The logic is razor-sharp: declaring invisible forgiveness is easier to pronounce without immediate disproof, whereas commanding a paralyzed body to walk risks instant public exposure—making the visible miracle verifiable proof of the invisible pardon. Textual note: SR-GNT (ℵ, B, D, L, W) reads active imperative Ἔγειρε, whereas 𝔐 reads middle Ἔγειραι."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet in-order-that you may know that the Son of Man has authority upon the earth to forgive sins’—he said to the paralyzed [man]—‘to you I say, rise, and having picked-up your little-cot, go into your house.’",
+      "literary": "Yet so you may understand that the Son of Man holds authority on earth to forgive sins’—he turned to the paralyzed man—‘I command you: rise, lift your cot, and return home.’",
+      "dynamic": "To prove to you that the Son of Man holds authority right here on earth to forgive sins’—he turned to the paralyzed man—‘I command you: get up, pick up your mat, and walk home.’",
+      "exegetical_note": "First occurrence in Luke of locked title υἱὸς τοῦ ἀνθρώπου (‘Son of Man’, evoking Dan 7:13–14’s heavenly ruler endowed with divine jurisdiction), paired with locked lemmas ἐξουσία (‘authority’), ἀφίημι (‘forgive’), and ἐγείρω (‘rise’). The abrupt syntactic break mid-sentence dramatizes Jesus turning directly from skeptical scholars to the healed man. Textual note: SR-GNT (ℵ, B, L) fronts ὁ Υἱὸς τοῦ Ἀνθρώπου before ἐξουσίαν ἔχει and reads active ἔγειρε, whereas 𝔐 fronts ἐξουσίαν ἔχει and reads middle ἔγειραι."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And instantly having stood-up before them, having picked-up [that] upon which he was lying, he went-away to his house, glorifying God.",
+      "literary": "Instantly he stood up right before their eyes, picked up what he had been lying on, and went home glorifying God.",
+      "dynamic": "At that very instant, the man sprang to his feet in front of everyone, lifted the mat he had been lying on, and headed home praising God.",
+      "exegetical_note": "Adverb παραχρῆμα (‘on the spot / instantly’, 10× in Luke and 6× in Acts, 16 of 19 NT occurrences!) emphasizes immediate, indisputable divine restoration, answered by Luke’s signature theme of spontaneous doxology (δοξάζων τὸν Θεόν, cf. 2:20; 5:26; 7:16; 13:13; 17:15; 18:43)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-05-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And amazement seized all, and they were glorifying God, and they were filled with fear, saying, ‘We have-seen extraordinary-things today!’",
+      "literary": "Astonishment gripped everyone, and they praised God, filled with reverent awe, saying, ‘We have seen extraordinary wonders today!’",
+      "dynamic": "Everyone there was swept up in utter amazement and praised God. Filled with reverent awe, they exclaimed, ‘We have witnessed astonishing things today!’",
+      "exegetical_note": "Features two signature Lukan words: NT hapax παράδοξα (‘things beyond expectation / extraordinary wonders’) and locked eschatological adverb σήμερον (‘today’, resonating across Luke’s salvation-history arc: 2:11; 4:21; 19:5, 9; 23:43). Noun ἔκστασις (‘being beside oneself with amazement’) paired with φόβος (‘reverent awe’) marks genuine encounter with God’s saving intervention."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And after these-things he went-out and observed a tax-collector by name Levi sitting at the tax-booth, and he said to him, ‘Follow me.’",
+      "literary": "After this he went out and saw a tax collector named Levi sitting at the toll booth, and he said to him, ‘Follow me.’",
+      "dynamic": "Afterward, Jesus went out and spotted a tax collector named Levi seated at his toll booth. ‘Follow me,’ Jesus told him.",
+      "exegetical_note": "Locks τελώνης (‘tax collector’, local customs/toll contractor under Herod Antipas, despised for extortion and collaboration) and ἀκολουθέω (‘follow’). Present imperative Ἀκολούθει μοι summons Levi into ongoing, life-altering discipleship. Verb ἐθεάσατο (‘looked attentively upon / beheld’) suggests deliberate, purposeful calling rather than a casual glance."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having left-behind all-things, having risen-up, he began-following him.",
+      "literary": "Leaving everything behind, he stood up and followed him.",
+      "dynamic": "Levi immediately got up, walked away from everything, and became his follower.",
+      "exegetical_note": "Locks ἀκολουθέω (‘follow’). Unlike fishermen who might return to nets, a tax collector walking out on his ledger and toll booth severed his livelihood permanently. Textual note: SR-GNT (ℵ, B, D, L) reads πάντα and inceptive imperfect ἠκολούθει (‘began following / kept following’), whereas 𝔐 (A, C, W) reads ἅπαντα and aorist ἠκολούθησεν."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Levi made a great reception for him in his house, and there was a great crowd of tax-collectors and others who were reclining-at-table with them.",
+      "literary": "Then Levi gave a grand banquet for him at his home, and a large crowd of tax collectors and others were reclining at table with them.",
+      "dynamic": "Then Levi hosted a lavish feast for Jesus at his house, and a large crowd of tax collectors and other guests joined them at the table.",
+      "exegetical_note": "Locks τελώνης (‘tax collector’). Noun δοχή (‘reception / lavish banquet’, elsewhere in NT only Luke 14:13) launches Luke’s prominent motif of Jesus’s inclusive table fellowship as a foretaste of the messianic banquet. Textual note: SR-GNT (ℵ, B, L) places πολύς immediately after ὄχλος, whereas 𝔐 places it after τελωνῶν."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the Pharisees and their scribes were grumbling against his disciples, saying, ‘Why with the tax-collectors and sinners do you eat and drink?’",
+      "literary": "The Pharisees and their scribes grumbled at his disciples, saying, ‘Why do you eat and drink with tax collectors and sinners?’",
+      "dynamic": "The Pharisees and the teachers of the Law from their party complained bitterly to Jesus’s disciples, ‘Why are you sharing meals and drinks with tax collectors and sinners?’",
+      "exegetical_note": "Locks Φαρισαῖος (‘Pharisee’), γραμματεύς (‘scribe’ / ODV ‘teacher of the Law’), μαθητής (‘disciple’), τελώνης (‘tax collector’), and ἁμαρτωλός (‘sinner’). Imperfect ἐγόγγυζον (‘were grumbling’) intentionally recalls Israel’s wilderness murmuring in Exodus and Numbers LXX (cf. Luke 15:2; 19:7). Textual note: SR-GNT (𝔓⁴, ℵ, B, L, W; note 𝔓⁴ resumes at 5:30) orders ‘the Pharisees and their scribes’, whereas 𝔐 (A, C, D, Θ) reverses to ‘their scribes and the Pharisees’."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Jesus said to them, ‘Those who-are-healthy do not have need of a physician, but those who-are-ill.",
+      "literary": "Jesus answered them, ‘Healthy people do not require a physician; those who are ill do.",
+      "dynamic": "Jesus answered them, ‘Healthy people do not need a doctor—sick people do.",
+      "exegetical_note": "Jesus reframes scandalous table fellowship through a crisp Greco-Roman and Jewish proverb about a physician (ἰατρός): proximity to moral illness is not contamination, but healing mission. Verb ὑγιαίνω (‘be sound / healthy’, characteristic of Luke—5:31; 7:10; 15:27—and the Pastorals) contrasts with idiomatic οἱ κακῶς ἔχοντες (‘those faring badly / who are ill’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-05-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "I have not come to call righteous [ones], but sinners to repentance.’",
+      "literary": "I did not come to summon the righteous, but sinners into repentance.’",
+      "dynamic": "I have not come to invite the righteous, but to call sinners to turn back to God in repentance.’",
+      "exegetical_note": "Locks ἁμαρτωλός (‘sinner’) and μετάνοια (‘repentance’). Perfect ἐλήλυθα (‘I have come [with enduring mission]’) declares Jesus’s programmatic purpose, and Luke uniquely adds εἰς μετάνοιαν (‘to repentance’, absent in Mark 2:17 / Matt 9:13), clarifying that Jesus’s welcome of sinners always summons them to transformed covenant life."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now they said to him, ‘The disciples of John fast frequently and make petitions, likewise also those of the Pharisees, but yours eat and drink.’",
+      "literary": "They said to him, ‘John’s disciples fast often and offer prayers, and so do the disciples of the Pharisees, yet yours keep on eating and drinking.’",
+      "dynamic": "Then they pointed out to him, ‘John’s followers fast regularly and devote themselves to prayer, and the disciples of the Pharisees do the same—but your disciples just keep eating and drinking!’",
+      "exegetical_note": "Locks μαθητής (‘disciple’) and Φαρισαῖος (‘Pharisee’). Luke uniquely pairs fasting with ‘making petitions’ (δεήσεις ποιοῦνται), reflecting devout Second Temple piety (e.g., Monday/Thursday fasts, cf. 18:12). Textual note: SR-GNT (𝔓⁴, ℵ*, B, L, f¹) frames the remark as a blunt statement (with Hellenistic aorist εἶπαν), whereas 𝔐 (A, C, D, W, Θ) inserts Διὰ τί (‘Why...?’) to turn it into a question harmonized with Mark 2:18 / Matt 9:14."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus said to them, ‘You are not able to make the sons of the bridal-chamber fast while the bridegroom is with them, [are you]?",
+      "literary": "Jesus said to them, ‘Can you force the bridal attendants to fast so long as the bridegroom stays with them?",
+      "dynamic": "Jesus answered them, ‘Can you expect the wedding guests to fast while the bridegroom is still right there celebrating with them?",
+      "exegetical_note": "Semitic idiom τοὺς υἱοὺς τοῦ νυμφῶνος (‘sons of the bridal chamber’) designates the groom’s close wedding attendants and guests. Question particle μή expects an emphatic ‘No!’—evoking the prophetic image of YHWH as Israel’s joyful bridegroom (Isa 62:5; Hos 2:19–20) now embodied in Jesus’s presence. Textual note: SR-GNT (𝔓⁴, ℵ, B, L, W) explicitly includes ὁ Ἰησοῦς, omitted in 𝔐 (A, C, Θ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Yet days will come—and when the bridegroom is taken-away from them, then they will fast in those days.’",
+      "literary": "Yet days are coming when the bridegroom will be removed from them; in those days they shall fast.’",
+      "dynamic": "But the day is coming when the bridegroom will be torn away from them; in those days they will certainly fast.’",
+      "exegetical_note": "First veiled passion prediction in Luke’s Gospel: aorist passive subjunctive ἀπαρθῇ (‘be taken / snatched away’, echoing Isa 53:8 LXX’s αἴρεται ἀπὸ τῆς γῆς ἡ ζωὴ αὐτοῦ) casts a sudden shadow of violent removal over the wedding celebration."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now he was also speaking a parable [comparison] to them: ‘No-one, having torn a patch from a new garment, puts [it] upon an old garment; otherwise he will both tear the new, and the patch from the new will not match the old.",
+      "literary": "He also told them a parable: ‘No one tears a piece from a new garment to patch an old garment; if he does, he will tear the new one, and the patch from the new will not match the old.",
+      "dynamic": "Then he illustrated his point with a parable: ‘Nobody tears a strip out of a brand-new cloak to mend an old one. If you do, you ruin the new cloak, and besides, the new patch will never match the old fabric.",
+      "exegetical_note": "Locks παραβολή (‘parable’). Luke sharpens the image from Mark 2:21: tearing a patch out of a new garment destroys the new while clashing with the old (οὐ συμφωνήσει, lit. ‘will not harmonize / agree’). Textual note: SR-GNT (𝔓⁴, ℵ, B, D, L, W; 𝔓⁷⁵ lacunose through v. 36) reads ἀπὸ ἱματίου καινοῦ σχίσας, future verbs σχίσει and συμφωνήσει, and repeats τὸ ἐπίβλημα, whereas 𝔐 (A, C, Θ) drops ἀπό, σχίσας, and the repeated τὸ ἐπίβλημα, shifting to present tense σχίζει and συμφωνεῖ."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And no-one puts new wine into old wineskins; otherwise the new wine will burst the wineskins, and it itself will be poured-out, and the wineskins will be ruined.",
+      "literary": "And no one pours new wine into old wineskins; if he does, the new wine will burst the skins, the wine itself will be spilled, and the skins will be ruined.",
+      "dynamic": "In the same way, nobody pours newly pressed wine into old, brittle wineskins. If you do, the fermenting wine will split the skins open—the wine will pour out, and the skins will be destroyed.",
+      "exegetical_note": "Freshly pressed grape juice (οἶνος νέος) continues fermenting and expanding; supple new goatskins stretch with the pressure, whereas dried, stretched old skins split open. Note: 𝔓⁷⁵ resumes at v. 37 and supports SR-GNT’s articular order ὁ οἶνος ὁ νέος (with ℵ, B, L) vs. 𝔐 ὁ νέος οἶνος."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Rather, new wine must-be-put into fresh wineskins.",
+      "literary": "No, new wine must be poured into fresh wineskins.",
+      "dynamic": "New wine belongs in fresh wineskins.",
+      "exegetical_note": "Contains the lone verbal adjective of obligation (-τέος) in the entire NT, βλητέον (‘must be poured / put’). Luke distinguishes ‘young/newly made’ wine (νέος) from ‘fresh/unused’ wineskins (καινός). Textual note: SR-GNT (𝔓⁴, 𝔓⁷⁵, ℵ, B, L, 33) ends crisply at βλητέον, whereas 𝔐 (A, C, D, W, Θ) appends καὶ ἀμφότεροι συντηροῦνται (‘and both are preserved’), harmonized from Matt 9:17."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LUK-05-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "No-one having drunk old [wine] desires new; for he says, “The old is good.”’",
+      "literary": "Nobody who has drunk aged wine craves the new, for he says, “The old is good.”’",
+      "dynamic": "Yet no one who has been drinking aged wine wants the new, because they say, “The old is just fine.”’",
+      "exegetical_note": "Unique to Luke among the Gospels, closing the controversy with gentle, searching realism about why those steeped in familiar religious forms resist the unsettling novelty of the kingdom. Textual note: SR-GNT (𝔓⁴, 𝔓⁷⁵, ℵ, B, L, W) omits initial Καί and εὐθέως (‘immediately’) and reads positive adjective χρηστός (‘good / mellow’), whereas 𝔐 (A, C, Θ, Ψ) adds Καί and εὐθέως and upgrades to comparative χρηστότερος (‘better’). Western witnesses (D, Old Latin) omit v. 39 entirely—an early shortening likely reflecting harmonization to Mark 2:22 / Matt 9:17."
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "book_code": "LUK",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High)",
+  "pericopes": [
+    {
+      "id": "LUK-04-P1",
+      "title": "Jesus Tested by the Devil in the Wilderness",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "LUK-04-P2",
+      "title": "Jesus Proclaims Jubilee Release and Is Rejected at Nazareth",
+      "start_verse": 14,
+      "end_verse": 30
+    },
+    {
+      "id": "LUK-04-P3",
+      "title": "Expelling an Unclean Spirit in the Capernaum Synagogue",
+      "start_verse": 31,
+      "end_verse": 37
+    },
+    {
+      "id": "LUK-04-P4",
+      "title": "Healing Simon’s Mother-in-Law and Many at Sundown",
+      "start_verse": 38,
+      "end_verse": 41
+    },
+    {
+      "id": "LUK-04-P5",
+      "title": "The Necessary Mission to Proclaim the Kingdom of God",
+      "start_verse": 42,
+      "end_verse": 44
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now Jesus, full of [the] Holy Spirit, returned from the Jordan, and was being-led in the Spirit in the wilderness",
+      "literary": "Filled with the Holy Spirit, Jesus turned back from the Jordan and was guided by the Spirit through the wilderness",
+      "dynamic": "Filled with the Holy Spirit, Jesus turned back from the Jordan River and was guided by the Spirit out in the wilderness",
+      "exegetical_note": "Locks Πνεῦμα Ἅγιον (‘Holy Spirit’). Imperfect passive ἤγετο (‘was continuously led/guided’) portrays Jesus not as a helpless victim but as the Spirit-empowered Son stepping into Israel’s forty-year wilderness proving ground (Deut 8:2). Both 𝔓⁴ and 𝔓⁷⁵ are extant here at 4:1–2 (before both break off into lacunae at 4:3!). Text-critical note: SR-GNT reads πλήρης Πνεύματος Ἁγίου and static ἐν τῇ ἐρήμῳ (‘in the wilderness’, 𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, Θ) orders πνεύματος ἁγίου πλήρης and reads directional εἰς τὴν ἔρημον (‘into the wilderness’, conforming to Matt 4:1 / Mark 1:12)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "forty days, being-tested by the devil [Slanderer]. And he ate nothing in those days, and [when] they were brought-to-an-end, he hungered.",
+      "literary": "for forty days, undergoing testing from the devil. He consumed nothing throughout those days, and when they concluded, hunger seized him.",
+      "dynamic": "for forty days, where he was tested by the devil. During all those days he ate nothing at all, and by the time they were over, he was deeply hungry.",
+      "exegetical_note": "Locks διάβολος (‘devil’, strictly distinct from Σατανᾶς). Present passive participle πειραζόμενος indicates continuous testing across the entire forty-day fast (echoing Moses on Sinai, Exod 34:28, and Israel’s forty wilderness years, Deut 8:2–3). Text-critical note: SR-GNT reads Koine τεσσεράκοντα and omits ὕστερον before ἐπείνασεν (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, Θ) spells τεσσαράκοντα and adds ὕστερον (‘afterward’) by assimilation to Matt 4:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then the devil [Slanderer] said to him, ‘If Son you are of God, speak to this stone so-that it may-become [a] loaf-of-bread.’",
+      "literary": "The devil said to him, ‘If you are the Son of God, turn this stone into a loaf of bread by your word.’",
+      "dynamic": "Then the devil challenged him: ‘If you are the Son of God, command this stone to turn into a loaf of bread.’",
+      "exegetical_note": "Locks διάβολος (‘devil’) and Υἱὸς τοῦ Θεοῦ (‘Son of God’). First-class conditional Εἰ Υἱὸς εἶ τοῦ Θεοῦ (‘If—as the heavenly voice just declared in 3:22—you are Son of God’) dares Jesus to exploit his divine sonship for immediate self-gratification; note Luke’s vivid singular ‘this stone ... a loaf’ (contrast Matthew’s plural ‘these stones ... loaves’). Minor conjunction difference: SR-GNT reads Εἶπεν δέ (ℵ, B, D, L, W) against Byzantine Καὶ εἶπεν (A, Θ, 𝔐)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus answered to him, ‘It-has-been-written, “Not upon bread alone shall the human-being live.”’",
+      "literary": "Jesus answered him, ‘It stands written, “A person shall not live by bread alone.”’",
+      "dynamic": "Jesus replied to him, ‘Scripture declares, “Human beings do not live on bread alone.”’",
+      "exegetical_note": "Cites Deut 8:3 LXX, teaching covenantal dependence on God’s sustaining providence rather than miraculous self-service. Important text-critical note: SR-GNT follows the earliest Alexandrian witnesses (ℵ, B, L, W; note both 𝔓⁴ and 𝔓⁷⁵ are lacunose across 4:3–28) in reading the concise quotation ending at ὁ ἄνθρωπος without λέγων, whereas Byzantine 𝔐 (A, D, Θ) adds λέγων (‘saying’) and supplies the second half of Deut 8:3 (ἀλλʼ ἐπὶ παντὶ ῥήματι θεοῦ ‘but by every word of God’) by harmonization to Matt 4:4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-led-up him, he showed him all the kingdoms of the inhabited-world in [a] moment of time.",
+      "literary": "Then leading him up, he showed him all the kingdoms of the inhabited world in a single instant.",
+      "dynamic": "Then the devil brought him up to a high vantage point and showed him all the kingdoms of the world in a single flash of time.",
+      "exegetical_note": "Notice Luke reverses Matthew’s second and third tests so that Jerusalem and the Temple form the climactic finale (vv. 9–12), aligning with Luke’s Jerusalem-centered geography! Locks βασιλεία (‘kingdom’); οἰκουμένη (‘inhabited world / Roman Empire’) echoes 2:1. Important text-critical note: SR-GNT reads concise Καὶ ἀναγαγὼν αὐτὸν ἔδειξεν (ℵ, B, L, W), whereas Byzantine 𝔐 (A, D, Θ) inserts ὁ διάβολος εἰς ὄρος ὑψηλόν (‘the devil to a high mountain’) by scribal harmonization to Matt 4:8."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And the devil [Slanderer] said to him, ‘To you I will give all this authority and their glory, because to me it has been handed-over, and to whomever I wish, I give it.",
+      "literary": "And the devil said to him, ‘All this authority and their splendor I will grant to you, for it has been committed to me, and I bestow it on anyone I please.",
+      "dynamic": "The devil told him, ‘I will give you authority over all these kingdoms and all their splendor, because it has been turned over to me, and I can hand it to anyone I want.",
+      "exegetical_note": "Locks διάβολος (‘devil’) and ἐξουσία (‘authority’). Unique to Luke is the devil’s audacious boast ὅτι ἐμοὶ παραδέδοται (‘because it has been handed over to me’, perfect passive)—an arrogant half-truth exploiting fallen human idolatry to offer Jesus the Davidic inheritance of the nations (Ps 2:8) without the cross."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "You therefore, if you will worship before me, it will be yours—all [of it].’",
+      "literary": "So if you will bow down and worship before me, it shall all be yours.’",
+      "dynamic": "All of it will belong to you, if you will only bow down and worship me.’",
+      "exegetical_note": "Verb προσκυνέω (‘prostrate oneself in worship / homage’) reveals the catastrophic price of the devil’s shortcut: transferring exclusive devotion from God to the adversary."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Jesus said to him, ‘It-has-been-written: “[The] Lord your God you shall worship, and to him alone you shall render-worshipful-service.”’",
+      "literary": "Jesus answered him, ‘It stands written: “Worship the Lord your God, and give sacred service to him alone.”’",
+      "dynamic": "Jesus answered him, ‘Scripture commands: “Worship the Lord your God, and serve him alone.”’",
+      "exegetical_note": "Cites Deut 6:13 LXX, pairing προσκυνέω (‘worship’) with λατρεύω (‘render consecrated service’, echoing 1:74; 2:37) and locking Κύριος (‘Lord’). Important text-critical note: SR-GNT omits Ὕπαγε ὀπίσω μου, Σατανᾶ (‘Get behind me, Satan’, absent from ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, Θ) inserts it from Matt 4:10 / 16:23 (alongside word-order shift Προσκυνήσεις κύριον τὸν θεόν σου)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then he led him into Jerusalem and stood [set] him upon the pinnacle [wing] of the temple-complex [temple-courts], and said to him, ‘If Son you are of God, cast yourself down from-here;",
+      "literary": "Then he led him to Jerusalem and stood him upon the parapet of the temple, saying, ‘If you are the Son of God, cast yourself down from this spot;",
+      "dynamic": "Next, the devil took him to Jerusalem, stood him on the highest edge of the temple courts, and said to him, ‘If you are the Son of God, jump down from here!",
+      "exegetical_note": "Locks ἱερόν (‘temple complex / temple courts’, strictly distinct from inner sanctuary ναός) and Υἱὸς τοῦ Θεοῦ (‘Son of God’). Noun πτερύγιον (‘little wing / parapet’) likely denotes the towering southeastern corner of Herod’s Royal Portico overlooking the steep Kidron Valley. Minor differences: SR-GNT reads Ἤγαγεν δέ and omits a second αὐτόν after ἔστησεν (ℵ, B, L, W), whereas Byzantine 𝔐 (A, D, Θ) reads Καὶ ἤγαγεν and adds αὐτόν."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "for it-has-been-written:\n“To his angels he will command concerning you, to guard you carefully,”",
+      "literary": "for it stands written:\n“He will give his angels orders concerning you, to guard you safely,”",
+      "dynamic": "For Scripture promises:\n“He will command his angels to watch over you and keep you safe,”",
+      "exegetical_note": "The devil quotes Ps 91:11 (90:11 LXX), uniquely preserving in Luke the verb τοῦ διαφυλάξαι σε (‘to guard you thoroughly’, omitted in Matt 4:6) while still omitting the qualifying clause ‘in all your ways’—twisting God’s promise of protection during obedience into a dare for reckless self-dramatization."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "and:\n“Upon hands they will lift you,\nlest-ever you strike your foot against [a] stone.”’",
+      "literary": "and:\n“In their hands they will lift you up,\nso that you will never strike your foot against a stone.”’",
+      "dynamic": "and:\n“They will catch you in their hands,\nso that your foot will not even strike a stone.”’",
+      "exegetical_note": "Continues Ps 91:12 (90:12 LXX). Minor syntactic difference: SR-GNT repeats recitative ὅτι after καί (ℵ, B, D, L, W), whereas Byzantine 𝔐 (A, Θ) omits ὅτι."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And answering, Jesus said to him, ‘It-has-been-said, “You shall not put-to-the-test [the] Lord your God.”’",
+      "literary": "Jesus answered him, ‘It stands spoken, “Do not put the Lord your God to the test.”’",
+      "dynamic": "Jesus replied to him, ‘Scripture also says, “Do not put the Lord your God to the test.”’",
+      "exegetical_note": "Cites Deut 6:16 LXX (recalling Israel’s faithless demand for a sign at Massah, Exod 17:1–7) and locks Κύριος (‘Lord’). Perfect passive Εἴρηται (‘It stands spoken’) invokes God’s own living utterance as the final word defeating Scripture misuse."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LUK-04-P1",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-finished every test, the devil [Slanderer] withdrew from him until [an] opportune-time.",
+      "literary": "Having completed every test, the devil drew away from him to await another fitting moment.",
+      "dynamic": "Having come to the end of every test, the devil left Jesus alone until another opportune moment.",
+      "exegetical_note": "Ominous Lukan foresight: locks διάβολος (‘devil’) and notes he departs only ἄχρι καιροῦ (‘until an appointed/opportune time’)—foreshadowing Satan’s climactic return at the Passion when Satan enters Judas (22:3) and Jesus confronts ‘the power of darkness’ (22:53)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus returned in the power of the Spirit into Galilee; and [a] report went-out through all the surrounding-region concerning him.",
+      "literary": "Then Jesus returned in the power of the Spirit to Galilee, and word about him spread throughout the entire surrounding region.",
+      "dynamic": "Empowered by the Spirit, Jesus returned to Galilee, and news about him rapidly spread across the whole surrounding district.",
+      "exegetical_note": "Locks δύναμις (‘power’, echoing Gabriel’s promise in 1:35 and anticipating Acts 1:8; 10:38). Having entered the desert ‘full of the Holy Spirit’ (v. 1), Jesus emerges victorious ‘in the power of the Spirit’ to launch his Galilean ministry."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he himself was teaching in their synagogues, being-glorified by all.",
+      "literary": "He taught in their synagogues and was praised by everyone.",
+      "dynamic": "He began teaching regularly in their synagogues, earning admiration and praise from everyone.",
+      "exegetical_note": "Locks διδάσκω (‘teach’) and συναγωγή (‘synagogue’). Imperfect ἐδίδασκεν and present passive participle δοξαζόμενος summarize an initial season of enthusiastic popular acclaim prior to the programmatic Nazareth confrontation (vv. 16–30)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he came into Nazara, where he was having-been-brought-up, and he entered according-to his custom on the day of the Sabbaths into the synagogue, and stood-up to read.",
+      "literary": "He came to Nazareth, where he had been raised; and according to his custom, he entered the synagogue on the Sabbath day and stood up to read.",
+      "dynamic": "When he came to Nazareth, the town where he had grown up, he went into the synagogue on the Sabbath day as he regularly did, and he stood up to read the Scripture.",
+      "exegetical_note": "Locks σάββατον (‘Sabbath’, idiomatic plural τῶν Σαββάτων for a single Sabbath day) and συναγωγή (‘synagogue’). Provides our earliest firsthand literary portrait of a first-century synagogue service: standing respectfully to read the Haftarah (Prophetic lesson) and sitting down to expound it (v. 20). Text-critical note: SR-GNT preserves the archaic indeclinable Aramaic-like spelling Ναζαρά (ℵ*, B*, Ξ; cf. Matt 4:13), whereas Byzantine 𝔐 (A, D, L, W, Θ) regularizes to τὴν Ναζαρέτ."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And there was handed to him [a] scroll of the prophet Isaiah, and having-opened the scroll, he found the place where it was having-been-written:",
+      "literary": "The scroll of the prophet Isaiah was handed to him. Unrolling the scroll, he found the place where it stood written:",
+      "dynamic": "The attendant handed him the scroll of the prophet Isaiah. Unrolling it, Jesus located the passage where it is written:",
+      "exegetical_note": "Locks προφήτης (‘prophet’). Periphrastic pluperfect passive ἦν γεγραμμένον underscores Scripture’s authoritative voice. Text-critical note: SR-GNT reads τοῦ προφήτου Ἠσαΐου and ἀνοίξας (‘having opened’, ℵ, B, L, W, Ξ), whereas Byzantine 𝔐 (A, D, Θ) orders Ἠσαΐου τοῦ προφήτου and substitutes the more technical scroll verb ἀναπτύξας (‘having unrolled’, matching πτύξας ‘rolling up’ in v. 20)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "‘[The] Spirit of [the] Lord [is] upon me,\nbecause-of which he anointed me to proclaim-good-news to [the] poor;\nhe has sent-forth me to proclaim [herald] to captives release,\nand to [the] blind recovery-of-sight,\nto send-forth [the] shattered in release,",
+      "literary": "‘The Lord’s Spirit rests upon me,\nfor he anointed me to proclaim good news to the poor.\nHe has sent me to herald release for captives\nand restored sight for the blind,\nto send forth the broken in release,",
+      "dynamic": "‘The Spirit of the Lord is upon me,\nbecause he has anointed me to announce good news to the poor.\nHe has sent me to proclaim freedom for captives\nand restored sight for the blind,\nto liberate all who are crushed and oppressed,",
+      "exegetical_note": "Jesus’s programmatic Nazareth Manifesto fuses Isa 61:1–2 LXX with Isa 58:6 LXX (‘send forth the shattered in release’)—uniting locked Lukan terms Κύριος, εὐαγγελίζω (‘proclaim good news’), κηρύσσω (‘proclaim’), and twofold Jubilee ἄφεσις (‘release / liberty’, Lev 25:10; Deut 15:1), while ἔχρισέν (‘anointed’) directly grounds his messianic title Χριστός! Major text-critical crux: SR-GNT follows the earliest Alexandrian and Western witnesses (ℵ, B, D, L, W, Ξ; note that both 𝔓⁴ and 𝔓⁷⁵ are lacunose across 4:3–28/33!) in moving directly from ἀπέσταλκέν με to κηρύξαι αἰχμαλώτοις ἄφεσιν, whereas Byzantine 𝔐 (A, Θ, Ψ) inserts ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν (‘to heal the brokenhearted’) through scribal harmonization to the fuller LXX text of Isa 61:1."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": true,
+      "byzantine_only": false,
+      "analytical": "to proclaim [herald] [an] acceptable year of [the] Lord.’",
+      "literary": "to proclaim the year of the Lord’s welcome favor.’",
+      "dynamic": "to announce the year when the Lord shows his favor.’",
+      "exegetical_note": "Cites Isa 61:2a LXX, locking κηρύσσω (‘proclaim’) and Κύριος (‘Lord’). Crucially, Jesus stops reading mid-sentence right before Isaiah’s next clause (‘and the day of vengeance of our God’!), spotlighting his present ministry as the eschatological Year of Jubilee—God’s era of gracious liberation and welcome (δεκτός, echoed with biting irony in v. 24)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-rolled-up the scroll [and] given [it] back to the attendant, he sat-down; and the eyes of all in the synagogue were gazing-intently upon him.",
+      "literary": "Rolling up the scroll, he handed it back to the attendant and sat down; and every eye in the synagogue was fastened intently upon him.",
+      "dynamic": "He rolled the scroll shut, returned it to the synagogue attendant, and sat down to teach. Every eye in the synagogue was riveted on him.",
+      "exegetical_note": "Sitting was the customary posture of authoritative Jewish teachers (cf. Matt 5:1; 23:2). Signature Lukan verb ἀτενίζω (‘stare intently / fasten one’s gaze’, 12× in Luke–Acts out of 14× in the NT) builds electric suspense before Jesus speaks. Minor word-order difference: SR-GNT places οἱ ὀφθαλμοί before ἐν τῇ συναγωγῇ (ℵ, B, D, L, W) against Byzantine πάντων ἐν τῇ συναγωγῇ οἱ ὀφθαλμοί (A, Θ, 𝔐)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Then he began to say to them, ‘Today this Scripture has been fulfilled in your ears.’",
+      "literary": "Then he began to say to them, ‘Today this Scripture stands fulfilled as it sounds in your ears.’",
+      "dynamic": "Then he began speaking to them: ‘Today, right as you heard it read, this Scripture has come true!’",
+      "exegetical_note": "A thunderbolt sermon opening locking two pillar Lukan terms: eschatological σήμερον (‘Today’, linking Bethlehem in 2:11, Zacchaeus in 19:5, 9, and Calvary in 23:43) and perfect passive πεπλήρωται (‘has been fulfilled’ with abiding present realization, locking πληρόω). Isaiah’s long-awaited Jubilee era arrives in the person of Jesus himself."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all were bearing-witness to him and were marveling at the words of grace [favor] proceeding out-of his mouth, and they were saying, ‘Is not this [man] [a] son of Joseph?’",
+      "literary": "All spoke well of him and marveled at the words of grace flowing from his lips; yet they asked, ‘Is this not Joseph’s son?’",
+      "dynamic": "At first everyone spoke admiringly of him and marveled at the gracious words pouring from his lips, yet they began asking, ‘Wait—isn’t this Joseph’s son?’",
+      "exegetical_note": "Locks μαρτυρέω (‘bear witness / speak well of’) and χάρις (‘grace / favor’, linking Jesus’s gracious Jubilee announcement to God’s grace resting on him in 2:40, 52). Their question ‘Is this not Joseph’s son?’ betrays hometown skepticism—how could the carpenter’s familiar son claim to embody Isaiah’s anointed herald? Minor difference: SR-GNT reads Οὐχὶ υἱός ἐστιν Ἰωσὴφ οὗτος; (ℵ, B, D, L, W) against Byzantine Οὐχ οὗτός ἐστιν ὁ υἱὸς Ἰωσήφ; (A, Θ, 𝔐)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said to them, ‘Doubtless you will speak to me this parable [proverb]: “Physician, heal yourself! As-many-things-as we heard having-happened into Capernaum, do also here in your hometown.”’",
+      "literary": "So he said to them, ‘No doubt you will quote this proverb to me: “Physician, heal yourself! Everything we heard took place in Capernaum, do here in your own hometown as well.”’",
+      "dynamic": "Jesus responded, ‘I know you are going to quote this old saying to me: “Doctor, heal yourself! Do the same miracles right here in your own hometown that we heard you performed in Capernaum.”’",
+      "exegetical_note": "Locks παραβολή (here in its Hebrew māšāl sense of a brief maxim or ‘proverb’, alongside locked verb θεραπεύω ‘heal’). Jesus reads the hometown crowd’s unspoken demand for local favoritism—referencing Capernaum works ahead of their narration in vv. 31–41 because Luke intentionally moves the Nazareth episode forward as the programmatic overture to the entire Gospel. Minor difference: SR-GNT reads Καφαρναούμ with preposition εἰς (ℵ, B, D, L, W) against Byzantine ἐν τῇ Καπερναούμ (A, Θ, 𝔐)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he said, ‘Amen [truly] I say to you that no prophet is acceptable [welcomed] in his hometown.",
+      "literary": "And he added, ‘Truly I tell you, no prophet is welcomed in his own hometown.",
+      "dynamic": "Then he continued, ‘I tell you the truth, no prophet is ever welcomed in his own hometown.",
+      "exegetical_note": "First of Luke’s six solemn occurrences of locked Ἀμήν (‘Amen / Truly’, cf. 12:37; 18:17, 29; 21:32; 23:43) and locked προφήτης (‘prophet’). Notice the sharp verbal echo: Jesus just proclaimed the ‘acceptable/welcomed’ year of the Lord (δεκτός, v. 19), yet Israel’s own prophet is not ‘acceptable/welcomed’ (δεκτός) at home!"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But in truth I say to you, many widows were in the days of Elijah in Israel, when the sky was shut for three years and six months, when [a] great famine came-to-be upon all the land,",
+      "literary": "In truth I tell you, there were many widows in Israel in the days of Elijah, when the sky was shut for three years and six months and a severe famine came over all the land,",
+      "dynamic": "Let me tell you the plain truth: there were plenty of widows in Israel during Elijah’s day, when the skies stayed shut for three and a half years and a devastating famine gripped the entire land.",
+      "exegetical_note": "Recalls the great drought under Ahab (1 Kgs 17:1–16; 18:1, reckoning the duration as three and a half years, as also in Jas 5:17). Prepositional phrase Ἐπʼ ἀληθείας (‘in truth’) doubles the solemnity of v. 24’s Ἀμήν."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and to none of them was Elijah sent, except into Zarephath of Sidonia, to [a] widow woman.",
+      "literary": "yet to not one of them was Elijah dispatched—only to a widowed woman at Zarephath in Sidonian territory.",
+      "dynamic": "Yet God did not send Elijah to a single one of them—only to a foreign widow in Zarephath, near Sidon.",
+      "exegetical_note": "Zarephath lay in pagan Phoenicia between Tyre and Sidon (1 Kgs 17:9), far outside Israel’s borders. Minor geographical form: SR-GNT reads adjectival τῆς Σιδωνίας (‘of Sidonia / Sidonian territory’, ℵ, B, C, D, L, W) against Byzantine city-name τῆς Σιδῶνος (‘of Sidon’, A, Θ, 𝔐)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And many lepers were in Israel in-the-time-of Elisha the prophet, and none of them was cleansed, except Naaman the Syrian.’",
+      "literary": "Likewise, many lepers lived in Israel under the prophet Elisha, yet not a single one was purified—except Naaman the Syrian.’",
+      "dynamic": "Likewise, there were many people afflicted with leprosy in Israel during the days of the prophet Elisha, yet not a single one of them was cleansed—only Naaman the Syrian!’",
+      "exegetical_note": "Cites 2 Kgs 5:1–14, pairing a Gentile woman (Zarephath widow) with a Gentile military commander (Naaman of Aram) to shatter any narrow nationalist claim on God’s mercy and foreshadow the Gentile mission of Acts! Locks προφήτης (‘prophet’). Minor differences: SR-GNT places ἐν τῷ Ἰσραήλ before ἐπὶ Ἐλισαίου and spells Ναιμάν (ℵ, B, C, D, L, W) against Byzantine word order and Ἐλισσαίου / Νεεμάν (A, Θ, 𝔐)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And all in the synagogue were filled of wrath, hearing these-things,",
+      "literary": "At hearing these words, everyone in the synagogue was filled with fury.",
+      "dynamic": "Hearing this, everyone in the synagogue erupted in rage.",
+      "exegetical_note": "Locks συναγωγή (‘synagogue’). The hometown crowd’s instant swing from admiration (v. 22) to homicidal rage (θυμός) over God’s sovereign grace to Gentiles fulfills Simeon’s prophecy of ‘a sign spoken against’ (2:34) and previews Israel’s later reactions in Acts (13:45–50; 22:21–22)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and having-risen-up, they cast-out him outside the city, and led him up-to [the] brow of the hill upon which their city had been built, so-as to throw-down-headlong him.",
+      "literary": "Starting up, they drove him beyond the town and hauled him to the ridge crest of the hill where their town stood, meaning to fling him headlong below.",
+      "dynamic": "Jumping to their feet, they forced him out of town and dragged him to the edge of the cliff on which their town was built, determined to throw him over it.",
+      "exegetical_note": "Locks ἐκβάλλω (‘cast out / drive out’). Noun ὀφρύς (‘eyebrow / cliff brow’) describes the steep limestone escarpment edging the Nazareth basin; verb κατακρημνίζω (NT hapax) means ‘hurl headlong down a precipice’—a mob lynching attempt! Early papyrus 𝔓⁴ resumes briefly here (extant for 4:29–32 and 4:34–35). Minor differences: SR-GNT reads ᾠκοδόμητο αὐτῶν and consecutive ὥστε (𝔓⁴, ℵ, B, D, L, W) against Byzantine αὐτῶν ᾠκοδόμητο and final εἰς τό (A, C, Θ, 𝔐)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LUK-04-P2",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he himself, having-passed-through through [the] midst of them, was going-on-his-way.",
+      "literary": "Yet Jesus walked straight between them and continued on his way.",
+      "dynamic": "But Jesus walked calmly right through the middle of the crowd and went on his way.",
+      "exegetical_note": "Sovereign understatement: without theatrical spectacle, Jesus simply walks through the furious mob (imperfect ἐπορεύετο ‘kept going on his way’), because his appointed hour in Jerusalem—governed by divine δεῖ—has not yet come (cf. 13:33; John 8:59; 10:39)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he went-down into Capernaum, [a] city of Galilee. And he was teaching them on the Sabbaths;",
+      "literary": "Then he went down to Capernaum, a town in Galilee, and on the Sabbath days he taught them.",
+      "dynamic": "Jesus then went down to the Galilean town of Capernaum, where he taught the people every Sabbath.",
+      "exegetical_note": "Verb κατῆλθεν (‘went down’) is geographically exact: Nazareth sits ~1,200 feet above sea level in the hills, whereas Capernaum lies nearly 700 feet below sea level on the northern shore of the Sea of Galilee. Locks διδάσκω (‘teach’) and σάββατον (‘Sabbath’). SR-GNT spells Καφαρναούμ (𝔓⁴, ℵ, B, D, L, W) against Byzantine Καπερναούμ (A, C, Θ, 𝔐)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "and they were being-astounded at his teaching, because in authority was his word.",
+      "literary": "And they were astonished at his teaching, because his word carried authority.",
+      "dynamic": "The listeners were amazed by his teaching, because he spoke with unmistakable authority.",
+      "exegetical_note": "Locks διδαχή (‘teaching’, its single occurrence in Luke’s Gospel) and ἐξουσία (‘authority’, distinct from δύναμις ‘power’). Imperfect ἐξεπλήσσοντο expresses sustained awe—unlike scribes who cited chains of earlier rabbis, Jesus’s own word (ὁ λόγος αὐτοῦ) acts with immediate divine command (cf. Mark 1:22)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And in the synagogue there was [a] man having [a] spirit of [an] unclean demon, and he cried-out with [a] loud voice,",
+      "literary": "Now in the synagogue there was a man who had the spirit of an unclean demon, and he shrieked with a loud voice,",
+      "dynamic": "Right there in the synagogue was a man tormented by an impure demonic spirit, and he screamed out at the top of his voice,",
+      "exegetical_note": "Locks συναγωγή (‘synagogue’), πνεῦμα ἀκάθαρτον (‘unclean spirit’), and δαιμόνιον (‘demon’)—note Luke’s unique clarifying combination πνεῦμα δαιμονίου ἀκαθάρτου (‘a spirit of an unclean demon’), bridging Jewish ‘unclean spirit’ terminology with Greco-Roman ‘demon’ vocabulary for his Gentile readership."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "‘Ha! What to us and to you, Jesus Nazarene? Did you come to destroy us? I know you who you are—the Holy-One of God!’",
+      "literary": "‘Ha! What business lies between us and you, Jesus of Nazareth? Did you come to ruin us? I know who you are—God’s Holy One!’",
+      "dynamic": "‘Get away from us! What business do you have with us, Jesus of Nazareth? Have you come to destroy us? I know exactly who you are—you are the Holy One of God!’",
+      "exegetical_note": "Interjection Ἔα (‘Ha! / Leave us alone!’, NT hapax) expresses horrified dismay; Semitic idiom Τί ἡμῖν καὶ σοί (‘What to us and to you?’, cf. Judg 11:12; 1 Kgs 17:18; Mark 1:24) repudiates interference. The demon’s supernatural confession ‘the Holy One of God’ (echoing 1:35) may reflect an ancient belief that naming an adversary could gain power over them—which Jesus instantly crushes in v. 35. Note that both 𝔓⁴ (for 4:34–35) and 𝔓⁷⁵ (resuming here from 4:34 through 5:10!) are extant. Minor difference: SR-GNT omits λέγων (‘saying’) before Ἔα (𝔓⁴, 𝔓⁷⁵, ℵ, B, L, W) against Byzantine 𝔐 (A, C, D, Θ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And Jesus rebuked him, saying, ‘Be muzzled [silenced] and come-out out-of him!’ And having-thrown him into the midst, the demon came-out from him, having-harmed him nothing.",
+      "literary": "But Jesus rebuked it, saying, ‘Be muzzled, and leave him!’ Hurling the man into their center, the demon departed from him without inflicting any injury.",
+      "dynamic": "Jesus sternly commanded it, ‘Be quiet, and come out of him!’ The demon threw the man to the floor right in the middle of the crowd and then came out of him without injuring him at all.",
+      "exegetical_note": "Locks δαιμόνιον (‘demon’). Imperative Φιμώθητι literally means ‘Be muzzled!’ (cf. Mark 1:25; 4:39). Luke alone adds the compassionate physician-like observation μηδὲν βλάψαν αὐτόν (‘having done him no physical harm’, contrast Mark 1:26’s convulsion). Minor difference: SR-GNT reads articular εἰς τὸ μέσον (𝔓⁴, 𝔓⁷⁵, ℵ, B, D, L, W) against Byzantine anarthrous εἰς μέσον (A, C, Θ, 𝔐)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And amazement came-to-be upon all, and they were conversing with one-another, saying, ‘What [is] this word, that with authority and power he commands the unclean spirits, and they come-out?’",
+      "literary": "Wonder struck them all, and they traded questions with one another: ‘What word is this? By sheer authority and power he gives orders to the unclean spirits, and they depart!’",
+      "dynamic": "Everyone there was stunned with awe and asked one another, ‘What kind of message is this? With sheer authority and power he gives orders to impure spirits, and they come right out!’",
+      "exegetical_note": "Explicitly pairs both locked glossary terms—ἐξουσία (‘authority’, rightful jurisdiction) and δύναμις (‘power’, effective divine force)—alongside locked πνεύματα ἀκάθαρτα (‘unclean spirits’). Jesus’s Jubilee liberation of captives (v. 18) is now visibly erupting in real time!"
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LUK-04-P3",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And [a] report [resounding-news] was going-out concerning him into every place of the surrounding-region.",
+      "literary": "And reports about him echoed into every corner of the surrounding region.",
+      "dynamic": "And news about him reverberated to every town and village throughout the whole region.",
+      "exegetical_note": "Evocative noun ἦχος (‘sound / echo / resounding report’, used of the Pentecost wind-roar in Acts 2:2 and roaring seas in Luke 21:25) conveys how rapidly word of Jesus’s authoritative exorcism reverberated around the Sea of Galilee."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LUK-04-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now having-risen-up from the synagogue, he entered into the house of Simon. And Simon’s mother-in-law was being-held-fast by [a] great fever, and they appealed-to him concerning her.",
+      "literary": "Leaving the synagogue, Jesus entered Simon’s house. Now Simon’s mother-in-law was gripped by a high fever, and they appealed to him on her behalf.",
+      "dynamic": "Leaving the synagogue, Jesus went to Simon’s house. Simon’s mother-in-law was suffering from a severe fever, so they asked Jesus to help her.",
+      "exegetical_note": "Locks συναγωγή (‘synagogue’). Notice Luke introduces Simon before narrating his formal call in 5:1–11 (reflecting his thematic reordering) and uses precise Greco-Roman medical classification: ancient physicians divided fevers into ‘minor’ and ‘major/high’ (πυρετῷ μεγάλῳ, Galen, De diff. febr. 1.1), while συνεχομένη (‘held fast / gripped’) is another favorite Lukan clinical term (cf. 8:37; Acts 28:8). Minor preposition difference: SR-GNT reads ἀπὸ τῆς συναγωγῆς (𝔓⁷⁵, ℵ, B, C, L, W) against Byzantine ἐκ τῆς συναγωγῆς (A, D, Θ, 𝔐)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LUK-04-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And having-stood over her, he rebuked the fever, and it left her; and immediately having-risen-up, she was serving them.",
+      "literary": "Standing over her, he rebuked the fever, and it left her. Instantly she rose up and began to wait on them.",
+      "dynamic": "Bending over her, Jesus rebuked the fever, and it left her. Right away she got up and began serving them.",
+      "exegetical_note": "Using the very same authoritative verb ἐπετίμησεν (‘rebuked’) that silenced the demon in v. 35, Jesus confronts disease as an enemy of God’s creation—and locked ἀφίημι (‘left / released’) frees her instantly (παραχρῆμα, cf. 1:64), enabling immediate, full-strength hospitality (διηκόνει, without any lingering post-fever exhaustion)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LUK-04-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now [as] the sun [was] setting, all as-many-as had [people] being-sick with various diseases brought them to him; and he, laying hands upon each one of them, was healing them.",
+      "literary": "As the sun was setting, all who had anyone sick with various diseases brought them to him; and laying his hands on each one of them, he healed them.",
+      "dynamic": "As the sun went down, everyone who had sick family members or friends suffering from all kinds of illnesses brought them to Jesus. He placed his hands on every single one of them and healed them.",
+      "exegetical_note": "Sunset signaled the close of the Sabbath (v. 31), when people could lawfully carry the sick through the streets (cf. Mark 1:32). Locks θεραπεύω (‘heal’). Touching detail unique to Luke: ἑνὶ ἑκάστῳ αὐτῶν τὰς χεῖρας ἐπιτιθείς (‘laying hands on each individual one of them’) highlights Jesus’s personal, unhurried compassion! Text-critical note: SR-GNT reads continuous present participle ἐπιτιθείς and imperfect ἐθεράπευεν (𝔓⁷⁵, ℵ, B, C, L, W), whereas Byzantine 𝔐 (A, D, Θ) shifts to aorists ἐπιθεὶς ἐθεράπευσεν."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LUK-04-P4",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And demons also were coming-out from many, crying-out and saying, ‘You are the Son of God!’ And rebuking [them], he was not permitting them to speak, because they knew him to be the Christ [Messiah].",
+      "literary": "Demons also came out of many people, shouting, ‘You are the Son of God!’ But he rebuked them and would not allow them to speak, because they knew that he was the Christ.",
+      "dynamic": "Demons were also driven out of many people, screaming as they left, ‘You are the Son of God!’ Yet Jesus rebuked them and refused to let them speak, because they knew he was the Messiah.",
+      "exegetical_note": "Locks δαιμόνιον (‘demon’), Υἱὸς τοῦ Θεοῦ (‘Son of God’), and articular ὁ Χριστός (‘the Christ / the Messiah’). Jesus refuses publicity from hostile demonic powers whose proclamation could ignite premature nationalist messianism before his true cross-shaped path is disclosed (9:20–22). Important text-critical note: SR-GNT reads Σὺ εἶ ὁ Υἱὸς τοῦ Θεοῦ (𝔓⁷⁵, ℵ, B, C, D, L, W), whereas Byzantine 𝔐 (A, Θ) expands the demons’ cry to Σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ (‘You are the Christ, the Son of God’) by harmonization to the closing clause."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LUK-04-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "Now [when] day came-to-be, having-gone-out he traveled into [a] deserted place; and the crowds were searching-intently-for him, and they came up-to him and were holding-back him so-as not to depart from them.",
+      "literary": "At daybreak he went out and withdrew to a deserted place. The crowds searched for him, came up to him, and tried to keep him from leaving them.",
+      "dynamic": "At daybreak Jesus slipped away to a quiet, uninhabited spot. The crowds went hunting for him, tracked him down, and urged him not to leave them.",
+      "exegetical_note": "Conative imperfect κατεῖχον (‘were trying to hold him back / detain him’) dramatizes Capernaum’s desire to monopolize Jesus’s miracle-working power—echoing Nazareth’s parochial claim (v. 23) and setting up Jesus’s resolute kingdom manifesto in v. 43."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LUK-04-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "But he said to them, ‘Also to the other cities to proclaim-good-news for me it-is-necessary the kingdom [reign] of God, because for this [purpose] I was sent-forth.’",
+      "literary": "But he said to them, ‘To the other towns also I must announce the good news of the kingdom of God; this is the very reason I was sent.’",
+      "dynamic": "But Jesus told them, ‘I must announce the good news of God’s kingdom to the other towns too, because that is the very reason God sent me.’",
+      "exegetical_note": "A hallmark Lukan mission statement locking three core terms simultaneously: δεῖ (‘must / divine necessity’, linking back to 2:49), εὐαγγελίζω (‘proclaim good news’, linking back to 4:18), and βασιλεία τοῦ Θεοῦ (‘kingdom of God’, its very first full occurrence in Luke’s Gospel!). Text-critical note: SR-GNT reads ἐπὶ τοῦτο ἀπεστάλην (aorist passive, 𝔓⁷⁵, ℵ, B, C, L, W), whereas Byzantine 𝔐 (A, D, Θ) reads εἰς τοῦτο ἀπέσταλμαι (perfect passive)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LUK-04-P5",
+      "is_poetry": false,
+      "byzantine_only": false,
+      "analytical": "And he was proclaiming [heralding] into the synagogues of Judea.",
+      "literary": "So he continued proclaiming in the synagogues of Judea.",
+      "dynamic": "So he kept traveling and preaching in the synagogues throughout Judea.",
+      "exegetical_note": "Locks κηρύσσω (‘proclaim / herald’) and συναγωγή (‘synagogue’). Celebrated text-critical crux: SR-GNT follows the earliest, weightiest Alexandrian witnesses (𝔓⁷⁵, ℵ, B, C, L) in reading the harder reading εἰς τὰς συναγωγὰς τῆς Ἰουδαίας (‘of Judea’—used in Luke’s broad sense for the entire Jewish land of Palestine, cf. 1:5; 7:17; 23:5; Acts 10:37, or signaling a wider Judean circuit alongside John’s Gospel), whereas Byzantine 𝔐 (A, D, W, Θ, Old Latin) smooths the apparent geographical tension with 4:14, 31 and Mark 1:39 by substituting ἐν ταῖς συναγωγαῖς τῆς Γαλιλαίας (‘in the synagogues of Galilee’)."
+    }
+  ]
+}
